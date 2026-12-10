@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 (IST), night: redesign
+- New visual system: Space Grotesk + Inter (vendored, OFL), white ground, ink, signal green for product reuse, red for dumping; sticky section nav with reading progress.
+- Hero picture: every tonne reported as used, by avenue; the dumped part drops below ground into a pit (toggle As reported / Where it went).
+- Lever meters, animated backtest dumbbell chart and error bars, count-up figures. Motion is transform-only and off under prefers-reduced-motion; scripts deferred, two fonts preloaded.
+
 ## 2026-12-10 (IST), evening: held-out backtest
 - Transcribe the 17 FY 2025-26 state avenue pies from the Year Book (Figures 5.2-5.34); they reproduce the national disposal total (701.3 vs 700.35 LMT).
 - Backtest (eval/backtest_states.py): our estimate misses each state's real dumping share by 5.4 pp vs 13.7 (sector average), 15.7 (national average) and 19.9 (trust the official %); Spearman 0.88 vs 0.53, 0.22, -0.46. Bootstrap gap vs best baseline 2.4-14.8 pp.

@@ -3,49 +3,86 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AshLedger: how much of India's coal ash is really reused?</title>
+<title>AshLedger</title>
 <meta name="description" content="India reports 101% coal fly ash utilisation. 22% of that is ash dumped in mine pits, low-lying land and overburden. AshLedger separates product reuse from disposal for 196 plants, from CEA data.">
+<link rel="preload" href="vendor/fonts/space-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="vendor/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
+<header class="top">
   <div class="wrap">
-    <p class="kicker">AshLedger · coal fly ash, India, FY 2025-26</p>
-    <h1>India says its coal plants used <s id="h-off">101.32%</s> of their ash.<br>Only <span class="accent" id="h-hon">78.94%</span> went into products.</h1>
-    <p class="lede">The rest of the "use" was <b id="h-disp">70.0 million tonnes</b> of ash poured into old mine pits, low-lying land and overburden dumps. That is <b id="h-share">22.1%</b> of everything reported as used. The government's own Year Book calls mine filling "an important volume-based disposal option" and says the Fly Ash Mission treats it "as a last resort". <span class="tag real">REAL</span> <a href="#sources">CEA Year Book 2026, Table 3.2 and Section 4.4</a></p>
-    <div class="bill">
-      <div><div class="big-n" id="h-co2">14.5 Mt CO2</div><div class="small">avoided every year if a quarter of that dumped ash went into cement instead of clinker. Try other shares below. <span class="tag sim">SCENARIO</span></div></div>
-      <div><div class="big-n" id="h-fine">₹5,492 crore</div><div class="small">a year in extra fines plants would owe under India's 2021 ash rule (₹1,000 per unused tonne) if dumping did not count as "use", summed plant by plant. <span class="tag proxy">ESTIMATE</span></div></div>
-    </div>
-    <p class="harm small">Why it matters: experts warn that ash dumped on low land can have severe ecological consequences, and have called low-land filling "a euphemism for irresponsibly dumping ash" (<a href="https://theprint.in/environment/new-rules-on-fly-ash-disposal-a-positive-step-but-experts-say-health-ecology-risks-remain/795917">ThePrint</a>). Ash dykes also break: at Sasan in April 2020, six people were swept away (<a href="https://350.org/third-fly-ash-dyke-collapse-in-indias-singrauli-in-eight-months/">350.org</a>).</p>
+    <a class="brand" href="#top" aria-label="AshLedger, back to top"><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="2" width="20" height="9" rx="2" fill="#00a862"/><rect x="1" y="13" width="13" height="7" rx="2" fill="#d93a3f"/><rect x="15" y="13" width="6" height="7" rx="2" fill="#c5cad1"/></svg>AshLedger</a>
+    <nav aria-label="Sections"><a href="#lever">Move the ash</a><a href="#map-sec">Plants</a><a href="#ranking">Ranking</a><a href="#backtest">Tested</a><a href="#evidence">Evidence</a><a href="#method">Method</a></nav>
   </div>
+  <div class="progress" id="progress"></div>
 </header>
+
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>India counts <span id="h-disp">70.0 million tonnes</span> of dumped coal ash as “used”.</h1>
+      <p class="lede">The official figure for FY 2025-26 is <b id="h-off">101.32%</b> of all ash generated. Only <b id="h-hon">78.94%</b> went into products. The other <b id="h-share">22.1%</b> of "use" was ash poured into old mine pits, low-lying land and overburden dumps, which CEA's own Year Book calls "an important volume-based disposal option" <span class="tag real">REAL</span> <a href="#sources">CEA Year Book 2026, Table 3.2, Section 4.4</a></p>
+    </div>
+    <div class="figs" aria-label="Key figures">
+      <div class="fig-n"><div class="v bad" data-count="101.32" data-dec="2" data-suf="%">101.32%</div><p>reported as "utilised"</p></div>
+      <div class="fig-n"><div class="v go" data-count="78.94" data-dec="2" data-suf="%">78.94%</div><p>actually went into products</p></div>
+      <div class="fig-n"><div class="v" id="h-fine">₹5,492 cr</div><p>a year in fines dumping lets plants skip, plant by plant <span class="tag proxy">ESTIMATE</span></p></div>
+      <div class="fig-n"><div class="v go" id="h-co2">14.5 Mt</div><p>CO2 a year saved if a quarter of it went to cement <span class="tag sim">SCENARIO</span></p></div>
+    </div>
+  </div>
+
+  <div class="flow-band">
+    <div class="wrap">
+      <div class="flow-head">
+        <h2>Every tonne reported as “used” in FY 2025-26, and where it went</h2>
+        <div class="seg-btns" role="group" aria-label="View">
+          <button id="fv-off" aria-pressed="false">As reported</button>
+          <button id="fv-real" aria-pressed="true">Where it went</button>
+        </div>
+      </div>
+      <div class="flow real" id="flow" role="img" aria-label="Stacked bar of ash use by avenue. Products stay above ground; mine filling, low-lying land and overburden drop into the pit."></div>
+      <div class="flow-key" id="flow-key"></div>
+      <p class="flow-note">Million tonnes, CEA Year Book 2026 Table 3.2 <span class="tag real">REAL</span>. The dashed line is all ash generated that year; reported use runs past it because plants also cleared old pond ash.</p>
+      <p class="harm">Why it matters: experts call low-land filling "a euphemism for irresponsibly dumping ash" (<a href="https://theprint.in/environment/new-rules-on-fly-ash-disposal-a-positive-step-but-experts-say-health-ecology-risks-remain/795917">ThePrint</a>), and ash dykes break: at Sasan in April 2020, six people were swept away (<a href="https://350.org/third-fly-ash-dyke-collapse-in-indias-singrauli-in-eight-months/">350.org</a>).</p>
+    </div>
+  </div>
+</div>
 
 <main class="wrap">
   <section id="who">
-    <h2>Who uses this, and what they do with it</h2>
+    <h2>Who this is for</h2>
     <div class="who">
-      <div class="card"><h3>Pollution control boards and the environment ministry</h3><p>Rank plants by how much "used" ash was really dumped, and pick which ones to inspect first. The ranking below is that list.</p></div>
-      <div class="card"><h3>Cement and brick makers</h3><p>Find plants near them that dump large amounts of ash, and buy it as a clinker substitute. Every tonne they take out of a pit cuts about 0.83 t CO2.</p></div>
-      <div class="card"><h3>Journalists, NGOs and researchers</h3><p>See the gap between the headline figure and product reuse for any plant, with the source table and page for every number.</p></div>
+      <div><svg class="ico" viewBox="0 0 34 34" aria-hidden="true"><rect x="3" y="6" width="28" height="22" rx="3" fill="none" stroke="#0b0d10" stroke-width="2"/><path d="M8 13h12M8 18h18M8 23h9" stroke="#0b0d10" stroke-width="2" stroke-linecap="round"/><circle cx="26" cy="12" r="3" fill="#d93a3f"/></svg><h3>Pollution control boards</h3><p>Rank plants by how much "used" ash was really dumped and choose which to inspect first. The ranking below is that list.</p></div>
+      <div><svg class="ico" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 28h26M8 28V14l6-5 6 5v14M20 28V18h8v10" fill="none" stroke="#0b0d10" stroke-width="2" stroke-linejoin="round"/><circle cx="24" cy="9" r="4" fill="#00a862"/></svg><h3>Cement and brick makers</h3><p>Find plants nearby that dump large amounts of ash and buy it as clinker substitute. Each tonne taken out of a pit saves about 0.83 t CO2.</p></div>
+      <div><svg class="ico" viewBox="0 0 34 34" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#0b0d10" stroke-width="2"/><path d="M21 21l8 8" stroke="#0b0d10" stroke-width="2.5" stroke-linecap="round"/><path d="M10 15l3 3 5-6" fill="none" stroke="#00a862" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Journalists and researchers</h3><p>Check any plant's headline figure against product reuse, with the source table and page for every number.</p></div>
     </div>
   </section>
 
   <section id="lever">
-    <h2>Move the ash: what changes if dumped ash goes into cement</h2>
-    <p class="note">Drag the slider to send part of the ash that now fills mines and low land into blended cement instead. Each tonne replaces about one tonne of clinker, avoiding 0.83 t CO2 <span class="tag real">NITI Aayog 2026, p.5</span>. This is a scenario, not a forecast <span class="tag sim">SCENARIO</span>.</p>
+    <h2>Move the ash out of the pits</h2>
+    <p class="note">Drag to send part of the dumped ash into blended cement. Each tonne replaces about a tonne of clinker and avoids 0.83 t CO2 <span class="tag real">NITI Aayog 2026, p.5</span> <span class="tag sim">SCENARIO</span></p>
     <div class="lever">
-      <label for="slider"><b id="s-pct">25%</b> of dumped ash redirected to cement</label>
-      <input type="range" id="slider" min="0" max="100" step="5" value="25">
-      <div class="lever-out">
-        <div><div class="v" id="s-t">—</div><div class="small muted">million tonnes of ash moved out of pits and low land</div></div>
-        <div><div class="v" id="s-co2">—</div><div class="small muted">million tonnes of CO2 a year avoided in cement kilns</div></div>
-        <div><div class="v" id="s-fine">—</div><div class="small muted">crore of fine exposure removed</div></div>
-        <div><div class="v" id="s-hon">—</div><div class="small muted">India's product-reuse rate after the move</div></div>
+      <div class="lever-ctl">
+        <label for="slider"><b id="s-pct">25%</b>of dumped ash redirected to cement</label>
+        <input type="range" id="slider" min="0" max="100" step="5" value="25">
+        <div class="ticks"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+        <div class="meters">
+          <div class="meter"><div class="row"><span>India's product reuse</span><b id="m-reuse">—</b></div><div class="trk"><i id="m-reuse-bar" style="background:var(--go)"></i><em id="m-100" title="100% of ash generated"></em></div></div>
+          <div class="meter"><div class="row"><span>Ash still dumped</span><b id="m-dump">—</b></div><div class="trk"><i id="m-dump-bar" style="background:var(--dump)"></i></div></div>
+        </div>
       </div>
-      <p class="small muted" id="s-ctx"></p>
-      <p class="small muted">Limits: Portland pozzolana cement can contain at most 35% fly ash, and much dumped ash is wet pond ash mixed with bottom ash that needs drying and classifying before cement makers can use it (Indian standard IS 3812-1). So the top of the slider is a ceiling, not a target.</p>
+      <div>
+        <div class="lever-out">
+          <div><div class="v" id="s-t">—</div><p>million tonnes of ash moved out of pits and low land</p></div>
+          <div><div class="v" id="s-co2">—</div><p>million tonnes of CO2 a year avoided in cement kilns</p></div>
+          <div><div class="v" id="s-fine">—</div><p>crore of fine exposure removed</p></div>
+          <div><div class="v" id="s-hon">—</div><p>India's product-reuse rate after the move</p></div>
+        </div>
+        <p class="small muted" id="s-ctx"></p>
+        <p class="small muted">Limits: Portland pozzolana cement holds at most 35% fly ash, and much dumped ash is wet pond ash that needs drying and classifying first (IS 3812-1). The top of the slider is a ceiling, not a target.</p>
+      </div>
     </div>
   </section>
 
@@ -66,7 +103,7 @@
     <p class="muted small" id="unmapped"></p>
   </section>
 
-  <section>
+  <section id="ranking">
     <div class="sec-head"><h2>Where the gap is biggest</h2>
       <select id="sort" aria-label="Sort plants by">
         <option value="fine_cr_p50">Biggest fine if dumping did not count</option>
@@ -78,13 +115,20 @@
 
   <section id="backtest">
     <h2>Tested against numbers it never saw</h2>
-    <p class="note">Each state page of the 2026 Year Book has a pie chart of where that state's ash went. Our plant estimates are built from the <i>previous</i> year's report, so these 17 pies are a fair test <span class="tag real">REAL</span>. The pies add up to 701.3 lakh tonnes dumped nationally, against 700.35 in Table 3.2, which confirms they were copied correctly.</p>
-    <div class="scroll"><table class="rank" id="bt-tbl"><thead><tr><th>How you guess each state's share of "use" that was really dumping</th><th class="n">Average error</th><th class="n">Gets the order of states right</th></tr></thead><tbody></tbody></table></div>
-    <p class="small" id="bt-sum"></p>
-    <details><summary class="small">State by state</summary>
-      <div class="scroll"><table class="rank" id="bt-states"><thead><tr><th>State</th><th class="n">Real share dumped (pie)</th><th class="n">Our estimate</th><th class="n">Sector average</th><th class="n">Official %</th></tr></thead><tbody></tbody></table></div>
-    </details>
-    <p class="small muted">What it does not show: whether each plant matches its state. CEA does not publish plant-level uses, so no one can test that. For volume (lakh tonnes), plant size alone ranks the big dumping states as well as we do; the gain is in <i>which share</i> of a state's "use" is dumping. App plant figures are then fitted to all 17 state pies and 3 sector totals (raking), so they agree with every number CEA publishes.</p>
+    <p class="note">Every state page of the 2026 Year Book has a pie chart of where that state's ash went. Our estimates are built from the <i>previous</i> year's report, so those 17 pies are a fair test <span class="tag real">REAL</span>. Together they give 701.3 lakh tonnes dumped, against 700.35 in Table 3.2, so the copy is right.</p>
+    <div class="bt-grid">
+      <div>
+        <div class="db-key"><span><i class="p" style="display:inline-block;width:4px;height:14px;background:var(--ink);border-radius:2px"></i>Real share dumped</span><span><i style="display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--go)"></i>AshLedger estimate</span><span><i style="display:inline-block;width:11px;height:11px;border-radius:50%;border:2px solid var(--ash)"></i>Sector average</span></div>
+        <div class="db" id="db"></div>
+        <div class="db-axis" id="db-axis"></div>
+      </div>
+      <div>
+        <h3 style="margin-bottom:10px">Average miss, in percentage points</h3>
+        <div class="scores" id="bt-scores"></div>
+        <p class="small" id="bt-sum"></p>
+      </div>
+    </div>
+    <p class="small muted">Not shown: whether each plant matches its state, because CEA publishes no plant-level uses. For dumped volume, plant size alone ranks the big states as well as we do; the gain is in which share of a state's "use" is dumping. App plant figures are then fitted to all 17 state pies and 3 sector totals (raking), so they agree with every number CEA publishes.</p>
   </section>
 
   <section id="evidence">
@@ -161,8 +205,8 @@
     </ol>
   </section>
 </main>
-<footer class="wrap small muted">Built for Green Shift Hacks 2026. Every number on this page is computed by the pipeline in the repository from the cited tables.</footer>
-<script src="vendor/leaflet/leaflet.js"></script>
-<script src="app.js"></script>
+<footer><div class="wrap"><span>AshLedger, built for Green Shift Hacks 2026. Every number is computed by the open pipeline from the cited tables.</span><a href="https://github.com/debi910/ashledger">Source code</a></div></footer>
+<script src="vendor/leaflet/leaflet.js" defer></script>
+<script src="app.js" defer></script>
 </body>
 </html>
