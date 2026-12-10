@@ -86,5 +86,10 @@ Seven ash-dyke breaches with public reports (2017-2023, `data/curated/ash_dyke_b
 
 Our signal beats the official % but not plant size, so we do not claim it predicts breaches. Small n, and the dates do not line up with the FY 2025-26 data.
 
+## Auditor agent (`agent/audit_agent.py`)
+Every coal plant must publish a monthly ash utilisation form (MoEFCC notification, 31 Dec 2021). These forms are hard to parse: rotated headers, merged cells, scanned letters. The agent gives Claude (claude-opus-5-5, SDK tool runner) the PDF and six tools: `find_plant` and `set_plant` match the station to its Year Book row; `record_generation`, `record_use` and `record_reported_total` log each figure with its page and row label; `compute_audit` does the arithmetic. **Classification and arithmetic are code, not model judgement** (`RULES` in the script, pinned by `tests/test_agent_rules.py`): each row is product, disposal, unverified, or not a use (ash re-burned as boiler bed material, stored, or sent to a pond). The audit flags rows that don't add up, disposal counted as use, and non-uses counted as use.
+
+Run: `ant auth login` (or set `ANTHROPIC_API_KEY`), then `python agent/audit_agent.py report.pdf`. Output goes to `data/audits/`.
+
 ## App
 Static site in `app/` (Leaflet vendored, no build step, no keys). Run locally: `cd app && python -m http.server`. Deploy: drag the `app` folder onto Netlify Drop, or serve it with GitHub Pages.

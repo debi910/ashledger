@@ -6,6 +6,7 @@
 - Rake plant estimates to all 17 state pies and 3 sector totals (IPF). Leave-one-state-out score for the raked model dropped as leaky.
 - Plant-level fine headline moves from Rs 5,306 to Rs 5,492 crore a year (90% range of the total 8,626-9,001 vs 3,317 official basis).
 - App: new "Tested against numbers it never saw" section.
+- Auditor agent (agent/audit_agent.py): Claude reads a plant's monthly ash report PDF; tools log each figure with page and row; code classifies and checks arithmetic. 11 rule tests.
 
 ## 2026-12-10 (IST), after independent review
 - Three reviews (industry expert, software engineer, hackathon judge). Fixes below.
