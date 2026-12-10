@@ -2,3 +2,4 @@ pdfplumber==0.11.10
 numpy
 rddensity
 anthropic>=2.19
+groq>=1.7

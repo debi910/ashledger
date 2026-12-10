@@ -7,15 +7,19 @@ PDF; every number it extracts goes through tools, and the CODE, not the model, d
 product reuse, what counts as disposal, whether the rows add up, and how the plant compares with the
 CEA Year Book. Each extracted number carries the page and row label it came from.
 
-Usage:
-  ant auth login   # or set ANTHROPIC_API_KEY
-  python agent/audit_agent.py path/to/report.pdf [--out data/audits/name.json]
+Usage (two providers, same tools, same code-side audit):
+  Groq (free tier):  set GROQ_API_KEY in your shell, never in the repo
+                     python agent/audit_agent.py report.pdf --provider groq
+  Claude:            ant auth login   # or set ANTHROPIC_API_KEY
+                     python agent/audit_agent.py report.pdf --provider claude
 
-Model: claude-opus-5-5 through the SDK tool runner, with server-side refusal fallback enabled.
+Groq: qwen/qwen3.8-27b (vision + tool use, up to 3 page images per request) in a manual tool loop; the PDF's
+text layer is sent too when it has one. Claude: claude-opus-5-5 via the SDK tool runner, with the PDF as a
+document block and server-side refusal fallback enabled.
 """
-import argparse, base64, difflib, json, pathlib, re, sys
+import argparse, base64, difflib, json, pathlib, re, sys, time
 import anthropic
-from anthropic import beta_tool
+from anthropic import beta_tool  # also used to define tool schemas for the Groq path
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 PLANTS = json.loads((ROOT / 'app/data/plants.json').read_text())
@@ -155,7 +159,9 @@ Read the attached report. Then:
    estimate. Cite page numbers. Never invent a number: only use what you read or what the tools returned.
    If a figure is unreadable, say so instead of guessing."""
 
-def run(pdf: pathlib.Path) -> dict:
+TOOLS = [find_plant, set_plant, record_generation, record_use, record_reported_total, compute_audit]
+
+def run_claude(pdf: pathlib.Path) -> dict:
     client = anthropic.Anthropic()
     data = base64.standard_b64encode(pdf.read_bytes()).decode()
     runner = client.beta.messages.tool_runner(
@@ -165,7 +171,7 @@ def run(pdf: pathlib.Path) -> dict:
         betas=['server-side-fallback-2026-07-01'],
         fallbacks='default',
         system=SYSTEM,
-        tools=[find_plant, set_plant, record_generation, record_use, record_reported_total, compute_audit],
+        tools=TOOLS,
         messages=[{'role': 'user', 'content': [
             {'type': 'document', 'source': {'type': 'base64', 'media_type': 'application/pdf', 'data': data}},
             {'type': 'text', 'text': f'Audit this report ({pdf.name}).'}]}],
@@ -178,16 +184,75 @@ def run(pdf: pathlib.Path) -> dict:
     summary = '\n'.join(b.text for b in final.content if b.type == 'text')
     return LEDGER | {'source_file': pdf.name, 'summary': summary, 'model': final.model}
 
+GROQ_MODEL = 'qwen/qwen3.8-27b'
+
+def pdf_inputs(pdf: pathlib.Path, max_images: int = 3):
+    import io, pdfplumber
+    images, text = [], []
+    with pdfplumber.open(pdf) as doc:
+        for i, page in enumerate(doc.pages):
+            t = page.extract_text() or ''
+            if t.strip():
+                text.append(f'--- page {i + 1} text layer ---\n{t}')
+            if len(images) < max_images:
+                buf = io.BytesIO()
+                page.to_image(resolution=110).original.convert('RGB').save(buf, format='JPEG', quality=80)
+                images.append(base64.b64encode(buf.getvalue()).decode())
+        n = len(doc.pages)
+    return images, '\n\n'.join(text), n
+
+def run_groq(pdf: pathlib.Path, client=None, max_turns: int = 40, pause: float = 3.0) -> dict:
+    if client is None:
+        from groq import Groq
+        # Free tier: low requests/tokens per minute. The SDK retries 429s and timeouts with backoff and honours
+        # retry-after; we also pause between turns so one report never bursts the per-minute limit.
+        client = Groq(max_retries=6, timeout=90.0)  # reads GROQ_API_KEY
+    images, text, n = pdf_inputs(pdf)
+    note = f'The PDF has {n} pages; images of the first {len(images)} are attached.'
+    if text:
+        note += ' Its text layer follows (rotated headers can be garbled there; trust the images for layout).\n\n' + text[:60000]
+    content = [{'type': 'text', 'text': f'Audit this report ({pdf.name}). {note}'}]
+    content += [{'type': 'image_url', 'image_url': {'url': f'data:image/jpeg;base64,{b}'}} for b in images]
+    tools = {t.name: t for t in TOOLS}
+    schemas = [{'type': 'function', 'function': {'name': d['name'], 'description': d['description'], 'parameters': d['input_schema']}}
+               for d in (t.to_dict() for t in TOOLS)]
+    messages = [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': content}]
+    for turn in range(max_turns):
+        if turn and pause:
+            time.sleep(pause)
+        r = client.chat.completions.create(model=GROQ_MODEL, messages=messages, tools=schemas, tool_choice='auto', temperature=0)
+        msg = r.choices[0].message
+        calls = msg.tool_calls or []
+        messages.append({'role': 'assistant', 'content': msg.content or '',
+                         **({'tool_calls': [{'id': c.id, 'type': 'function', 'function': {'name': c.function.name, 'arguments': c.function.arguments}} for c in calls]} if calls else {})})
+        if not calls:
+            return LEDGER | {'source_file': pdf.name, 'summary': msg.content or '', 'model': GROQ_MODEL}
+        for c in calls:
+            try:
+                out = tools[c.function.name].call(json.loads(c.function.arguments or '{}'))
+            except Exception as e:  # bad name or arguments: tell the model, let it retry
+                out = f'error: {e}'
+            messages.append({'role': 'tool', 'tool_call_id': c.id, 'content': str(out)})
+    raise SystemExit(f'Stopped after {max_turns} turns without a final answer.')
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('pdf', type=pathlib.Path)
-    ap.add_argument('--out', type=pathlib.Path)
+    ap.add_argument('pdfs', type=pathlib.Path, nargs='+')
+    ap.add_argument('--provider', choices=['groq', 'claude'], default='groq')
+    ap.add_argument('--gap', type=float, default=30.0, help='seconds to wait between reports (free-tier limits)')
     a = ap.parse_args()
-    out = a.out or ROOT / 'data/audits' / (a.pdf.stem + '.json')
-    try:
-        result = run(a.pdf)
-    except anthropic.AuthenticationError:
-        sys.exit('No working Anthropic credentials: run `ant auth login` or set ANTHROPIC_API_KEY.')
-    out.write_text(json.dumps(result, indent=1))
-    print(result['summary'])
-    print(f'\nSaved {out}')
+    for k, pdf in enumerate(a.pdfs):
+        out = ROOT / 'data/audits' / (pdf.stem + '.json')
+        if out.exists():
+            print(f'skip {pdf.name}: already audited'); continue
+        if k:
+            time.sleep(a.gap)
+        LEDGER.clear(); LEDGER.update(plant=None, generation=[], uses=[], reported_totals=[])
+        try:
+            result = run_groq(pdf) if a.provider == 'groq' else run_claude(pdf)
+        except anthropic.AuthenticationError:
+            sys.exit('No working Anthropic credentials: run `ant auth login` or set ANTHROPIC_API_KEY.')
+        except Exception as e:  # keep going: one bad report must not stop the batch
+            print(f'FAILED {pdf.name}: {type(e).__name__}: {e}'); continue
+        out.write_text(json.dumps(result, indent=1))
+        print(f'== {pdf.name}\n{result["summary"]}\nSaved {out}\n')

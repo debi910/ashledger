@@ -89,7 +89,9 @@ Our signal beats the official % but not plant size, so we do not claim it predic
 ## Auditor agent (`agent/audit_agent.py`)
 Every coal plant must publish a monthly ash utilisation form (MoEFCC notification, 31 Dec 2021). These forms are hard to parse: rotated headers, merged cells, scanned letters. The agent gives Claude (claude-opus-5-5, SDK tool runner) the PDF and six tools: `find_plant` and `set_plant` match the station to its Year Book row; `record_generation`, `record_use` and `record_reported_total` log each figure with its page and row label; `compute_audit` does the arithmetic. **Classification and arithmetic are code, not model judgement** (`RULES` in the script, pinned by `tests/test_agent_rules.py`): each row is product, disposal, unverified, or not a use (ash re-burned as boiler bed material, stored, or sent to a pond). The audit flags rows that don't add up, disposal counted as use, and non-uses counted as use.
 
-Run: `ant auth login` (or set `ANTHROPIC_API_KEY`), then `python agent/audit_agent.py report.pdf`. Output goes to `data/audits/`.
+Two providers, same tools and same code-side audit: **Groq free tier** (`qwen/qwen3.8-27b`, vision + tool use; default) or **Claude** (`claude-opus-5-5`). Keys come from your shell (`GROQ_API_KEY`, or `ant auth login` / `ANTHROPIC_API_KEY`), never the repo. Free-tier care: SDK retries with backoff on 429s and timeouts, a pause between turns, 30 s between reports, 3 page images max per report, and already-audited reports are skipped.
+
+Run: `python agent/fetch_reports.py` (downloads 9 published reports, one request every 3 s), then `python agent/audit_agent.py data/reports/*.pdf`. Output goes to `data/audits/`.
 
 ## App
 Static site in `app/` (Leaflet vendored, no build step, no keys). Run locally: `cd app && python -m http.server`. Deploy: drag the `app` folder onto Netlify Drop, or serve it with GitHub Pages.
