@@ -231,3 +231,4 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:520px){.lede{font-size:16px}.fig-n .v{font-size:26px}.fig-n{padding-right:10px}.fig-n:nth-child(even){padding-left:12px}.fig-n p{font-size:13px}.lever-out .v{font-size:26px}.db-row,.db-axis{grid-template-columns:92px minmax(0,1fr) 44px}table.rank{font-size:13px}.rank td,.rank th{padding:8px 5px}}
 .seg.nolab span,.seg.nolab small{visibility:hidden}
 @media (max-width:520px){.flow .pit-l{display:none}.flow .gen b{font-size:11px}}
+.card .k span{flex:1}.card .k b{flex:none;max-width:55%;text-align:right}
