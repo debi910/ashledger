@@ -1,6 +1,47 @@
 # AshLedger
 
-India says its coal plants used **101.32%** of the fly ash they made in FY 2025-26. That figure counts ash dumped into mine voids and low-lying land as "utilisation". AshLedger separates real reuse (cement, bricks, roads, concrete) from disposal, plant by plant, from the government's own data.
+**Live site: https://ashledger-ashen.vercel.app/**
+
+India says its coal plants used **101.32%** of the fly ash they made in FY 2025-26. That figure counts **70.0 million tonnes** of ash dumped into old mine pits, low-lying land and overburden dumps as "utilisation". Only **78.94%** went into products. AshLedger separates real reuse (cement, bricks, roads, concrete) from disposal, plant by plant, from the government's own data, and audits a plant's own monthly report with an open AI model.
+
+| Headline | Value | Label |
+|---|---|---|
+| Ash reported as "utilised", FY 2025-26 | 101.32% | REAL (CEA Year Book 2026, Table 3.2) |
+| Ash that went into products | 78.94% | REAL |
+| Ash dumped but counted as used | 70.0 Mt | REAL |
+| Fines plants skip because dumping counts as use | Rs 5,492 crore a year | ESTIMATE (plant by plant) |
+| CO2 avoided if a quarter of dumped ash went into cement | 14.5 Mt a year | SCENARIO |
+| Error on 17 held-out state charts | 5.4 points (best simple guess: 13.7) | REAL test |
+
+## What is on the site
+1. **Where the ash went:** every tonne reported as "used", with the dumped part dropping below ground level.
+2. **Move the ash out of the pits:** a slider for redirecting dumped ash into cement, showing CO2 and fines.
+3. **Every plant, two ways:** a map and ranking of 196 plants, official % vs product-reuse %, each with a 90% range.
+4. **Tested against numbers it never saw:** the held-out backtest (below).
+5. **Live audit:** upload a plant's monthly ash report PDF, or try the real NLC sample. An open model reads the numbers; our code classifies the rows and adds them up.
+6. **Evidence:** bunching at exactly 100%, a mass balance, NASA satellite views of ash ponds from 2019 and 2026, and ash-dyke breaches.
+
+Who it is for: pollution control boards choosing which plants to inspect, cement and brick makers looking for ash, and journalists checking a plant's headline figure.
+
+## Quick start
+```
+pip install -r requirements.txt
+./run_all.sh                 # rebuild every number from the committed source text
+pytest -q tests              # 30 Python tests
+node --test tests/*.mjs      # 5 tests for the live auditor (model mocked, no key)
+cd app && python -m http.server   # the site, without the live auditor
+```
+
+## Repository layout
+| Path | What it holds |
+|---|---|
+| `pipeline/` | Parsing CEA tables, joining plants, national figures, uncertainty ranges, mass balance |
+| `eval/` | Held-out state backtest, bunching test, breach check |
+| `agent/` | Command-line auditor agent (Groq or Claude) and report fetcher |
+| `api/` | Vercel function for the live auditor, plus the shared audit rules (`_core.js`) |
+| `app/` | The static site (`index.html`, `app.js`, `auditor.js`, `style.css`, `data/*.json`) |
+| `data/` | Extracted source text, transcribed state pies, breach list, derived CSVs |
+| `tests/` | pytest and node tests, all run in CI |
 
 ## Data (all public, CEA)
 | Source | What we use | Label |
@@ -21,6 +62,7 @@ python pipeline/parse_avenues_2425.py
 python pipeline/parse_annex_coords.py data/raw_text/cea_ash_report_2024_25.txt data/derived/annex1_plants_2024_25.csv
 python pipeline/join.py   # -> app/data/plants.json
 python pipeline/national.py
+python eval/backtest_states.py
 python pipeline/uncertainty.py   # adds calibrated 90% ranges to plants.json
 python pipeline/mass_balance.py
 python eval/bunching.py
@@ -28,7 +70,7 @@ python eval/breach_eval.py
 ```
 Install: `pip install -r requirements.txt`.
 
-Tests: `pytest -q tests` (17 checks: backtest beats every baseline, state pies reproduce the national total, totals reconcile with every CEA state table, headline numbers, range order, product reuse never above official, coordinates inside India, fine and CO2 arithmetic, bunching result, breach sources). GitHub Actions rebuilds every output from the committed source text on each push, fails if any output changes by a byte, then runs the tests.
+Tests: `pytest -q tests` (30 tests: the backtest beats every baseline; state pies reproduce the national total; totals reconcile with every CEA state table; headline numbers; range order; product reuse never above official; coordinates inside India; fine and CO2 arithmetic; bunching; breach sources; auditor classification rules and arithmetic) and `node --test tests/*.mjs` (the website's audit rules match the Python ones; the Vercel function works with a mocked model). On each push, GitHub Actions rebuilds every output from the committed source text, fails if any output changes by a single byte, and then runs both test suites.
 
 ## Method and limits
 - Product-reuse % = official % x (1 - disposal share). Disposal share = mine filling + low-lying area + overburden. CEA publishes only each state x sector group's top three uses (2024-25), so the rest of each group's mix is filled by a calibrated Monte Carlo (below). The app shows the median and a 90% range. It is a group average, not the plant's own mix.
@@ -102,5 +144,10 @@ Free-tier care: one model call per report (fits the 8K tokens-a-minute limit), 6
 
 Deploy: import the repo at vercel.com/new, framework preset "Other", no build command, output directory `app` (set by `vercel.json`). Add the environment variable `GROQ_API_KEY` (from console.groq.com) under Settings, Environment Variables, then deploy. Without the key the rest of the site works and the auditor says it is unavailable.
 
-## App
-Static site in `app/` (Leaflet vendored, no build step, no keys). Run locally: `cd app && python -m http.server`. Deploy: drag the `app` folder onto Netlify Drop, or serve it with GitHub Pages.
+## App and deployment
+Static site in `app/` with no build step. Leaflet, pdf.js and the fonts are vendored. The map's background tiles are OpenStreetMap (greyed); satellite images load live from NASA GIBS. Hosting is on Vercel (see the live auditor section). The site also runs on any static host, but the live auditor then says it is unavailable.
+
+No secrets are in the repo. The only key, `GROQ_API_KEY`, lives in Vercel's environment settings.
+
+## Credits and licences
+Data: Central Electricity Authority (Fly Ash Year Book 2026; 2024-25 report), NASA GIBS (HLS imagery), NLC India Ltd (public ash disclosure), and NITI Aayog. Map data: © OpenStreetMap contributors. Libraries: Leaflet (BSD-2), pdf.js (Apache-2.0), and the Inter and Space Grotesk fonts (SIL OFL). Licence files are in `app/vendor/`. Built for Green Shift Hacks 2026.

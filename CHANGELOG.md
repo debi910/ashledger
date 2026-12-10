@@ -5,6 +5,8 @@
 - Vercel function api/audit.js: one Groq extraction call (qwen/qwen3.8-27b, free tier), key from a Vercel environment variable; rate limit 6 per visitor per hour, 6 s spacing, retry-after on 429, cache.
 - api/_core.js: JS port of the audit rules, sums, flags and Year Book plant matching. "Ash pond" rows now count as not a use in both versions.
 - CI runs the node tests (mocked model, no key).
+- Map tiles moved from CARTO (now needs an API key) to OpenStreetMap, greyed.
+- README rewritten: live link, headline table, site tour, quick start, repository layout, credits.
 - Live on Vercel; first real audit of the NLC sample matched the PDF row for row. When a period has no ash-generated figure, show the product share of reported use instead of blank percentages.
 
 ## 2026-12-10 (IST), night: redesign
