@@ -264,3 +264,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .chip{display:inline-block;font-size:12px;font-weight:600;padding:3px 8px;border-radius:999px;color:var(--ink);background:color-mix(in srgb,var(--c) 18%,#fff);border:1px solid color-mix(in srgb,var(--c) 45%,#fff);white-space:nowrap}
 @media (max-width:980px){.au-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:520px){.au-nums{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.au-match{grid-template-columns:minmax(0,1fr)}.au-pair b,.au-nums b{font-size:22px}}
+
+/* OSM standard tiles, toned down so the data dots lead */
+.base-tiles{filter:grayscale(1) contrast(.9) brightness(1.06)}
