@@ -93,5 +93,12 @@ Two providers, same tools and same code-side audit: **Groq free tier** (`qwen/qw
 
 Run: `python agent/fetch_reports.py` (downloads 9 published reports, one request every 3 s), then `python agent/audit_agent.py data/reports/*.pdf`. Output goes to `data/audits/`.
 
+## Live auditor on the website (`api/audit.js`, Vercel)
+The same audit runs on the site: drop a plant's ash report PDF in the "Live audit" section, or press the sample button (NLC TPS-II Expansion, March 2026). The browser reads the PDF with pdf.js (vendored) and sends at most 12,000 characters of text and two page images. The Vercel function asks Groq (`qwen/qwen3.8-27b`) for one JSON extraction; **`api/_core.js` then classifies rows, adds them up, raises flags and matches the plant to its Year Book row** (same rules as the Python agent, checked by `tests/core.test.mjs`).
+
+Free-tier care: one model call per report (fits the 8K tokens-a-minute limit), 6 audits per visitor per hour, at least 6 s between Groq calls, one retry after `retry-after` on a 429, a 45 s timeout, and identical uploads served from cache. Files are not stored.
+
+Deploy: import the repo at vercel.com/new, framework preset "Other", no build command, output directory `app` (set by `vercel.json`). Add the environment variable `GROQ_API_KEY` (from console.groq.com) under Settings, Environment Variables, then deploy. Without the key the rest of the site works and the auditor says it is unavailable.
+
 ## App
 Static site in `app/` (Leaflet vendored, no build step, no keys). Run locally: `cd app && python -m http.server`. Deploy: drag the `app` folder onto Netlify Drop, or serve it with GitHub Pages.

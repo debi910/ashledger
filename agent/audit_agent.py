@@ -26,7 +26,7 @@ PLANTS = json.loads((ROOT / 'app/data/plants.json').read_text())
 
 # Deterministic classification. Order matters: the first matching rule wins.
 RULES = [
-    ('not_a_use', r'recirculat|re-?used as bed|bed material|sent to (ash )?pond|wet slurry|stored|stock|dyke|bund raising|emergenc'),
+    ('not_a_use', r'recirculat|re-?used as bed|bed material|sent to (ash )?pond|\bash ?pond\b|wet slurry|stored|stock|dyke|bund raising|emergenc'),
     ('disposal', r'mine|mining|overburden|o\.?b\.? dump|low[- ]?lying|reclamation|land ?fill|backfill|void'),
     ('product', r'cement|ppc|rmc|ready mix|concrete|brick|block|tile|road|highway|flyover|embankment|geo-?polymer|aggregate|clsm|cenosphere|asbestos|dam'),
     ('unverified', r'agricultur|waste ?land|export|other|misc'),

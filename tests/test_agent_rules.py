@@ -15,6 +15,7 @@ m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     ('Reclamation of low lying area', 'disposal'),
     ('Overburden dumps', 'disposal'),
     ('Agriculture / waste land development', 'unverified'),
+    ('Ash pond', 'not_a_use'),
 ])
 def test_classify(label, cls):
     assert m.classify(label) == cls

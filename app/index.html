@@ -14,7 +14,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="AshLedger, back to top"><svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="2" width="20" height="9" rx="2" fill="#00a862"/><rect x="1" y="13" width="13" height="7" rx="2" fill="#d93a3f"/><rect x="15" y="13" width="6" height="7" rx="2" fill="#c5cad1"/></svg>AshLedger</a>
-    <nav aria-label="Sections"><a href="#lever">Move the ash</a><a href="#map-sec">Plants</a><a href="#ranking">Ranking</a><a href="#backtest">Tested</a><a href="#evidence">Evidence</a><a href="#method">Method</a></nav>
+    <nav aria-label="Sections"><a href="#lever">Move the ash</a><a href="#map-sec">Plants</a><a href="#ranking">Ranking</a><a href="#backtest">Tested</a><a href="#audit">Live audit</a><a href="#evidence">Evidence</a><a href="#method">Method</a></nav>
   </div>
   <div class="progress" id="progress"></div>
 </header>
@@ -131,6 +131,25 @@
     <p class="small muted">Not shown: whether each plant matches its state, because CEA publishes no plant-level uses. For dumped volume, plant size alone ranks the big states as well as we do; the gain is in which share of a state's "use" is dumping. App plant figures are then fitted to all 17 state pies and 3 sector totals (raking), so they agree with every number CEA publishes.</p>
   </section>
 
+  <section id="audit">
+    <h2>Audit a plant's own report, live</h2>
+    <p class="note">Every coal plant must publish a monthly ash utilisation report under the 2021 ash notification. The forms are messy: rotated headers, merged cells, scans. An open AI model reads the numbers off the page; AshLedger's code then decides what is a product, what is dumping and what is not a use at all, checks the rows add up, and compares the plant with its Year Book entry.</p>
+    <div class="au-grid">
+      <div>
+        <label class="au-drop" id="au-drop" for="au-file">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M12 4h12l8 8v24H12z" fill="#fff" stroke="#0b0d10" stroke-width="2" stroke-linejoin="round"/><path d="M24 4v8h8" fill="none" stroke="#0b0d10" stroke-width="2" stroke-linejoin="round"/><path d="M22 30V19m-4.5 4.5L22 19l4.5 4.5" fill="none" stroke="#00a862" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <b>Drop a plant's ash report here</b><span class="small muted">or click to choose a PDF. Read in your browser; only two page images and the text are sent.</span>
+          <input type="file" id="au-file" accept="application/pdf">
+        </label>
+        <button class="au-btn" id="au-sample" type="button">Try a real report: NLC TPS-II Expansion, March 2026</button>
+        <ol class="au-steps" id="au-steps"></ol>
+        <p class="au-err" id="au-err" role="alert"></p>
+        <p class="small muted">Model: qwen3.8-27b on Groq's free tier, about one report a minute; 6 audits an hour per visitor. Files are not stored.</p>
+      </div>
+      <div class="au-out" id="au-out" aria-live="polite"><div class="au-empty"><b>The audit appears here.</b><span class="small muted">Plant match, reported vs product-reuse %, flags, and every row with its class and page number.</span></div></div>
+    </div>
+  </section>
+
   <section id="evidence">
     <h2>Evidence and checks</h2>
     <p class="note">How we tested these numbers, including the tests that did not support a strong claim. Open any section.</p>
@@ -208,5 +227,6 @@
 <footer><div class="wrap"><span>AshLedger, built for Green Shift Hacks 2026. Every number is computed by the open pipeline from the cited tables.</span><a href="https://github.com/debi910/ashledger">Source code</a></div></footer>
 <script src="vendor/leaflet/leaflet.js" defer></script>
 <script src="app.js" defer></script>
+<script src="auditor.js" defer></script>
 </body>
 </html>

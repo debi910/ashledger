@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11 (IST), early: live auditor
+- "Live audit" section: upload a plant's ash report PDF, or try the NLC TPS-II Expansion March 2026 sample. PDF read in the browser (pdf.js vendored).
+- Vercel function api/audit.js: one Groq extraction call (qwen/qwen3.8-27b, free tier), key from a Vercel environment variable; rate limit 6 per visitor per hour, 6 s spacing, retry-after on 429, cache.
+- api/_core.js: JS port of the audit rules, sums, flags and Year Book plant matching. "Ash pond" rows now count as not a use in both versions.
+- CI runs the node tests (mocked model, no key).
+
 ## 2026-12-10 (IST), night: redesign
 - New visual system: Space Grotesk + Inter (vendored, OFL), white ground, ink, signal green for product reuse, red for dumping; sticky section nav with reading progress.
 - Hero picture: every tonne reported as used, by avenue; the dumped part drops below ground into a pit (toggle As reported / Where it went).

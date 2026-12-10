@@ -14,3 +14,8 @@ jobs:
       - name: Outputs must reproduce byte for byte
         run: git diff --exit-code app/data data/derived
       - run: pytest -q tests
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Live auditor (JS core and Vercel function, mocked model)
+        run: node --test tests/*.mjs
