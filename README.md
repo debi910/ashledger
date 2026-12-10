@@ -1,6 +1,6 @@
 # AshLedger
 
-**Live site: https://ashledger-ashen.vercel.app/**
+**Live site: https://ashledger-ashen.vercel.app/** · **Demo video (2 min): https://youtu.be/D6Vl9GxmobU**
 
 India says its coal plants used **101.32%** of the fly ash they made in FY 2025-26. That figure counts **70.0 million tonnes** of ash dumped into old mine pits, low-lying land and overburden dumps as "utilisation". Only **78.94%** went into products. AshLedger separates real reuse (cement, bricks, roads, concrete) from disposal, plant by plant, from the government's own data, and audits a plant's own monthly report with an open AI model.
 
