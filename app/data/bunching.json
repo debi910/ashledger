@@ -513,8 +513,6 @@
   }
  ],
  "robust_min_ratio": 4.7,
- "exact_100_poisson_p": 0.0,
- "exact_100_poisson_log10p": -98.8,
  "cjm_t": 0.524,
  "cjm_p": 0.6
 }

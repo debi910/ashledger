@@ -12,8 +12,15 @@ br = list(csv.DictReader(open('data/curated/ash_dyke_breaches.csv')))
 n = len(d)
 
 def pct_rank(key, reverse):
-    order = sorted(d, key=lambda o: o[key], reverse=reverse)  # first = most at risk
-    return {o['id']: 100 * (n - 1 - i) / (n - 1) for i, o in enumerate(order)}
+    # average ranks for ties; 100 = flagged first (most at risk)
+    vals = [(-o[key] if reverse else o[key]) for o in d]
+    srt = sorted(vals)
+    out = {}
+    for o, v in zip(d, vals):
+        lo = srt.index(v); hi = len(srt) - 1 - srt[::-1].index(v)
+        r = (lo + hi) / 2  # 0 = most at risk
+        out[o['id']] = 100 * (n - 1 - r) / (n - 1)
+    return out
 
 base = pct_rank('official_pct', reverse=False)
 ours = pct_rank('unaccounted_lmt', reverse=True)

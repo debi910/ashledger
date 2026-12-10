@@ -26,16 +26,25 @@ rng = np.random.default_rng(2026)
 N = 10000
 frac = rng.beta(2 * f, 2 * (1 - f), size=(N, len(d)))
 disp = dmin + frac * rem
-honest = np.where(gen > 0, util * (1 - disp) / np.where(gen > 0, gen, 1) * 100, 0)
+honest = np.where(gen > 0, util * (1 - disp) / np.where(gen > 0, gen, 1) * 100, 0)  # same util/gen basis for all draws
 tot = (util * disp).sum(axis=1)
+# Plant-level fine exposure (Rs crore) at Rs 1,000/t on ash not put to product reuse; no netting across plants.
+unused = np.clip(gen - util * (1 - disp), 0, None)  # LMT per plant per draw
+fine = unused * 10  # 1 LMT x Rs 1000/t = Rs 10 crore
+fine_tot = fine.sum(axis=1)
+fine_p50 = np.percentile(fine, 50, axis=0)
 p05, p50, p95 = np.percentile(honest, [5, 50, 95], axis=0)
 for i, p in enumerate(d):
     p['honest_p05'], p['honest_p50'], p['honest_p95'] = round(float(p05[i]), 2), round(float(p50[i]), 2), round(float(p95[i]), 2)
+    p['fine_cr_p50'] = round(float(fine_p50[i]), 1)
 json.dump(d, open(P, 'w'), indent=0)
 cal = dict(remainder_disposal_fraction=round(f, 3), draws=N,
            national_disposal_sim_lmt=[round(float(x), 1) for x in np.percentile(tot, [5, 50, 95])],
            national_disposal_real_lmt=nat['disposal_lmt'],
            point_estimate_sum_lmt=round(float((util * dmin).sum()), 2),
+           plant_fine_cr=[round(float(x)) for x in np.percentile(fine_tot, [5, 50, 95])],
+           plant_fine_cr_official_basis=round(float(sum(max(0.0, p['ash_gen_lmt'] - p['ash_util_lmt']) * 10 for p in d))),
+           note='Ranges assume each plant matches its state x sector group average; plant-to-group differences are not modelled.',
            mean_interval_width_pp=round(float((p95 - p05)[gen > 0].mean()), 2))
 nat['uncertainty'] = cal
 json.dump(nat, open('app/data/national.json', 'w'), indent=1)

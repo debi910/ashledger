@@ -53,11 +53,7 @@ for deg in (3, 4, 5, 6, 7):
         rob.append(dict(degree=deg, window=[w0, w1], observed=int(o), counterfactual=round(float(f), 2), ratio=round(float(o / f), 1) if f > 0 else None))
 out['robustness'] = rob
 out['robust_min_ratio'] = min(r['ratio'] for r in rob if r['ratio'])
-# Exact-value test: P(count >= observed) under Poisson(expected)
-from math import exp, factorial
-lam = exp_exact
-out['exact_100_poisson_p'] = float(f"{1 - sum(exp(-lam) * lam**k / factorial(k) for k in range(exact)):.3g}") if exact < 150 else 0.0
-out['exact_100_poisson_log10p'] = round(float(exact * np.log10(lam) - np.log10(float(factorial(exact)))), 1)  # leading term
+# Note: no Poisson p-value is reported; the 'exactly 100.00%' cell width depends on plant size (values printed to 0.01 LMT).
 # Cattaneo, Jansson & Ma (2020) density discontinuity test at 100 (rddensity package)
 try:
     from rddensity import rddensity
@@ -66,5 +62,5 @@ try:
 except Exception as e:  # optional dependency
     out['cjm_error'] = str(e)
 json.dump(out, open('app/data/bunching.json', 'w'), indent=1)
-print({k: out[k] for k in ['robust_min_ratio', 'exact_100_poisson_log10p', 'cjm_p', 'observed_in_window', 'counterfactual_in_window', 'excess', 'excess_ci95', 'ratio', 'exact_100', 'expected_exact_100']})
+print({k: out[k] for k in ['robust_min_ratio', 'cjm_p', 'observed_in_window', 'counterfactual_in_window', 'excess', 'excess_ci95', 'ratio', 'exact_100', 'expected_exact_100']})
 print('below 50 or >=150 excluded from fit:', int(np.sum((x < LO) | (x >= HI))))

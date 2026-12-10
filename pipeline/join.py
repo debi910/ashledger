@@ -30,6 +30,23 @@ def sim(a, b):
     name = 0.6 * j + 0.4 * r
     return name, name + 0.15 * cap
 
+SECTOR_OVERRIDE = {  # plants not in Annexure-1; sector from the owning utility
+    'BUXAR THERMAL POWER PROJECT': 'Central',        # SJVN (central PSU)
+    'GHATAMPUR THERMAL POWER PROJECT': 'Central',    # NUPPL, NLC-UPRVUNL JV
+    'PATRATU SUPER THERMAL': 'Central',              # PVUNL, NTPC JV
+    'NORTH CHENNAI TPS STAGE 3': 'State',            # TNPGCL
+    'YADADRI TPS': 'State',                          # TSGENCO
+    'OBRA-C STPP': 'State', 'PANKI TPS EXT': 'State', 'JAWAHARPUR THERMAL POWER PLANT': 'State',  # UPRVUNL
+    'MAADURGA THERMAL POWER COMPANY LTD.': 'Private',
+    'TULSYAN NEC LIMITED': 'Private',
+    'VEDANTA LIMITED CHHATTISGARH THERMAL POWER PLANT': 'Private',
+}
+# manual match fixes where fuzzy matching swaps units (roman numerals/digits are stripped as stopwords)
+MATCH_OVERRIDE = {
+    ('Andhra Pradesh', 'SEMBCORP ENERGY INDIA LIMITED PROJECT-2'): 'Sembcorp Energy India Limited Project-II',
+    ('Andhra Pradesh', 'SEMBCORP ENERGY INDIA LIMITED (FORMERLY THERMAL POWERTECH CORPORATION INDIA LIMITED)'): 'Sembcorp Energy India Limited Project-I',
+}
+
 def guess_sector(util):
     u = util.upper()
     if any(k in u for k in ['NTPC', 'NLC', 'N.L.C', 'DVC', 'D.V.C', 'NSPCL', 'NTECL', 'NTPL', 'MUNPL', 'KBUNL', 'BRBCL', 'NPGC', 'PATRATU', 'MEJA', 'APCPL', 'JHABUA']):
@@ -59,6 +76,15 @@ def main():
         if s < 0.35 or i in used_y or j in used_a:
             continue
         used_y.add(i); used_a.add(j); match[i] = (j, s)
+    # manual overrides first
+    for i, y in enumerate(yb):
+        key = (y['state'], y['plant'])
+        if key in MATCH_OVERRIDE:
+            j = next(j for j, a in enumerate(an) if a['plant'] == MATCH_OVERRIDE[key])
+            for k, (jj, _) in list(match.items()):
+                if jj == j:
+                    del match[k]
+            used_a.add(j); match[i] = (j, 1.0)
     # pass 2: same state, same capacity, among still-unmatched; prefer name/utility token overlap
     for i, y in enumerate(yb):
         if i in match:
@@ -73,7 +99,7 @@ def main():
     out = []
     for i, y in enumerate(yb):
         a = an[match[i][0]] if i in match else None
-        sector = a['sector'] if a else guess_sector(y['utility'])
+        sector = a['sector'] if a else SECTOR_OVERRIDE.get(y['plant'], guess_sector(y['utility']))
         avr = av.get((y['state'], sector)) or av.get((y['state'], 'All'))
         avsrc = f"{avr['state']}/{avr['sector']}" if avr else None
         avenues = []

@@ -2,7 +2,7 @@
 Input: pdftotext -layout text of 'Report on Ash Generation and Utilization ... 2024-25' (CEA, Jan 2026).
 Output: data/derived/avenues_state_sector_2024_25.csv"""
 import re, csv, sys
-lines = open(sys.argv[1]).read().splitlines()
+lines = open(sys.argv[1] if len(sys.argv) > 1 else 'data/raw_text/cea_ash_report_2024_25.txt').read().splitlines()
 start = next(i for i,l in enumerate(lines) if "Table 4.2" in l)
 end = next(i for i,l in enumerate(lines) if i > start and l.strip().startswith("4.5."))
 AV = ["Cement","Road","Bricks","Concrete","Mine","Low Lying","Low","Agriculture","Other","Geo-","Export of"]

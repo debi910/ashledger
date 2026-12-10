@@ -51,7 +51,8 @@ def standards(av, gen):
     eu = sum(v for a, v in av.items() if CLASS[a][0] == 'recycling')
     eu_rec = eu + sum(v for a, v in av.items() if CLASS[a][0] in ('backfilling', 'other recovery'))
     us = sum(v for a, v in av.items() if CLASS[a][1] == 'beneficial')
-    return dict(eu_recycling_pct=round(eu / gen * 100, 2), eu_recovery_incl_backfill_pct=round(eu_rec / gen * 100, 2),
+    no_roads = eu - av['Roads & flyovers']
+    return dict(product_reuse_excl_roads_pct=round(no_roads / gen * 100, 2), eu_recycling_pct=round(eu / gen * 100, 2), eu_recovery_incl_backfill_pct=round(eu_rec / gen * 100, 2),
                 us_beneficial_pct=round(us / gen * 100, 2))
 
 def main():

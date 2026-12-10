@@ -11,6 +11,7 @@
  "co2_per_t_clinker": 0.83,
  "co2_mt_if_all_dumped_to_cement": 58.13,
  "standards": {
+  "product_reuse_excl_roads_pct": 47.57,
   "eu_recycling_pct": 78.12,
   "eu_recovery_incl_backfill_pct": 100.76,
   "us_beneficial_pct": 78.12
@@ -91,6 +92,7 @@
  ],
  "sectors": [
   {
+   "product_reuse_excl_roads_pct": 33.42,
    "eu_recycling_pct": 92.93,
    "eu_recovery_incl_backfill_pct": 106.02,
    "us_beneficial_pct": 92.93,
@@ -105,6 +107,7 @@
    "fine_cr": 824.9
   },
   {
+   "product_reuse_excl_roads_pct": 64.22,
    "eu_recycling_pct": 79.53,
    "eu_recovery_incl_backfill_pct": 92.74,
    "us_beneficial_pct": 79.53,
@@ -119,6 +122,7 @@
    "fine_cr": 1782.8
   },
   {
+   "product_reuse_excl_roads_pct": 48.1,
    "eu_recycling_pct": 58.76,
    "eu_recovery_incl_backfill_pct": 102.39,
    "us_beneficial_pct": 58.76,
@@ -136,15 +140,22 @@
  "note": "Export (8.59) and Overburden dumps (8.59) carry identical values in every sector column of Table 3.9; possible duplicate row in the source.",
  "source": "CEA, Fly Ash Generation at Coal/Lignite Based Thermal Power Stations and its Utilization in the Country, FY 2025-26 (Year Book 2026), Tables 3.2 and 3.9",
  "uncertainty": {
-  "remainder_disposal_fraction": 0.37,
+  "remainder_disposal_fraction": 0.372,
   "draws": 10000,
   "national_disposal_sim_lmt": [
-   684.1,
-   700.0,
-   717.3
+   683.6,
+   700.1,
+   717.2
   ],
   "national_disposal_real_lmt": 700.35,
-  "point_estimate_sum_lmt": 581.93,
-  "mean_interval_width_pp": 9.18
+  "point_estimate_sum_lmt": 581.23,
+  "plant_fine_cr": [
+   8471,
+   8623,
+   8783
+  ],
+  "plant_fine_cr_official_basis": 3317,
+  "note": "Ranges assume each plant matches its state x sector group average; plant-to-group differences are not modelled.",
+  "mean_interval_width_pp": 9.19
  }
 }
