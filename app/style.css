@@ -32,7 +32,7 @@ h2{font-size:28px;margin:0 0 8px}
 .note{color:var(--muted);max-width:900px}
 .muted{color:var(--muted)} .small{font-size:13px}
 .toggle{display:inline-flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
-.toggle button{border:0;background:transparent;padding:8px 16px;font:600 14px inherit;cursor:pointer;color:var(--ink)}
+.toggle button{border:0;background:transparent;padding:8px 16px;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;color:var(--ink)}
 .toggle button.on{background:var(--ink);color:var(--paper)}
 .map-grid{display:grid;grid-template-columns:1fr 340px;gap:16px;margin-top:10px}
 #map{height:560px;border-radius:10px;border:1px solid var(--line);background:#e6e2da}
@@ -59,7 +59,7 @@ select{font:inherit;padding:6px 8px;border-radius:6px;border:1px solid var(--lin
 #form label.r span{color:var(--reuse)} #form label.g span{color:#8a6d1c} #form label.d span{color:var(--dump)}
 #form input{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;margin-top:2px}
 #form .full{grid-column:1/-1}
-#form button{font:600 14px inherit;padding:8px 12px;border-radius:6px;border:1px solid var(--ink);background:var(--card);cursor:pointer}
+#form button{font-family:inherit;font-size:14px;font-weight:600;padding:8px 12px;border-radius:6px;border:1px solid var(--ink);background:var(--card);cursor:pointer}
 .stack{display:flex;height:22px;border-radius:6px;overflow:hidden;margin:10px 0;background:#e6e2da}
 .stack i{display:block;height:100%}
 .verdict{background:#fff5ec;border-left:4px solid var(--accent);padding:12px 14px;max-width:900px}
@@ -89,3 +89,17 @@ details summary{cursor:pointer;color:var(--accent);margin:6px 0}
 .sat figcaption{font-size:12px;color:var(--muted);margin-top:3px}
 .sat h3{font-family:Georgia,serif;margin:0 0 6px;font-size:18px}
 @media (max-width:860px){.sat{grid-template-columns:1fr}}
+/* review restructure */
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.who .card h3{margin:0 0 6px;font-size:16px}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.harm{border-left:3px solid #b4442c;padding:8px 14px;background:rgba(180,68,44,.06);margin:16px 0}
+#evidence details{border:1px solid var(--line);border-radius:8px;background:var(--card);margin:10px 0;padding:0 14px}
+#evidence summary{cursor:pointer;font-weight:600;padding:12px 0;font-size:16px}
+#evidence details[open] summary{border-bottom:1px solid var(--line);margin-bottom:12px}
+img{max-width:100%;height:auto}
+@media (max-width:860px){.who{grid-template-columns:1fr}}
+@media (max-width:520px){.bill,.lever-out{grid-template-columns:1fr}}
+select{max-width:100%}
+@media (max-width:520px){.sec-head{flex-wrap:wrap}}

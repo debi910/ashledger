@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-10 (IST), after independent review
+- Three reviews (industry expert, software engineer, hackathon judge). Fixes below.
+- Rename "honest %" to "Product-reuse %" and quote CEA's own Section 4.4 on mine filling.
+- Fines now summed plant by plant: Rs 3,317 crore official basis vs Rs 8,623 crore if dumping did not count (90% range 8,471-8,783); headline difference Rs 5,306 crore. CO2 headline set at 25% redirected (14.5 Mt); 58 Mt kept as a ceiling.
+- Fix the sector of 11 unmatched plants (SECTOR_OVERRIDE) and the two Sembcorp units' match.
+- Plants show the Monte Carlo median with a 90% range; breach ranks use average ties; Poisson p-value removed (it overstated significance).
+- run_all.sh runs the pipeline in the right order.
+- Standards table: drop the US EPA column, add a roads-as-fill sensitivity (47.57%).
+- Mass balance explains low ratios by imported coal or lignite where that applies; bunching reframed as reporting to the 100% target.
+- App restructured: who uses it, the cement lever near the top, evidence folded into sections, Mt units, keyboard-accessible table rows, escaped text, phone layout with no sideways scroll.
+- README notes the possible duplicate Export/Overburden row in Table 3.9.
+
 ## 2026-12-10 (IST)
 - Parse CEA Fly Ash Year Book 2026 (FY 2025-26) plant tables: 196 plants. All 16 state tables reconcile with the report's Grand Totals (3129.26 vs 3129.19 LMT generated; 101.32% utilisation).
 - Parse CEA 2024-25 report Annexure-1 (189 plants: sector, coordinates) and Table 4.2 (state x sector top-3 utilisation avenues).

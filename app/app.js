@@ -1,104 +1,47 @@
-// AshLedger front end. All numbers come from data/*.json, built by pipeline/ and eval/.
+// AshLedger front end. All numbers come from data/*.json, built by run_all.sh (pipeline/ and eval/).
 const $ = s => document.querySelector(s);
-const fmt = (x, d = 2) => x == null ? '—' : Number(x).toLocaleString('en-IN', { maximumFractionDigits: d, minimumFractionDigits: d });
+const fmt = (x, d = 2) => x == null || isNaN(x) ? '—' : Number(x).toLocaleString('en-IN', { maximumFractionDigits: d, minimumFractionDigits: d });
+const mt = lmt => lmt / 10; // 1 lakh tonnes = 0.1 million tonnes
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safeUrl = u => /^https:\/\//.test(u) ? u : '#';
 const COLORS = [[50, '#a8322b', 'under 50%'], [80, '#e07b39', '50-80%'], [100, '#c9b458', '80-100%'], [Infinity, '#3f6e5a', '100% or more']];
 const colorFor = p => COLORS.find(c => p < c[0])[1];
-let NAT, mode = 'honest_pct', plants = [], markers = new Map(), map;
+const dot = p => `<i class="dot" style="background:${colorFor(p)}"></i>`;
+const REUSE = 'honest_p50'; // displayed product-reuse estimate (median of calibrated range)
+let NAT, mode = REUSE, plants = [], markers = new Map(), map, EXACT = new Set();
 
 Promise.all(['data/national.json', 'data/plants.json', 'data/breach_eval.json', 'data/breaches.json', 'data/bunching.json', 'data/mass_balance.json']
   .map(u => fetch(u).then(r => r.json()))).then(([nat, pl, ev, br, bu, mb]) => {
-  plants = pl; NAT = nat;
-  hero(nat); satellite(); lever(nat); standards(nat, pl); bunching(bu); massBalance(mb); initMap(); drawMarkers(); legend(); table(); scorer(); breaches(ev, br);
-  const cap = pl.reduce((s, p) => s + p.disposed_lmt, 0) / nat.disposal_lmt;
-  $('#m-cap').textContent = Math.round(cap * 100) + '%';
+  NAT = nat;
+  plants = pl.map(p => ({ ...p, disposed_est: Math.max(0, p.ash_util_lmt - p[REUSE] / 100 * p.ash_gen_lmt), gap: p.official_pct - p[REUSE] }));
+  hero(nat); lever(nat); initMap(); drawMarkers(); legend(); table();
+  standards(nat, plants); bunching(bu); massBalance(mb); satellite(); scorer(); breaches(ev, br);
+  const u = nat.uncertainty;
+  $('#m-fine-off').textContent = `₹${fmt(u.plant_fine_cr_official_basis, 0)} crore`;
+  $('#m-fine-hon').textContent = `₹${fmt(u.plant_fine_cr[1], 0)} crore, 90% range ₹${fmt(u.plant_fine_cr[0], 0)}-${fmt(u.plant_fine_cr[2], 0)} crore`;
 });
 
 function hero(n) {
+  const u = n.uncertainty;
   $('#h-off').textContent = fmt(n.official_pct) + '%';
   $('#h-hon').textContent = fmt(n.honest_pct) + '%';
-  $('#h-disp').textContent = fmt(n.disposal_lmt);
+  $('#h-disp').textContent = fmt(mt(n.disposal_lmt), 1) + ' million tonnes';
   $('#h-share').textContent = fmt(n.disposal_share * 100, 1) + '%';
-  $('#h-fine').textContent = '₹' + fmt(n.fine_cr, 0) + ' crore';
-  $('#h-co2').textContent = fmt(n.co2_mt_if_all_dumped_to_cement, 0) + ' Mt CO2';
-  $('#sectors').innerHTML = n.sectors.map(s => `
-    <div class="sec"><h3>${s.sector} sector plants</h3>
-      <div class="row"><span>Official</span><span>${fmt(s.official_pct)}%</span></div>
-      <div class="bar"><i style="width:${Math.min(100, s.official_pct)}%;background:#8f897e"></i></div>
-      <div class="row"><span>Honest</span><span>${fmt(s.honest_pct)}%</span></div>
-      <div class="bar"><i style="width:${Math.min(100, s.honest_pct)}%;background:#f59e6b"></i></div>
-      <div class="big">${fmt(s.disposal_share * 100, 1)}% of its "utilised" ash was dumped (${fmt(s.disposal_lmt)} LMT) · fine exposure ₹${fmt(s.fine_cr, 0)} cr</div>
-    </div>`).join('');
-}
-
-function standards(n, pl) {
-  const below = (grp, k) => grp.filter(p => p[k] < 80).length;
-  const row = (name, o, grp) => `<tr><td>${name}</td><td class="n">${fmt(o.official_pct)}%</td><td class="n"><b>${fmt(o.eu_recycling_pct)}%</b></td><td class="n">${fmt(o.eu_recovery_incl_backfill_pct)}%</td><td class="n"><b>${fmt(o.us_beneficial_pct)}%</b></td><td class="n">${below(grp, 'official_pct')} → <b style="color:var(--dump)">${below(grp, 'honest_pct')}</b> of ${grp.length}</td></tr>`;
-  $('#stbl tbody').innerHTML = row('India', { official_pct: n.official_pct, ...n.standards }, pl) +
-    n.sectors.map(s => row(s.sector + ' sector', s, pl.filter(p => p.sector === s.sector))).join('');
-}
-
-function bunching(b) {
-  const W = 640, H = 260, m = { l: 34, r: 10, t: 12, b: 30 };
-  const bins = b.hist.bins, ob = b.hist.observed, cf = b.hist.counterfactual;
-  const ymax = Math.max(...ob) * 1.05, bw = (W - m.l - m.r) / bins.length;
-  const X = i => m.l + i * bw, Y = v => H - m.b - v / ymax * (H - m.t - m.b);
-  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Histogram of plant utilisation percent with fitted counterfactual curve">`;
-  [0, 10, 20, 30, 40].filter(v => v < ymax).forEach(v => svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e3ded4"/><text x="${m.l - 6}" y="${Y(v) + 4}" font-size="10" text-anchor="end" fill="#6b665e">${v}</text>`);
-  bins.forEach((c, i) => {
-    const inW = c >= b.window[0] && c < b.window[1];
-    const h = H - m.b - Y(ob[i]);
-    if (ob[i] > 0) svg += `<rect x="${X(i) + 1}" y="${Y(ob[i])}" width="${bw - 2}" height="${h}" rx="1.5" fill="${inW ? '#a8322b' : '#9b958a'}"><title>${c - 0.5}-${c + 0.5}%: ${ob[i]} plants (smooth curve expects ${cf[i].toFixed(1)})</title></rect>`;
-  });
-  svg += `<polyline fill="none" stroke="#1f1d1a" stroke-width="2" points="${bins.map((c, i) => `${X(i) + bw / 2},${Y(cf[i])}`).join(' ')}"/>`;
-  [50, 75, 100, 125, 150].forEach(v => { const i = v - bins[0] + 0.5; svg += `<text x="${X(i)}" y="${H - 10}" font-size="10" text-anchor="middle" fill="#6b665e">${v}%</text>`; });
-  svg += `</svg><div class="legend"><span><i style="background:#9b958a"></i>plants per 1-pt bin</span><span><i style="background:#a8322b"></i>99-101% window</span><span><i style="background:#1f1d1a;border-radius:0;height:2px"></i>smooth counterfactual</span></div>`;
-  $('#hist').innerHTML = svg;
-  $('#bunch-out').innerHTML = `<div class="bstat"><div class="v">${b.observed_in_window} vs ${fmt(b.counterfactual_in_window, 1)}</div><div class="small muted">plants in the 99-101% window, observed vs expected from the smooth curve (${b.ratio}×)</div></div>
-    <div class="k"><span>Excess plants (95% bootstrap CI)</span><b>${fmt(b.excess, 1)} (${fmt(b.excess_ci95[0], 1)}-${fmt(b.excess_ci95[1], 1)})</b></div>
-    <div class="k"><span>Report exactly 100.00%</span><b>${b.exact_100} plants</b></div>
-    <div class="k"><span>Expected at exactly 100.00%</span><b>${fmt(b.expected_exact_100, 2)}</b></div>
-    <div class="k"><span>Chance of 35 by luck (Poisson)</span><b>p &lt; 10<sup>${Math.ceil(b.exact_100_poisson_log10p / 10) * 10}</sup></b></div>
-    <div class="k"><span>Robustness: 15 fits (degree 3-7, 3 windows)</span><b>${b.robust_min_ratio}× or more</b></div>
-    <div class="k"><span>Jump just above 100%? (Cattaneo-Jansson-Ma test)</span><b>No, p = ${b.cjm_p}</b></div>
-    <p class="small muted">Read together: plants are not nudged just over 100%. Instead, a large group reports ash used as exactly equal to ash made, a heap at one value.</p>
-    <p class="small muted">${b.n} plants. Utilisation is printed to two decimals, so "exactly 100.00%" means ash used equals ash made to within 0.005%.</p>`;
-  EXACT = new Set(b.exact_100_plants);
-  $('#exact-list').textContent = b.exact_100_plants.map(titleCase).join(', ') + '.';
-}
-let EXACT = new Set();
-
-function massBalance(rows) {
-  const r = rows.filter(r => r.sector !== 'All' && r.flag !== 'in range').sort((a, b) => a.implied_ash_pct - b.implied_ash_pct);
-  $('#mbtbl tbody').innerHTML = r.map(x => `<tr><td>${x.state} · ${x.sector}</td><td class="n">${fmt(x.coal_lmt)}</td><td class="n">${fmt(x.ash_gen_lmt)}</td>
-    <td class="n" style="font-weight:600;color:${x.flag === 'in range' ? 'inherit' : 'var(--dump)'}">${fmt(x.implied_ash_pct, 1)}%</td><td class="n">${fmt(x.official_pct)}%</td>
-    <td class="n">${x.util_pct_if_35pct_ash != null ? fmt(x.util_pct_if_35pct_ash) + '%' : '—'}</td>
-    <td class="small">${x.flag === 'above 50%' ? 'Above CEA\'s own 50% ceiling: likely a reporting error. ' : ''}${x.lignite_plants.length ? 'Includes lignite: ' + x.lignite_plants.map(titleCase).join(', ') : (x.flag === 'below 35%' ? 'No lignite plant; check for imported coal' : '')}</td></tr>`).join('');
-}
-
-// Satellite pairs. Scenes picked as cloud-free (< 0.3% cloud pixels) dry-season dates from NASA GIBS HLS S30.
-const SAT = [
-  { name: 'Sasan, Madhya Pradesh', lat: 23.962, lon: 82.64, dates: ['2019-02-05', '2026-02-03'],
-    note: 'Official 77.04%, honest 30.53%. Site of the April 2020 dyke breach. The eastern ash compartment looks almost fully covered with dry ash by 2026.' },
-  { name: 'Tamnar (OP Jindal), Chhattisgarh', lat: 22.12, lon: 83.456, dates: ['2019-02-10', '2026-02-08'],
-    note: 'Official 108.27% (Stage II), honest 30.82%. The ash pond north of the plant is still in use in 2026 and still holds water and ash.' },
-];
-const gibs = (lat, lon, d, h = 0.035, px = 512) => `https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&STYLES=&CRS=EPSG:4326&BBOX=${lat - h},${lon - h},${lat + h},${lon + h}&WIDTH=${px}&HEIGHT=${px}&FORMAT=image/jpeg&TIME=${d}`;
-function satellite() {
-  $('#sat').innerHTML = SAT.map(s => `<div><h3>${s.name}</h3><div class="pair">${s.dates.map(d => `<figure><img loading="lazy" alt="${s.name} on ${d}, true-colour satellite image" src="${gibs(s.lat, s.lon, d)}"><figcaption>${d}</figcaption></figure>`).join('')}</div><p class="small">${s.note}</p></div>`).join('');
+  $('#h-fine').textContent = '₹' + fmt(u.plant_fine_cr[1] - u.plant_fine_cr_official_basis, 0) + ' crore';
+  $('#h-co2').textContent = fmt(n.disposal_lmt * 0.25 * 1e5 * n.co2_per_t_clinker / 1e6, 1) + ' Mt CO2';
 }
 
 function lever(n) {
   const upd = () => {
     const f = $('#slider').value / 100, moved = n.disposal_lmt * f;
     const co2 = moved * 1e5 * n.co2_per_t_clinker / 1e6;
-    const fine = moved * 10;
     const hon = (n.util_lmt - n.disposal_lmt + moved) / n.gen_lmt * 100;
     $('#s-pct').textContent = Math.round(f * 100) + '%';
-    $('#s-t').textContent = fmt(moved, 0);
+    $('#s-t').textContent = fmt(mt(moved), 1);
     $('#s-co2').textContent = fmt(co2, 1);
-    $('#s-fine').textContent = '₹' + fmt(fine, 0);
+    $('#s-fine').textContent = '₹' + fmt(moved * 10, 0);
     $('#s-hon').textContent = fmt(hon, 1) + '%';
-    $('#s-ctx').textContent = `Today ${fmt(n.avenues['Cement (PPC)'], 0)} lakh tonnes of ash already go into cement (CEA Table 3.2). This scenario adds ${fmt(moved, 0)} lakh tonnes on top, ${fmt(moved / n.avenues['Cement (PPC)'] * 100, 0)}% more than today. 1 lakh tonnes = 100,000 t.`;
+    $('#s-ctx').textContent = `Today ${fmt(mt(n.avenues['Cement (PPC)']), 1)} million tonnes of ash already go into cement (CEA Table 3.2). This scenario adds ${fmt(mt(moved), 1)} million tonnes, ${fmt(moved / n.avenues['Cement (PPC)'] * 100, 0)}% more than today.`;
   };
   $('#slider').oninput = upd; upd();
 }
@@ -109,7 +52,7 @@ function initMap() {
     attribution: '&copy; OpenStreetMap contributors &copy; CARTO', subdomains: 'abcd', maxZoom: 12
   }).addTo(map);
   $('#t-off').onclick = () => setMode('official_pct');
-  $('#t-hon').onclick = () => setMode('honest_pct');
+  $('#t-hon').onclick = () => setMode(REUSE);
   const un = plants.filter(p => p.lat == null);
   $('#unmapped').textContent = `Not on the map (newer plants with no coordinates in CEA's 2024-25 list): ` +
     un.map(p => `${titleCase(p.plant)} (${fmt(p.official_pct)}%)`).join(', ') + '. They are in the table below.';
@@ -117,8 +60,8 @@ function initMap() {
 
 function setMode(m) {
   mode = m;
-  $('#t-off').classList.toggle('on', m === 'official_pct');
-  $('#t-hon').classList.toggle('on', m === 'honest_pct');
+  $('#t-off').classList.toggle('on', m === 'official_pct'); $('#t-off').setAttribute('aria-pressed', m === 'official_pct');
+  $('#t-hon').classList.toggle('on', m === REUSE); $('#t-hon').setAttribute('aria-pressed', m === REUSE);
   drawMarkers();
 }
 
@@ -129,7 +72,7 @@ function drawMarkers() {
       radius: 3 + Math.sqrt(p.ash_gen_lmt) * 1.6, color: '#1f1d1a', weight: .6,
       fillColor: colorFor(p[mode]), fillOpacity: .82
     }).addTo(map);
-    m.bindTooltip(`${titleCase(p.plant)}: ${fmt(p[mode])}%`);
+    m.bindTooltip(`${esc(titleCase(p.plant))}: ${fmt(p[mode])}%`);
     m.on('click', () => showCard(p));
     markers.set(p.id, m);
   });
@@ -140,37 +83,102 @@ function legend() {
 }
 
 function showCard(p) {
-  const av = p.avenues.map(([n, v]) => `<div class="k"><span>${n}${['Mine', 'Low Lying Area', 'Overburden'].includes(n) ? ' <span class="tag proxy">DISPOSAL</span>' : ''}</span><b>${fmt(v)}%</b></div>`).join('');
+  const DISP = ['Mine', 'Low Lying Area', 'Overburden'];
+  const av = p.avenues.map(([n, v]) => `<div class="k"><span>${esc(n)}${DISP.includes(n) ? ' <span class="tag proxy">DISPOSAL</span>' : ''}</span><b>${fmt(v)}%</b></div>`).join('');
   $('#card').innerHTML = `
-    <h3>${titleCase(p.plant)}</h3>${EXACT.has(p.plant) ? '<span class="badge">Reports exactly 100.00%</span>' : ''}
-    <div class="muted">${p.utility} · ${p.state} · ${p.sector}${p.sector_src === 'guess' ? ' (sector inferred from owner)' : ''} · ${fmt(p.capacity_mw, 0)} MW</div>
+    <h3>${esc(titleCase(p.plant))}</h3>${EXACT.has(p.plant) ? '<span class="badge">Reports exactly 100.00%</span>' : ''}
+    <div class="muted">${esc(p.utility)} · ${esc(p.state)} · ${esc(p.sector)} · ${fmt(p.capacity_mw, 0)} MW</div>
     <div class="pct2"><div><div class="muted small">Official</div><div class="v">${fmt(p.official_pct)}%</div></div>
-      <div><div class="muted small">Honest</div><div class="v" style="color:${colorFor(p.honest_pct)}">${fmt(p.honest_pct)}%</div><div class="small muted">90% range ${fmt(p.honest_p05, 1)}-${fmt(p.honest_p95, 1)}%</div></div></div>
-    <div class="k"><span>Ash generated <span class="tag real">REAL</span></span><b>${fmt(p.ash_gen_lmt)} LMT</b></div>
-    <div class="k"><span>Ash reported used <span class="tag real">REAL</span></span><b>${fmt(p.ash_util_lmt)} LMT</b></div>
-    <div class="k"><span>Of which dumped <span class="tag proxy">PROXY</span></span><b>${fmt(p.disposed_lmt)} LMT</b></div>
-    <div class="k"><span>Not reused this year <span class="tag proxy">PROXY</span></span><b>${fmt(p.unaccounted_lmt)} LMT</b></div>
-    <div class="k"><span>Fine exposure at ₹1,000/t, official → honest</span><b>₹${fmt(p.official_fine_cr, 0)} → <span style="color:var(--dump)">₹${fmt(p.fine_cr, 0)}</span> cr</b></div>
-    <p class="small muted" style="margin:10px 0 4px">Top uses for ${p.avenue_src.replace('/', ', ')} plants, FY 2024-25 (group average):</p>
+      <div><div class="muted small">Product reuse (estimate)</div><div class="v">${dot(p[REUSE])}${fmt(p[REUSE], 1)}%</div><div class="small muted">range ${fmt(p.honest_p05, 1)}-${fmt(p.honest_p95, 1)}%</div></div></div>
+    <div class="k"><span>Ash generated <span class="tag real">REAL</span></span><b>${fmt(mt(p.ash_gen_lmt))} Mt</b></div>
+    <div class="k"><span>Ash reported used <span class="tag real">REAL</span></span><b>${fmt(mt(p.ash_util_lmt))} Mt</b></div>
+    <div class="k"><span>Of which dumped <span class="tag proxy">ESTIMATE</span></span><b>${fmt(mt(p.disposed_est))} Mt</b></div>
+    <div class="k"><span>Fine at ₹1,000/t: official → if dumping didn't count</span><b>₹${fmt(p.official_fine_cr, 0)} → ₹${fmt(p.fine_cr_p50, 0)} cr</b></div>
+    <p class="small muted" style="margin:10px 0 4px">Mix of uses for ${esc(p.avenue_src.replace('/', ', '))} plants, FY 2024-25 (group average, top three):</p>
     ${av || '<p class="small muted">No group data.</p>'}
-    <p class="small muted">Source: CEA Year Book 2026, Table ${p.yb_table}, p.${p.yb_page}. 1 LMT = 1 lakh tonnes = 100,000 t.</p>`;
+    <p class="small muted">The estimate assumes this plant matches its group (mix from CEA 2024-25 report, Table 4.2). Plant figures: CEA Year Book 2026, Table ${esc(p.yb_table)}, p.${p.yb_page}.</p>`;
 }
 
 function table() {
   const draw = () => {
     const k = $('#sort').value;
-    const val = p => k === 'gap' ? p.official_pct - p.honest_pct : p[k];
-    const rows = [...plants].sort((a, b) => val(b) - val(a)).slice(0, 20);
-    $('#rank tbody').innerHTML = rows.map((p, i) => `<tr data-id="${p.id}"><td>${i + 1}</td><td>${titleCase(p.plant)}</td><td>${p.state} · ${p.sector}</td>
-      <td class="n">${fmt(p.ash_gen_lmt)}</td><td class="n">${fmt(p.official_pct)}%</td>
-      <td class="n" style="color:${colorFor(p.honest_pct)};font-weight:600">${fmt(p.honest_pct)}% <span class="small muted" style="font-weight:400">(${fmt(p.honest_p05, 0)}-${fmt(p.honest_p95, 0)})</span></td><td class="n">${fmt(p.disposed_lmt)}</td><td class="n">${fmt(p.official_fine_cr, 0)} → <b style="color:var(--dump)">${fmt(p.fine_cr, 0)}</b></td></tr>`).join('');
-    $('#rank tbody').querySelectorAll('tr').forEach(tr => tr.onclick = () => {
-      const p = plants.find(x => x.id == tr.dataset.id); showCard(p);
-      if (p.lat != null) { map.setView([p.lat, p.lon], 8); }
-      $('#map-sec').scrollIntoView({ behavior: 'smooth' });
+    const rows = [...plants].sort((a, b) => b[k] - a[k]).slice(0, 20);
+    $('#rank tbody').innerHTML = rows.map((p, i) => `<tr tabindex="0" data-id="${p.id}"><td>${i + 1}</td><td>${esc(titleCase(p.plant))}</td><td>${esc(p.state)} · ${esc(p.sector)}</td>
+      <td class="n">${fmt(mt(p.ash_gen_lmt))}</td><td class="n">${fmt(p.official_pct)}%</td>
+      <td class="n">${dot(p[REUSE])}<b>${fmt(p[REUSE], 1)}%</b> <span class="small muted">(${fmt(p.honest_p05, 0)}-${fmt(p.honest_p95, 0)})</span></td>
+      <td class="n">${fmt(p.official_fine_cr, 0)} → <b>${fmt(p.fine_cr_p50, 0)}</b></td></tr>`).join('');
+    $('#rank tbody').querySelectorAll('tr').forEach(tr => {
+      const open = () => {
+        const p = plants.find(x => x.id == tr.dataset.id); showCard(p);
+        if (p.lat != null) map.setView([p.lat, p.lon], 8);
+        $('#map-sec').scrollIntoView({ behavior: 'smooth' });
+      };
+      tr.onclick = open; tr.onkeydown = e => { if (e.key === 'Enter') open(); };
     });
   };
   $('#sort').onchange = draw; draw();
+}
+
+function standards(n, pl) {
+  const below = grp => grp.filter(p => p.official_pct < 80).length;
+  const belowR = grp => grp.filter(p => p[REUSE] < 80).length;
+  const row = (name, o, grp) => `<tr><td>${name}</td><td class="n">${fmt(o.official_pct)}%</td><td class="n"><b>${fmt(o.eu_recycling_pct)}%</b></td><td class="n">${fmt(o.product_reuse_excl_roads_pct)}%</td><td class="n">${below(grp)} → <b>${belowR(grp)}</b> of ${grp.length}</td></tr>`;
+  $('#stbl tbody').innerHTML = row('India', { official_pct: n.official_pct, ...n.standards }, pl) +
+    n.sectors.map(s => row(s.sector + ' sector', s, pl.filter(p => p.sector === s.sector))).join('');
+}
+
+function bunching(b) {
+  const W = 640, H = 260, m = { l: 34, r: 10, t: 12, b: 30 };
+  const bins = b.hist.bins, ob = b.hist.observed, cf = b.hist.counterfactual;
+  const ymax = Math.max(...ob) * 1.05, bw = (W - m.l - m.r) / bins.length;
+  const X = i => m.l + i * bw, Y = v => H - m.b - v / ymax * (H - m.t - m.b);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Histogram of plant utilisation percent with fitted smooth curve">`;
+  [0, 10, 20, 30, 40].filter(v => v < ymax).forEach(v => svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e3ded4"/><text x="${m.l - 6}" y="${Y(v) + 4}" font-size="10" text-anchor="end" fill="#6b665e">${v}</text>`);
+  bins.forEach((c, i) => {
+    const inW = c >= b.window[0] && c < b.window[1];
+    if (ob[i] > 0) svg += `<rect x="${X(i) + 1}" y="${Y(ob[i])}" width="${bw - 2}" height="${H - m.b - Y(ob[i])}" rx="1.5" fill="${inW ? '#a8322b' : '#9b958a'}"><title>${c - 0.5}-${c + 0.5}%: ${ob[i]} plants (smooth curve expects ${cf[i].toFixed(1)})</title></rect>`;
+  });
+  svg += `<polyline fill="none" stroke="#1f1d1a" stroke-width="2" points="${bins.map((c, i) => `${X(i) + bw / 2},${Y(cf[i])}`).join(' ')}"/>`;
+  [50, 75, 100, 125, 150].forEach(v => { const i = v - bins[0] + 0.5; svg += `<text x="${X(i)}" y="${H - 10}" font-size="10" text-anchor="middle" fill="#6b665e">${v}%</text>`; });
+  svg += `</svg><div class="legend"><span><i style="background:#9b958a"></i>plants per 1-point bin</span><span><i style="background:#a8322b"></i>99-101% window</span><span><i style="background:#1f1d1a;border-radius:0;height:2px"></i>smooth curve</span></div>`;
+  $('#hist').innerHTML = svg;
+  $('#bunch-out').innerHTML = `<div class="bstat"><div class="v">${b.observed_in_window} vs ${fmt(b.counterfactual_in_window, 1)}</div><div class="small muted">plants in the 99-101% window, observed vs expected from the smooth curve (${b.ratio}×)</div></div>
+    <div class="k"><span>Excess plants (95% bootstrap interval)</span><b>${fmt(b.excess, 1)} (${fmt(b.excess_ci95[0], 1)}-${fmt(b.excess_ci95[1], 1)})</b></div>
+    <div class="k"><span>Report exactly 100.00%</span><b>${b.exact_100} plants</b></div>
+    <div class="k"><span>Holds across 15 curve choices</span><b>${b.robust_min_ratio}× or more</b></div>
+    <div class="k"><span>Jump just above 100%? (Cattaneo-Jansson-Ma test)</span><b>No, p = ${b.cjm_p}</b></div>
+    <p class="small muted">Plants are not nudged just over 100%. A large group reports ash used as exactly equal to ash made.</p>`;
+  EXACT = new Set(b.exact_100_plants);
+  $('#exact-list').textContent = b.exact_100_plants.map(titleCase).join(', ') + '.';
+}
+
+const IMPORTED = /MUNDRA|UDUPI|SALAYA|SIMHAPURI|THAMMINAPATNAM|SEMBCORP|HINDUJA|ILFS|MUTIARA|SEPC|OPG|TROMBAY|DAHANU|^APL$|HALDIA|BUDGE|VIJAYANAGAR|JSW/i;
+function massBalance(rows) {
+  const r = rows.filter(r => r.sector !== 'All' && r.flag !== 'in range').sort((a, b) => a.implied_ash_pct - b.implied_ash_pct);
+  $('#mbtbl tbody').innerHTML = r.map(x => {
+    const grp = plants.filter(p => p.state === x.state && p.sector === x.sector);
+    const imp = grp.filter(p => IMPORTED.test(p.plant)).map(p => titleCase(p.plant));
+    const why = x.flag === 'above 50%' ? 'Above CEA\'s own 50% ceiling: possibly an error in the source table.'
+      : [x.lignite_plants.length ? 'Lignite: ' + x.lignite_plants.map(titleCase).join(', ') : '', imp.length ? 'Coastal plants likely on imported coal: ' + imp.join(', ') : ''].filter(Boolean).join('. ') || 'No lignite or coastal plant: worth asking why.';
+    return `<tr><td>${esc(x.state)} · ${esc(x.sector)}</td><td class="n">${fmt(mt(x.coal_lmt))}</td><td class="n">${fmt(mt(x.ash_gen_lmt))}</td>
+      <td class="n"><b>${fmt(x.implied_ash_pct, 1)}%</b></td><td class="n">${fmt(x.official_pct)}%</td><td class="small">${esc(why)}</td></tr>`;
+  }).join('');
+}
+
+// Satellite pairs: cloud-free dry-season dates from NASA GIBS HLS S30 (checked < 0.3% cloud pixels).
+const SAT = [
+  { key: 'SASAN POWER LIMITED', name: 'Sasan, Madhya Pradesh', lat: 23.962, lon: 82.64, dates: ['2019-02-05', '2026-02-03'],
+    note: 'Site of the April 2020 dyke breach. The eastern ash compartment looks almost fully covered with dry ash by 2026.' },
+  { key: 'O.P. JINDAL SUPER TPP(STAGE-II)', name: 'Tamnar (OP Jindal), Chhattisgarh', lat: 22.12, lon: 83.456, dates: ['2019-02-10', '2026-02-08'],
+    note: 'The ash pond north of the plant is still in use in 2026 and still holds water and ash.' },
+];
+const gibs = (lat, lon, d, h = 0.035, px = 512) => `https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&STYLES=&CRS=EPSG:4326&BBOX=${lat - h},${lon - h},${lat + h},${lon + h}&WIDTH=${px}&HEIGHT=${px}&FORMAT=image/jpeg&TIME=${d}`;
+function satellite() {
+  $('#sat').innerHTML = SAT.map(s => {
+    const p = plants.find(x => x.plant === s.key);
+    const nums = p ? `Official ${fmt(p.official_pct)}%; product-reuse estimate ${fmt(p[REUSE], 1)}% (group estimate). ` : '';
+    return `<div><h3>${s.name}</h3><div class="pair">${s.dates.map(d => `<figure><img loading="lazy" alt="${s.name} on ${d}, true-colour satellite image" src="${gibs(s.lat, s.lon, d)}"><figcaption>${d}</figcaption></figure>`).join('')}</div><p class="small">${nums}${s.note}</p></div>`;
+  }).join('');
 }
 
 // Plant disclosure scorer. Sample = NLC TPS-II Expansion, March 2026 monthly report (tonnes).
@@ -195,11 +203,11 @@ function scorer() {
     $('#score-out').innerHTML = gen ? `
       <h3>Result</h3>
       <div class="k"><span>Would be reported as "utilised"</span><b>${fmt(pc(used))}%</b></div>
-      <div class="k"><span>Honest: product reuse only</span><b style="color:var(--reuse)">${fmt(pc(r))}%</b></div>
-      <div class="k"><span>Honest + grey zone</span><b>${fmt(pc(r + gr))}%</b></div>
-      <div class="k"><span>Disposed (land, mines, pond)</span><b style="color:var(--dump)">${fmt(pc(d))}%</b></div>
+      <div class="k"><span>Product reuse only</span><b>${fmt(pc(r))}%</b></div>
+      <div class="k"><span>Product reuse + grey zone</span><b>${fmt(pc(r + gr))}%</b></div>
+      <div class="k"><span>Disposed (land, mines, pond)</span><b>${fmt(pc(d))}%</b></div>
       <div class="stack"><i style="width:${r / tot * 100}%;background:var(--reuse)"></i><i style="width:${gr / tot * 100}%;background:var(--grey)"></i><i style="width:${d / tot * 100}%;background:var(--dump)"></i></div>
-      <p class="small muted">Computed in your browser from the numbers on the left. Nothing is sent anywhere.</p>` : '<p class="muted">Enter ash generated to score.</p>';
+      <p class="small muted">Computed in your browser. Nothing is sent anywhere.</p>` : '<p class="muted">Enter ash generated to score.</p>';
   };
   $('#form').oninput = calc;
   $('#f-clear').onclick = () => { FIELDS.forEach(([k]) => $('#f-' + k).value = ''); calc(); };
@@ -210,8 +218,8 @@ function scorer() {
 function breaches(ev, br) {
   const by = Object.fromEntries(br.map(b => [b.yearbook_plant + b.date, b]));
   $('#btable tbody').innerHTML = ev.rows.map(r => {
-    const b = by[r.plant + r.date];
-    return `<tr><td>${r.date}</td><td>${titleCase(r.plant)}</td><td>${b.event} <a href="${b.source_url}" target="_blank" rel="noopener">source</a></td><td class="n">${fmt(r.official_pct)}%</td><td class="n">${fmt(r.honest_pct)}%</td></tr>`;
+    const b = by[r.plant + r.date], p = plants.find(x => x.plant === r.plant);
+    return `<tr><td>${r.date}</td><td>${esc(titleCase(r.plant))}</td><td>${esc(b.event)} <a href="${safeUrl(b.source_url)}" target="_blank" rel="noopener">source</a></td><td class="n">${fmt(r.official_pct)}%</td><td class="n">${fmt(p ? p[REUSE] : null, 1)}%</td></tr>`;
   }).join('');
   $('#verdict').textContent = `Ranked among 196 plants, these seven sit in the top quarter ${ev.topq_official}/7 times by low official %, ${ev.topq_unreused}/7 by ash not reused, and ${ev.topq_size}/7 by plant size alone. Size explains it as well as our numbers, so we make no prediction claim.`;
 }
