@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-10 (IST), evening: held-out backtest
+- Transcribe the 17 FY 2025-26 state avenue pies from the Year Book (Figures 5.2-5.34); they reproduce the national disposal total (701.3 vs 700.35 LMT).
+- Backtest (eval/backtest_states.py): our estimate misses each state's real dumping share by 5.4 pp vs 13.7 (sector average), 15.7 (national average) and 19.9 (trust the official %); Spearman 0.88 vs 0.53, 0.22, -0.46. Bootstrap gap vs best baseline 2.4-14.8 pp.
+- Rake plant estimates to all 17 state pies and 3 sector totals (IPF). Leave-one-state-out score for the raked model dropped as leaky.
+- Plant-level fine headline moves from Rs 5,306 to Rs 5,492 crore a year (90% range of the total 8,626-9,001 vs 3,317 official basis).
+- App: new "Tested against numbers it never saw" section.
+
 ## 2026-12-10 (IST), after independent review
 - Three reviews (industry expert, software engineer, hackathon judge). Fixes below.
 - Rename "honest %" to "Product-reuse %" and quote CEA's own Section 4.4 on mine filling.

@@ -1,0 +1,178 @@
+{
+"Andhra Pradesh|Central": {
+"raked": 0.0296,
+"prior": 0.011
+},
+"Andhra Pradesh|State": {
+"raked": 0.0434,
+"prior": 0.0204
+},
+"Andhra Pradesh|Private": {
+"raked": 0.1008,
+"prior": 0.0564
+},
+"Assam|Central": {
+"raked": 0.0,
+"prior": 0.0056
+},
+"Bihar|Central": {
+"raked": 0.0,
+"prior": 0.0373
+},
+"Chhattisgarh|Central": {
+"raked": 0.2823,
+"prior": 0.1693
+},
+"Chhattisgarh|State": {
+"raked": 0.4456,
+"prior": 0.3377
+},
+"Chhattisgarh|Private": {
+"raked": 0.8515,
+"prior": 0.7663
+},
+"Gujarat|State": {
+"raked": 0.0419,
+"prior": 0.0531
+},
+"Gujarat|Private": {
+"raked": 0.0636,
+"prior": 0.0957
+},
+"Haryana|Central": {
+"raked": 0.0,
+"prior": 0.0124
+},
+"Haryana|State": {
+"raked": 0.0,
+"prior": 0.0264
+},
+"Haryana|Private": {
+"raked": 0.0,
+"prior": 0.0
+},
+"Jharkhand|Central": {
+"raked": 0.0491,
+"prior": 0.034
+},
+"Jharkhand|State": {
+"raked": 1.0,
+"prior": 0.978
+},
+"Jharkhand|Private": {
+"raked": 0.4381,
+"prior": 0.455
+},
+"Karnataka|Central": {
+"raked": 0.0,
+"prior": 0.0061
+},
+"Karnataka|State": {
+"raked": 0.0,
+"prior": 0.0
+},
+"Karnataka|Private": {
+"raked": 0.0,
+"prior": 0.0433
+},
+"Maharashtra|Central": {
+"raked": 0.1347,
+"prior": 0.0842
+},
+"Maharashtra|State": {
+"raked": 0.0961,
+"prior": 0.0759
+},
+"Maharashtra|Private": {
+"raked": 0.3739,
+"prior": 0.3507
+},
+"Madhya Pradesh|Central": {
+"raked": 0.2616,
+"prior": 0.2463
+},
+"Madhya Pradesh|State": {
+"raked": 0.0956,
+"prior": 0.1138
+},
+"Madhya Pradesh|Private": {
+"raked": 0.4588,
+"prior": 0.6484
+},
+"Odisha|Central": {
+"raked": 0.1463,
+"prior": 0.2436
+},
+"Odisha|State": {
+"raked": 0.1294,
+"prior": 0.2725
+},
+"Odisha|Private": {
+"raked": 0.1571,
+"prior": 0.3927
+},
+"Punjab|State": {
+"raked": 0.0,
+"prior": 0.0202
+},
+"Punjab|Private": {
+"raked": 0.0,
+"prior": 0.1056
+},
+"Rajasthan|Central": {
+"raked": 0.1415,
+"prior": 0.1782
+},
+"Rajasthan|State": {
+"raked": 0.0085,
+"prior": 0.0135
+},
+"Rajasthan|Private": {
+"raked": 0.0078,
+"prior": 0.0148
+},
+"Tamil Nadu|Central": {
+"raked": 0.018,
+"prior": 0.017
+},
+"Tamil Nadu|State": {
+"raked": 0.0023,
+"prior": 0.0027
+},
+"Tamil Nadu|Private": {
+"raked": 0.012,
+"prior": 0.0171
+},
+"Telangana|Central": {
+"raked": 0.0431,
+"prior": 0.069
+},
+"Telangana|State": {
+"raked": 0.0766,
+"prior": 0.1549
+},
+"Uttar Pradesh|Central": {
+"raked": 0.0838,
+"prior": 0.0461
+},
+"Uttar Pradesh|State": {
+"raked": 0.5087,
+"prior": 0.3535
+},
+"Uttar Pradesh|Private": {
+"raked": 0.2549,
+"prior": 0.2103
+},
+"West Bengal|Central": {
+"raked": 0.2763,
+"prior": 0.225
+},
+"West Bengal|State": {
+"raked": 0.3821,
+"prior": 0.3933
+},
+"West Bengal|Private": {
+"raked": 0.1101,
+"prior": 0.1346
+}
+}

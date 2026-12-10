@@ -10,12 +10,12 @@ const dot = p => `<i class="dot" style="background:${colorFor(p)}"></i>`;
 const REUSE = 'honest_p50'; // displayed product-reuse estimate (median of calibrated range)
 let NAT, mode = REUSE, plants = [], markers = new Map(), map, EXACT = new Set();
 
-Promise.all(['data/national.json', 'data/plants.json', 'data/breach_eval.json', 'data/breaches.json', 'data/bunching.json', 'data/mass_balance.json']
-  .map(u => fetch(u).then(r => r.json()))).then(([nat, pl, ev, br, bu, mb]) => {
+Promise.all(['data/national.json', 'data/plants.json', 'data/breach_eval.json', 'data/breaches.json', 'data/bunching.json', 'data/mass_balance.json', 'data/backtest.json']
+  .map(u => fetch(u).then(r => r.json()))).then(([nat, pl, ev, br, bu, mb, bt]) => {
   NAT = nat;
   plants = pl.map(p => ({ ...p, disposed_est: Math.max(0, p.ash_util_lmt - p[REUSE] / 100 * p.ash_gen_lmt), gap: p.official_pct - p[REUSE] }));
   hero(nat); lever(nat); initMap(); drawMarkers(); legend(); table();
-  standards(nat, plants); bunching(bu); massBalance(mb); satellite(); scorer(); breaches(ev, br);
+  standards(nat, plants); bunching(bu); massBalance(mb); satellite(); scorer(); breaches(ev, br); backtest(bt);
   const u = nat.uncertainty;
   $('#m-fine-off').textContent = `₹${fmt(u.plant_fine_cr_official_basis, 0)} crore`;
   $('#m-fine-hon').textContent = `₹${fmt(u.plant_fine_cr[1], 0)} crore, 90% range ₹${fmt(u.plant_fine_cr[0], 0)}-${fmt(u.plant_fine_cr[2], 0)} crore`;
@@ -228,4 +228,23 @@ function titleCase(s) {
   return s.length > 4 && s === s.toUpperCase()
     ? s.toLowerCase().replace(/\b([a-z])/g, c => c.toUpperCase()).replace(/\b(Tps|Tpp|Stpp|Ntpc|Nlc|Apl|Balco|Kmpcl|Dspm|Sccl|Igstps|Svppl|Mccpl|Trn|Ii|Iii|Op|Ltd)\b/gi, w => w.toUpperCase())
     : s;
+}
+
+function backtest(b) {
+  const names = {
+    'M1 ours-v1': 'AshLedger: last year\'s published mix for the plant\'s state and sector',
+    'B2 sector': 'Every plant dumps its sector\'s national average (same year)',
+    'B1 national': 'Every plant dumps the national average (22%)',
+    'B3 over-100': 'Only ash reported above 100% was dumped (trusting the official %)'
+  };
+  const order = ['M1 ours-v1', 'B2 sector', 'B1 national', 'B3 over-100'];
+  $('#bt-tbl tbody').innerHTML = order.map(k => {
+    const m = b.metrics.find(x => x.method === k);
+    return `<tr${k === 'M1 ours-v1' ? ' class="hi"' : ''}><td>${esc(names[k])}</td><td class="n">${fmt(m.wmae_pp, 1)} points</td><td class="n">${fmt(m.spearman, 2)}</td></tr>`;
+  }).join('');
+  const ours = b.metrics.find(x => x.method === 'M1 ours-v1'), sec = b.metrics.find(x => x.method === 'B2 sector'), off = b.metrics.find(x => x.method === 'B3 over-100');
+  const g = b.gap_vs_sector_pp_ci95;
+  $('#bt-sum').innerHTML = `Our estimate misses a state's real dumping share by <b>${fmt(ours.wmae_pp, 1)} points</b> on average, against ${fmt(sec.wmae_pp, 1)} for the best simple guess: ${fmt(g[1], 1)} points better (95% bootstrap interval ${fmt(g[0], 1)} to ${fmt(g[2], 1)}). The official % points the wrong way: states reporting more "use" do not dump less (rank correlation ${fmt(off.spearman, 2)}). Error is weighted by ash used; ranking is Spearman's rho across 17 states.`;
+  $('#bt-states tbody').innerHTML = b.per_state.slice().sort((x, y) => y.truth_pct - x.truth_pct).map(r =>
+    `<tr><td>${esc(r.state)}</td><td class="n"><b>${fmt(r.truth_pct, 0)}%</b></td><td class="n">${fmt(r['M1 ours-v1'], 1)}%</td><td class="n">${fmt(r['B2 sector'], 1)}%</td><td class="n">${fmt(r.util_lmt / (plants.filter(p => p.state === r.state).reduce((a, p) => a + p.ash_gen_lmt, 0)) * 100, 1)}%</td></tr>`).join('');
 }

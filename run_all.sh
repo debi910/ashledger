@@ -8,7 +8,8 @@ python pipeline/parse_avenues_2425.py data/raw_text/cea_ash_report_2024_25.txt
 python pipeline/parse_annex_coords.py data/raw_text/cea_ash_report_2024_25.txt data/derived/annex1_plants_2024_25.csv
 python pipeline/join.py        # writes app/data/plants.json
 python pipeline/national.py    # writes app/data/national.json
-python pipeline/uncertainty.py # adds ranges to plants.json and national.json (must run after the two above)
+python eval/backtest_states.py # held-out state backtest; writes raked_cells.json
+python pipeline/uncertainty.py # adds ranges to plants.json and national.json (needs the three above)
 python pipeline/mass_balance.py
 python eval/bunching.py
 python eval/breach_eval.py

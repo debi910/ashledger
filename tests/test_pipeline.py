@@ -67,7 +67,7 @@ def test_mapped_plants_inside_india(plants):
 def test_plant_fine_headline(nat):
     u = nat['uncertainty']
     assert u['plant_fine_cr'][0] <= u['plant_fine_cr'][1] <= u['plant_fine_cr'][2]
-    assert round(u['plant_fine_cr'][1] - u['plant_fine_cr_official_basis']) == 5306
+    assert round(u['plant_fine_cr'][1] - u['plant_fine_cr_official_basis']) == 5492
 
 def test_monte_carlo_calibrated_to_national_disposal(nat):
     lo, mid, hi = nat['uncertainty']['national_disposal_sim_lmt']
@@ -86,3 +86,13 @@ def test_bunching_result():
 def test_breaches_have_sources():
     for r in csv.DictReader(open(ROOT / 'data/curated/ash_dyke_breaches.csv')):
         assert r['source_url'].startswith('https://')
+
+def test_state_pies_reproduce_national_disposal():
+    b = load('backtest.json')
+    assert abs(b['pie_check_lmt'] - 700.35) < 2
+
+def test_backtest_beats_baselines():
+    m = {x['method']: x for x in load('backtest.json')['metrics']}
+    ours = m['M1 ours-v1']['wmae_pp']
+    assert all(ours < m[k]['wmae_pp'] for k in ('B1 national', 'B2 sector', 'B3 over-100'))
+    assert load('backtest.json')['gap_vs_sector_pp_ci95'][0] > 0

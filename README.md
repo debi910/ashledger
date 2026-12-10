@@ -28,7 +28,7 @@ python eval/breach_eval.py
 ```
 Install: `pip install -r requirements.txt`.
 
-Tests: `pytest -q tests` (15 checks: totals reconcile with every CEA state table, headline numbers, range order, product reuse never above official, coordinates inside India, fine and CO2 arithmetic, bunching result, breach sources). GitHub Actions rebuilds every output from the committed source text on each push, fails if any output changes by a byte, then runs the tests.
+Tests: `pytest -q tests` (17 checks: backtest beats every baseline, state pies reproduce the national total, totals reconcile with every CEA state table, headline numbers, range order, product reuse never above official, coordinates inside India, fine and CO2 arithmetic, bunching result, breach sources). GitHub Actions rebuilds every output from the committed source text on each push, fails if any output changes by a byte, then runs the tests.
 
 ## Method and limits
 - Product-reuse % = official % x (1 - disposal share). Disposal share = mine filling + low-lying area + overburden. CEA publishes only each state x sector group's top three uses (2024-25), so the rest of each group's mix is filled by a calibrated Monte Carlo (below). The app shows the median and a 90% range. It is a group average, not the plant's own mix.
@@ -56,12 +56,24 @@ The roads column is a sensitivity check: road embankments are partly structural 
 ## Forensic tests
 - **Bunching at 100%** (`python eval/bunching.py`): excess-mass estimator (Chetty, Friedman, Olsen & Pistaferri 2011, QJE; Kleven 2016, Annu. Rev. Econ.), as used by Ghanem & Zhang (2014, JEEM 68(2)) on Chinese air-quality reports. 51 plants fall in 99-101% where a smooth fit expects 4.2 (excess 46.8, 95% bootstrap CI 34.7-59.3). 35 plants report exactly 100.00%, where 0.02 are expected. A pile-up shows plants reporting to the 100% target (rounding, a reporting convention, or managing to the number); it cannot say which.
 - Robustness: 15 fits (polynomial degree 3-7 x windows 99-101, 98-102, 97-103) all give 4.7x or more. A Cattaneo-Jansson-Ma (2020) density test finds no jump just above 100% (p = 0.60): this is heaping at exactly 100%, not sorting over the line.
-- **Calibrated ranges** (`python pipeline/uncertainty.py`): the unpublished remainder of each group's uses is split by Monte Carlo (10,000 draws), calibrated so plant disposal sums to the exact national 700.35 LMT. Each plant gets a median and 90% range for product-reuse %.
+- **Calibrated ranges** (`python pipeline/uncertainty.py`): the unpublished remainder of each group's uses is split by Monte Carlo (10,000 draws), calibrated so plant disposal sums to the exact national 700.35 LMT. Each plant gets a median and 90% range for product-reuse %. Cell means are raked to the FY 2025-26 state and sector totals first.
 - **Mass balance** (`python pipeline/mass_balance.py`): ash reported / coal burned per state x sector against CEA's own 35-50% coal-ash range. Most low ratios are explained by imported coal (coastal plants) or lignite; the app says which applies. The rest could be under-reported ash, which would inflate utilisation.
 
 ## The loophole bill and the cement lever
-- India's ash notification (MoEFCC, 31 Dec 2021) charges Rs 1,000 per tonne of unutilised ash but counts low-lying land and mine filling as utilisation. Summed plant by plant, fine exposure on official numbers is Rs 3,317 crore a year; if dumping did not count it is Rs 8,623 crore (Monte Carlo median, 90% range 8,471-8,783). The difference, **Rs 5,306 crore a year**, is the app's headline. Exposure, not a bill: the rule uses a 3-year cycle and separate legacy-ash terms.
+- India's ash notification (MoEFCC, 31 Dec 2021) charges Rs 1,000 per tonne of unutilised ash but counts low-lying land and mine filling as utilisation. Summed plant by plant, fine exposure on official numbers is Rs 3,317 crore a year; if dumping did not count it is Rs 8,809 crore (Monte Carlo median, 90% range 8,626-9,001). The difference, **Rs 5,492 crore a year**, is the app's headline. Exposure, not a bill: the rule uses a 3-year cycle and separate legacy-ash terms.
 - Each tonne of dumped ash moved into blended cement displaces about a tonne of clinker, avoiding 0.83 t CO2 (NITI Aayog, Roadmap for Cement Sector Decarbonisation, 2026, p.5). The app's headline is 25% of dumped ash redirected: 14.5 Mt CO2 a year. All 700 LMT would be 58 Mt CO2: a ceiling, since PPC caps fly ash at 35% and distance strands some ash.
+
+## Backtest on held-out numbers (`python eval/backtest_states.py`)
+The Year Book's state pages each carry a pie chart of where that state's ash went in FY 2025-26 (Figures 5.2-5.34). We transcribed all 17 (`data/curated/state_avenues_2025_26.csv`, with figure and page); they imply 701.3 LMT dumped nationally vs 700.35 in Table 3.2. Our estimate is built from the previous year's report, so the pies are a fair test.
+
+| How each state's dumping share is guessed | Weighted mean abs. error | Spearman across 17 states |
+|---|---|---|
+| **AshLedger** (2024-25 state x sector mix, calibrated remainder) | **5.4 pp** | **0.88** |
+| Sector average, same year (Table 3.9) | 13.7 pp | 0.53 |
+| National average, 22% | 15.7 pp | 0.22 |
+| Only ash above 100% was dumped (trust the official %) | 19.9 pp | -0.46 |
+
+Error reduction vs the best baseline: 8.1 pp (95% bootstrap over states 2.4-14.8). Limits: this tests states, not plants (no plant-level ground truth exists); for dumped volume, plant size ranks the big states as well as we do. A raked estimator (iterative proportional fitting, Deming & Stephan 1940) is then fitted to all 17 state pies and 3 sector totals and used for the app's plant figures. It is not scored: a leave-one-state-out test of it leaks through the accounting identity (sector totals minus 16 states give the 17th).
 
 ## Baseline check (`python eval/breach_eval.py`)
 Seven ash-dyke breaches with public reports (2017-2023, `data/curated/ash_dyke_breaches.csv`, each with a source link). Rank of each breach plant among 196 plants (100 = flagged first):

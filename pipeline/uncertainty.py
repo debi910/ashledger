@@ -7,7 +7,7 @@ We pick the mean disposal fraction of the remainder, f, so the plant-level sum m
 each plant's fraction from Beta(2f, 2(1-f)) (wide: mean f, a+b=2) to spread the uncertainty.
 Output: honest_p05 / honest_p50 / honest_p95 per plant, plus the calibration check.
 Not covered: plant-to-group differences (CEA does not publish plant avenue data) and year-to-year drift.
-Usage: python pipeline/uncertainty.py   (run after join.py and national.py)
+Usage: python pipeline/uncertainty.py   (run after join.py, national.py and eval/backtest_states.py)
 """
 import json
 import numpy as np
@@ -26,6 +26,11 @@ rng = np.random.default_rng(2026)
 N = 10000
 frac = rng.beta(2 * f, 2 * (1 - f), size=(N, len(d)))
 disp = dmin + frac * rem
+# Rake to this year's published totals: scale each state x sector cell so its expected disposal matches the
+# raked cell share from eval/backtest_states.py (fits all 17 state pies and 3 sector totals of FY 2025-26).
+cells = json.load(open('app/data/raked_cells.json'))
+k = np.array([(lambda c: c['raked'] / c['prior'] if c and c['prior'] > 0 else 1.0)(cells.get(f"{p['state']}|{p['sector']}")) for p in d])
+disp = np.clip(disp * k, 0, 1)
 honest = np.where(gen > 0, util * (1 - disp) / np.where(gen > 0, gen, 1) * 100, 0)  # same util/gen basis for all draws
 # CEA's printed % and util/gen differ by up to ~0.05 pp from rounding; never show reuse above the printed official %.
 honest = np.minimum(honest, np.array([p['official_pct'] for p in d]))

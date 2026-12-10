@@ -103,3 +103,4 @@ img{max-width:100%;height:auto}
 @media (max-width:520px){.bill,.lever-out{grid-template-columns:1fr}}
 select{max-width:100%}
 @media (max-width:520px){.sec-head{flex-wrap:wrap}}
+#bt-tbl tr.hi td{background:rgba(42,111,84,.09);font-weight:600}

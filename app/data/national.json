@@ -143,19 +143,19 @@
   "remainder_disposal_fraction": 0.372,
   "draws": 10000,
   "national_disposal_sim_lmt": [
-   683.6,
-   700.1,
-   717.2
+   681.6,
+   701.2,
+   721.6
   ],
   "national_disposal_real_lmt": 700.35,
   "point_estimate_sum_lmt": 581.23,
   "plant_fine_cr": [
-   8471,
-   8623,
-   8783
+   8626,
+   8809,
+   9001
   ],
   "plant_fine_cr_official_basis": 3317,
   "note": "Ranges assume each plant matches its state x sector group average; plant-to-group differences are not modelled.",
-  "mean_interval_width_pp": 9.19
+  "mean_interval_width_pp": 9.15
  }
 }

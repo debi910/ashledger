@@ -1,0 +1,191 @@
+{
+ "metrics": [
+  {
+   "method": "B1 national",
+   "wmae_pp": 15.66,
+   "abs_err_lmt": 496.4,
+   "spearman": 0.22
+  },
+  {
+   "method": "B2 sector",
+   "wmae_pp": 13.73,
+   "abs_err_lmt": 435.3,
+   "spearman": 0.53
+  },
+  {
+   "method": "B3 over-100",
+   "wmae_pp": 19.93,
+   "abs_err_lmt": 631.9,
+   "spearman": -0.46
+  },
+  {
+   "method": "M1 ours-v1",
+   "wmae_pp": 5.39,
+   "abs_err_lmt": 170.8,
+   "spearman": 0.88
+  }
+ ],
+ "gap_vs_sector_pp_ci95": [
+  2.44,
+  8.14,
+  14.8
+ ],
+ "per_state": [
+  {
+   "state": "Andhra Pradesh",
+   "truth_pct": 6.0,
+   "util_lmt": 181.53,
+   "B1 national": 22.1,
+   "B2 sector": 22.9,
+   "B3 over-100": 4.9,
+   "M1 ours-v1": 3.1
+  },
+  {
+   "state": "Assam",
+   "truth_pct": 0.0,
+   "util_lmt": 17.95,
+   "B1 national": 22.1,
+   "B2 sector": 12.4,
+   "B3 over-100": 45.0,
+   "M1 ours-v1": 0.6
+  },
+  {
+   "state": "Bihar",
+   "truth_pct": 0.0,
+   "util_lmt": 222.56,
+   "B1 national": 22.1,
+   "B2 sector": 12.4,
+   "B3 over-100": 27.4,
+   "M1 ours-v1": 3.7
+  },
+  {
+   "state": "Chhattisgarh",
+   "truth_pct": 65.0,
+   "util_lmt": 504.96,
+   "B1 national": 22.1,
+   "B2 sector": 31.1,
+   "B3 over-100": 9.3,
+   "M1 ours-v1": 55.5
+  },
+  {
+   "state": "Gujarat",
+   "truth_pct": 5.0,
+   "util_lmt": 55.28,
+   "B1 national": 22.1,
+   "B2 sector": 24.0,
+   "B3 over-100": 17.9,
+   "M1 ours-v1": 6.9
+  },
+  {
+   "state": "Haryana",
+   "truth_pct": 0.0,
+   "util_lmt": 83.25,
+   "B1 national": 22.1,
+   "B2 sector": 19.5,
+   "B3 over-100": 15.3,
+   "M1 ours-v1": 1.6
+  },
+  {
+   "state": "Jharkhand",
+   "truth_pct": 25.0,
+   "util_lmt": 111.96,
+   "B1 national": 22.1,
+   "B2 sector": 23.5,
+   "B3 over-100": 17.1,
+   "M1 ours-v1": 24.6
+  },
+  {
+   "state": "Karnataka",
+   "truth_pct": 0.0,
+   "util_lmt": 89.6,
+   "B1 national": 22.1,
+   "B2 sector": 13.8,
+   "B3 over-100": 7.7,
+   "M1 ours-v1": 0.3
+  },
+  {
+   "state": "Maharashtra",
+   "truth_pct": 22.0,
+   "util_lmt": 312.22,
+   "B1 national": 22.1,
+   "B2 sector": 25.3,
+   "B3 over-100": 7.6,
+   "M1 ours-v1": 19.3
+  },
+  {
+   "state": "Madhya Pradesh",
+   "truth_pct": 27.0,
+   "util_lmt": 330.2,
+   "B1 national": 22.1,
+   "B2 sector": 21.5,
+   "B3 over-100": 13.5,
+   "M1 ours-v1": 32.6
+  },
+  {
+   "state": "Odisha",
+   "truth_pct": 15.0,
+   "util_lmt": 265.21,
+   "B1 national": 22.1,
+   "B2 sector": 25.7,
+   "B3 over-100": 14.8,
+   "M1 ours-v1": 31.1
+  },
+  {
+   "state": "Punjab",
+   "truth_pct": 0.0,
+   "util_lmt": 95.06,
+   "B1 national": 22.1,
+   "B2 sector": 28.4,
+   "B3 over-100": 29.0,
+   "M1 ours-v1": 6.5
+  },
+  {
+   "state": "Rajasthan",
+   "truth_pct": 1.0,
+   "util_lmt": 134.35,
+   "B1 national": 22.1,
+   "B2 sector": 18.7,
+   "B3 over-100": 12.8,
+   "M1 ours-v1": 1.6
+  },
+  {
+   "state": "Tamil Nadu",
+   "truth_pct": 1.0,
+   "util_lmt": 148.77,
+   "B1 national": 22.1,
+   "B2 sector": 15.2,
+   "B3 over-100": 9.4,
+   "M1 ours-v1": 1.0
+  },
+  {
+   "state": "Telangana",
+   "truth_pct": 6.0,
+   "util_lmt": 110.0,
+   "B1 national": 22.1,
+   "B2 sector": 12.6,
+   "B3 over-100": 3.3,
+   "M1 ours-v1": 11.2
+  },
+  {
+   "state": "Uttar Pradesh",
+   "truth_pct": 22.0,
+   "util_lmt": 295.26,
+   "B1 national": 22.1,
+   "B2 sector": 20.3,
+   "B3 over-100": 3.4,
+   "M1 ours-v1": 15.5
+  },
+  {
+   "state": "West Bengal",
+   "truth_pct": 28.0,
+   "util_lmt": 212.33,
+   "B1 national": 22.1,
+   "B2 sector": 17.5,
+   "B3 over-100": 9.0,
+   "M1 ours-v1": 25.9
+  }
+ ],
+ "remainder_f": 0.372,
+ "pie_check_lmt": 701.3,
+ "note": "Ground truth: CEA Year Book 2026 state pies (Figures 5.2-5.34), whole percentages. No estimate was fitted to them."
+}

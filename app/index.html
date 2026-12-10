@@ -16,7 +16,7 @@
     <p class="lede">The rest of the "use" was <b id="h-disp">70.0 million tonnes</b> of ash poured into old mine pits, low-lying land and overburden dumps. That is <b id="h-share">22.1%</b> of everything reported as used. The government's own Year Book calls mine filling "an important volume-based disposal option" and says the Fly Ash Mission treats it "as a last resort". <span class="tag real">REAL</span> <a href="#sources">CEA Year Book 2026, Table 3.2 and Section 4.4</a></p>
     <div class="bill">
       <div><div class="big-n" id="h-co2">14.5 Mt CO2</div><div class="small">avoided every year if a quarter of that dumped ash went into cement instead of clinker. Try other shares below. <span class="tag sim">SCENARIO</span></div></div>
-      <div><div class="big-n" id="h-fine">₹5,306 crore</div><div class="small">a year in extra fines plants would owe under India's 2021 ash rule (₹1,000 per unused tonne) if dumping did not count as "use", summed plant by plant. <span class="tag proxy">ESTIMATE</span></div></div>
+      <div><div class="big-n" id="h-fine">₹5,492 crore</div><div class="small">a year in extra fines plants would owe under India's 2021 ash rule (₹1,000 per unused tonne) if dumping did not count as "use", summed plant by plant. <span class="tag proxy">ESTIMATE</span></div></div>
     </div>
     <p class="harm small">Why it matters: experts warn that ash dumped on low land can have severe ecological consequences, and have called low-land filling "a euphemism for irresponsibly dumping ash" (<a href="https://theprint.in/environment/new-rules-on-fly-ash-disposal-a-positive-step-but-experts-say-health-ecology-risks-remain/795917">ThePrint</a>). Ash dykes also break: at Sasan in April 2020, six people were swept away (<a href="https://350.org/third-fly-ash-dyke-collapse-in-indias-singrauli-in-eight-months/">350.org</a>).</p>
   </div>
@@ -74,6 +74,17 @@
         <option value="gap">Biggest drop from official % to product-reuse %</option>
       </select></div>
     <div class="scroll"><table class="rank" id="rank"><thead><tr><th>#</th><th>Plant</th><th>State · sector</th><th class="n">Ash made (Mt)</th><th class="n">Official</th><th class="n">Product reuse (range)</th><th class="n">Fine, official → if dumping didn't count (₹ cr)</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section id="backtest">
+    <h2>Tested against numbers it never saw</h2>
+    <p class="note">Each state page of the 2026 Year Book has a pie chart of where that state's ash went. Our plant estimates are built from the <i>previous</i> year's report, so these 17 pies are a fair test <span class="tag real">REAL</span>. The pies add up to 701.3 lakh tonnes dumped nationally, against 700.35 in Table 3.2, which confirms they were copied correctly.</p>
+    <div class="scroll"><table class="rank" id="bt-tbl"><thead><tr><th>How you guess each state's share of "use" that was really dumping</th><th class="n">Average error</th><th class="n">Gets the order of states right</th></tr></thead><tbody></tbody></table></div>
+    <p class="small" id="bt-sum"></p>
+    <details><summary class="small">State by state</summary>
+      <div class="scroll"><table class="rank" id="bt-states"><thead><tr><th>State</th><th class="n">Real share dumped (pie)</th><th class="n">Our estimate</th><th class="n">Sector average</th><th class="n">Official %</th></tr></thead><tbody></tbody></table></div>
+    </details>
+    <p class="small muted">What it does not show: whether each plant matches its state. CEA does not publish plant-level uses, so no one can test that. For volume (lakh tonnes), plant size alone ranks the big dumping states as well as we do; the gain is in <i>which share</i> of a state's "use" is dumping. App plant figures are then fitted to all 17 state pies and 3 sector totals (raking), so they agree with every number CEA publishes.</p>
   </section>
 
   <section id="evidence">
