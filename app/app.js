@@ -57,6 +57,10 @@ function bunching(b) {
     <div class="k"><span>Excess plants (95% bootstrap CI)</span><b>${fmt(b.excess, 1)} (${fmt(b.excess_ci95[0], 1)}-${fmt(b.excess_ci95[1], 1)})</b></div>
     <div class="k"><span>Report exactly 100.00%</span><b>${b.exact_100} plants</b></div>
     <div class="k"><span>Expected at exactly 100.00%</span><b>${fmt(b.expected_exact_100, 2)}</b></div>
+    <div class="k"><span>Chance of 35 by luck (Poisson)</span><b>p &lt; 10<sup>${Math.ceil(b.exact_100_poisson_log10p / 10) * 10}</sup></b></div>
+    <div class="k"><span>Robustness: 15 fits (degree 3-7, 3 windows)</span><b>${b.robust_min_ratio}× or more</b></div>
+    <div class="k"><span>Jump just above 100%? (Cattaneo-Jansson-Ma test)</span><b>No, p = ${b.cjm_p}</b></div>
+    <p class="small muted">Read together: plants are not nudged just over 100%. Instead, a large group reports ash used as exactly equal to ash made, a heap at one value.</p>
     <p class="small muted">${b.n} plants. Utilisation is printed to two decimals, so "exactly 100.00%" means ash used equals ash made to within 0.005%.</p>`;
   EXACT = new Set(b.exact_100_plants);
   $('#exact-list').textContent = b.exact_100_plants.map(titleCase).join(', ') + '.';
@@ -129,7 +133,7 @@ function showCard(p) {
     <h3>${titleCase(p.plant)}</h3>${EXACT.has(p.plant) ? '<span class="badge">Reports exactly 100.00%</span>' : ''}
     <div class="muted">${p.utility} · ${p.state} · ${p.sector}${p.sector_src === 'guess' ? ' (sector inferred from owner)' : ''} · ${fmt(p.capacity_mw, 0)} MW</div>
     <div class="pct2"><div><div class="muted small">Official</div><div class="v">${fmt(p.official_pct)}%</div></div>
-      <div><div class="muted small">Honest</div><div class="v" style="color:${colorFor(p.honest_pct)}">${fmt(p.honest_pct)}%</div></div></div>
+      <div><div class="muted small">Honest</div><div class="v" style="color:${colorFor(p.honest_pct)}">${fmt(p.honest_pct)}%</div><div class="small muted">90% range ${fmt(p.honest_p05, 1)}-${fmt(p.honest_p95, 1)}%</div></div></div>
     <div class="k"><span>Ash generated <span class="tag real">REAL</span></span><b>${fmt(p.ash_gen_lmt)} LMT</b></div>
     <div class="k"><span>Ash reported used <span class="tag real">REAL</span></span><b>${fmt(p.ash_util_lmt)} LMT</b></div>
     <div class="k"><span>Of which dumped <span class="tag proxy">PROXY</span></span><b>${fmt(p.disposed_lmt)} LMT</b></div>
@@ -147,7 +151,7 @@ function table() {
     const rows = [...plants].sort((a, b) => val(b) - val(a)).slice(0, 20);
     $('#rank tbody').innerHTML = rows.map((p, i) => `<tr data-id="${p.id}"><td>${i + 1}</td><td>${titleCase(p.plant)}</td><td>${p.state} · ${p.sector}</td>
       <td class="n">${fmt(p.ash_gen_lmt)}</td><td class="n">${fmt(p.official_pct)}%</td>
-      <td class="n" style="color:${colorFor(p.honest_pct)};font-weight:600">${fmt(p.honest_pct)}%</td><td class="n">${fmt(p.disposed_lmt)}</td><td class="n">${fmt(p.official_fine_cr, 0)} → <b style="color:var(--dump)">${fmt(p.fine_cr, 0)}</b></td></tr>`).join('');
+      <td class="n" style="color:${colorFor(p.honest_pct)};font-weight:600">${fmt(p.honest_pct)}% <span class="small muted" style="font-weight:400">(${fmt(p.honest_p05, 0)}-${fmt(p.honest_p95, 0)})</span></td><td class="n">${fmt(p.disposed_lmt)}</td><td class="n">${fmt(p.official_fine_cr, 0)} → <b style="color:var(--dump)">${fmt(p.fine_cr, 0)}</b></td></tr>`).join('');
     $('#rank tbody').querySelectorAll('tr').forEach(tr => tr.onclick = () => {
       const p = plants.find(x => x.id == tr.dataset.id); showCard(p);
       if (p.lat != null) { map.setView([p.lat, p.lon], 8); }

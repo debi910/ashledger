@@ -14,3 +14,6 @@
 - Standards re-score: India 101.32% under its own rule is 78.12% under the EU WFD recycling definition and US EPA 40 CFR 257.53 beneficial use; private sector 58.76%. Plants below the rule's 80% floor: 35 official -> 80 honest.
 - Forensic test 1 (eval/bunching.py): excess-mass bunching estimator (Chetty et al. 2011; Kleven 2016; Ghanem & Zhang 2014). 51 plants in 99-101% vs 4.2 expected (12x; excess 46.8, 95% CI 34.7-59.3). 35 plants report exactly 100.00% vs 0.02 expected; 29 of them private.
 - Forensic test 2 (pipeline/mass_balance.py): ash generated / coal burned by state x sector against CEA's own 35-50% ash range. Flags domestic-coal groups below 35% (e.g. Punjab State 28.7% at 204.67% utilisation) and two groups above 50% (Tamil Nadu State 60.5%).
+- Bunching robustness (15 specifications, min 4.7x), Poisson exact-value test (p < 1e-90), Cattaneo-Jansson-Ma density test (p = 0.60: heaping, not sorting).
+- Calibrated Monte Carlo (pipeline/uncertainty.py): 90% range for every plant's honest %, calibrated to the national disposal total.
+- requirements.txt.

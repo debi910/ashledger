@@ -134,5 +134,17 @@
   }
  ],
  "note": "Export (8.59) and Overburden dumps (8.59) carry identical values in every sector column of Table 3.9; possible duplicate row in the source.",
- "source": "CEA, Fly Ash Generation at Coal/Lignite Based Thermal Power Stations and its Utilization in the Country, FY 2025-26 (Year Book 2026), Tables 3.2 and 3.9"
+ "source": "CEA, Fly Ash Generation at Coal/Lignite Based Thermal Power Stations and its Utilization in the Country, FY 2025-26 (Year Book 2026), Tables 3.2 and 3.9",
+ "uncertainty": {
+  "remainder_disposal_fraction": 0.37,
+  "draws": 10000,
+  "national_disposal_sim_lmt": [
+   684.1,
+   700.0,
+   717.3
+  ],
+  "national_disposal_real_lmt": 700.35,
+  "point_estimate_sum_lmt": 581.93,
+  "mean_interval_width_pp": 9.18
+ }
 }

@@ -19,7 +19,13 @@ python pipeline/validate_yearbook.py
 python pipeline/parse_avenues_2425.py
 python pipeline/parse_annex_coords.py data/raw_text/cea_ash_report_2024_25.txt data/derived/annex1_plants_2024_25.csv
 python pipeline/join.py   # -> app/data/plants.json
+python pipeline/national.py
+python pipeline/uncertainty.py   # adds calibrated 90% ranges to plants.json
+python pipeline/mass_balance.py
+python eval/bunching.py
+python eval/breach_eval.py
 ```
+Install: `pip install -r requirements.txt`.
 
 ## Method and limits
 - honest % = official % x (1 - disposal share). Disposal share = mine filling + low-lying area + overburden within the plant's state x sector top-3 avenues (2024-25). Only the top three avenues are published, so this is a lower bound, and it is a group average, not the plant's own mix.
@@ -43,6 +49,8 @@ python pipeline/join.py   # -> app/data/plants.json
 
 ## Forensic tests
 - **Bunching at 100%** (`python eval/bunching.py`): excess-mass estimator (Chetty, Friedman, Olsen & Pistaferri 2011, QJE; Kleven 2016, Annu. Rev. Econ.), as used by Ghanem & Zhang (2014, JEEM 68(2)) on Chinese air-quality reports. 51 plants fall in 99-101% where a smooth fit expects 4.2 (excess 46.8, 95% bootstrap CI 34.7-59.3). 35 plants report exactly 100.00%, where 0.02 are expected. A pile-up shows rounding, a reporting convention or manipulation; it cannot say which.
+- Robustness: 15 fits (polynomial degree 3-7 x windows 99-101, 98-102, 97-103) all give 4.7x or more. A Cattaneo-Jansson-Ma (2020) density test finds no jump just above 100% (p = 0.60): this is heaping at exactly 100%, not sorting over the line. Poisson chance of 35 exact-100% reports: p < 1e-90.
+- **Calibrated ranges** (`python pipeline/uncertainty.py`): the unpublished remainder of each group's uses is split by Monte Carlo (10,000 draws), calibrated so plant disposal sums to the exact national 700.35 LMT. Each plant gets a 90% range for honest %.
 - **Mass balance** (`python pipeline/mass_balance.py`): ash reported / coal burned per state x sector against CEA's own 35-50% coal-ash range. Low ratios in groups without lignite suggest under-reported ash (which inflates utilisation) or imported coal.
 
 ## The loophole bill and the cement lever

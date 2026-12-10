@@ -359,5 +359,162 @@
    0.426
   ]
  },
- "method": "Excess-mass bunching estimator (Chetty et al. 2011; Kleven 2016), polynomial degree 5, 1-pp bins, window [99,101), bootstrap 2000."
+ "method": "Excess-mass bunching estimator (Chetty et al. 2011; Kleven 2016), polynomial degree 5, 1-pp bins, window [99,101), bootstrap 2000.",
+ "robustness": [
+  {
+   "degree": 3,
+   "window": [
+    99,
+    101
+   ],
+   "observed": 51,
+   "counterfactual": 3.86,
+   "ratio": 13.2
+  },
+  {
+   "degree": 3,
+   "window": [
+    98,
+    102
+   ],
+   "observed": 56,
+   "counterfactual": 7.61,
+   "ratio": 7.4
+  },
+  {
+   "degree": 3,
+   "window": [
+    97,
+    103
+   ],
+   "observed": 61,
+   "counterfactual": 11.21,
+   "ratio": 5.4
+  },
+  {
+   "degree": 4,
+   "window": [
+    99,
+    101
+   ],
+   "observed": 51,
+   "counterfactual": 4.19,
+   "ratio": 12.2
+  },
+  {
+   "degree": 4,
+   "window": [
+    98,
+    102
+   ],
+   "observed": 56,
+   "counterfactual": 8.23,
+   "ratio": 6.8
+  },
+  {
+   "degree": 4,
+   "window": [
+    97,
+    103
+   ],
+   "observed": 61,
+   "counterfactual": 12.1,
+   "ratio": 5.0
+  },
+  {
+   "degree": 5,
+   "window": [
+    99,
+    101
+   ],
+   "observed": 51,
+   "counterfactual": 4.19,
+   "ratio": 12.2
+  },
+  {
+   "degree": 5,
+   "window": [
+    98,
+    102
+   ],
+   "observed": 56,
+   "counterfactual": 8.23,
+   "ratio": 6.8
+  },
+  {
+   "degree": 5,
+   "window": [
+    97,
+    103
+   ],
+   "observed": 61,
+   "counterfactual": 12.1,
+   "ratio": 5.0
+  },
+  {
+   "degree": 6,
+   "window": [
+    99,
+    101
+   ],
+   "observed": 51,
+   "counterfactual": 4.46,
+   "ratio": 11.4
+  },
+  {
+   "degree": 6,
+   "window": [
+    98,
+    102
+   ],
+   "observed": 56,
+   "counterfactual": 8.77,
+   "ratio": 6.4
+  },
+  {
+   "degree": 6,
+   "window": [
+    97,
+    103
+   ],
+   "observed": 61,
+   "counterfactual": 12.89,
+   "ratio": 4.7
+  },
+  {
+   "degree": 7,
+   "window": [
+    99,
+    101
+   ],
+   "observed": 51,
+   "counterfactual": 4.46,
+   "ratio": 11.4
+  },
+  {
+   "degree": 7,
+   "window": [
+    98,
+    102
+   ],
+   "observed": 56,
+   "counterfactual": 8.77,
+   "ratio": 6.4
+  },
+  {
+   "degree": 7,
+   "window": [
+    97,
+    103
+   ],
+   "observed": 61,
+   "counterfactual": 12.89,
+   "ratio": 4.7
+  }
+ ],
+ "robust_min_ratio": 4.7,
+ "exact_100_poisson_p": 0.0,
+ "exact_100_poisson_log10p": -98.8,
+ "cjm_t": 0.524,
+ "cjm_p": 0.6
 }
