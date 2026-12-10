@@ -5,10 +5,10 @@ const COLORS = [[50, '#a8322b', 'under 50%'], [80, '#e07b39', '50-80%'], [100, '
 const colorFor = p => COLORS.find(c => p < c[0])[1];
 let NAT, mode = 'honest_pct', plants = [], markers = new Map(), map;
 
-Promise.all(['data/national.json', 'data/plants.json', 'data/breach_eval.json', 'data/breaches.json']
-  .map(u => fetch(u).then(r => r.json()))).then(([nat, pl, ev, br]) => {
+Promise.all(['data/national.json', 'data/plants.json', 'data/breach_eval.json', 'data/breaches.json', 'data/bunching.json', 'data/mass_balance.json']
+  .map(u => fetch(u).then(r => r.json()))).then(([nat, pl, ev, br, bu, mb]) => {
   plants = pl; NAT = nat;
-  hero(nat); lever(nat); initMap(); drawMarkers(); legend(); table(); scorer(); breaches(ev, br);
+  hero(nat); lever(nat); standards(nat, pl); bunching(bu); massBalance(mb); initMap(); drawMarkers(); legend(); table(); scorer(); breaches(ev, br);
   const cap = pl.reduce((s, p) => s + p.disposed_lmt, 0) / nat.disposal_lmt;
   $('#m-cap').textContent = Math.round(cap * 100) + '%';
 });
@@ -28,6 +28,47 @@ function hero(n) {
       <div class="bar"><i style="width:${Math.min(100, s.honest_pct)}%;background:#f59e6b"></i></div>
       <div class="big">${fmt(s.disposal_share * 100, 1)}% of its "utilised" ash was dumped (${fmt(s.disposal_lmt)} LMT) · fine exposure ₹${fmt(s.fine_cr, 0)} cr</div>
     </div>`).join('');
+}
+
+function standards(n, pl) {
+  const below = (grp, k) => grp.filter(p => p[k] < 80).length;
+  const row = (name, o, grp) => `<tr><td>${name}</td><td class="n">${fmt(o.official_pct)}%</td><td class="n"><b>${fmt(o.eu_recycling_pct)}%</b></td><td class="n">${fmt(o.eu_recovery_incl_backfill_pct)}%</td><td class="n"><b>${fmt(o.us_beneficial_pct)}%</b></td><td class="n">${below(grp, 'official_pct')} → <b style="color:var(--dump)">${below(grp, 'honest_pct')}</b> of ${grp.length}</td></tr>`;
+  $('#stbl tbody').innerHTML = row('India', { official_pct: n.official_pct, ...n.standards }, pl) +
+    n.sectors.map(s => row(s.sector + ' sector', s, pl.filter(p => p.sector === s.sector))).join('');
+}
+
+function bunching(b) {
+  const W = 640, H = 260, m = { l: 34, r: 10, t: 12, b: 30 };
+  const bins = b.hist.bins, ob = b.hist.observed, cf = b.hist.counterfactual;
+  const ymax = Math.max(...ob) * 1.05, bw = (W - m.l - m.r) / bins.length;
+  const X = i => m.l + i * bw, Y = v => H - m.b - v / ymax * (H - m.t - m.b);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Histogram of plant utilisation percent with fitted counterfactual curve">`;
+  [0, 10, 20, 30, 40].filter(v => v < ymax).forEach(v => svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e3ded4"/><text x="${m.l - 6}" y="${Y(v) + 4}" font-size="10" text-anchor="end" fill="#6b665e">${v}</text>`);
+  bins.forEach((c, i) => {
+    const inW = c >= b.window[0] && c < b.window[1];
+    const h = H - m.b - Y(ob[i]);
+    if (ob[i] > 0) svg += `<rect x="${X(i) + 1}" y="${Y(ob[i])}" width="${bw - 2}" height="${h}" rx="1.5" fill="${inW ? '#a8322b' : '#9b958a'}"><title>${c - 0.5}-${c + 0.5}%: ${ob[i]} plants (smooth curve expects ${cf[i].toFixed(1)})</title></rect>`;
+  });
+  svg += `<polyline fill="none" stroke="#1f1d1a" stroke-width="2" points="${bins.map((c, i) => `${X(i) + bw / 2},${Y(cf[i])}`).join(' ')}"/>`;
+  [50, 75, 100, 125, 150].forEach(v => { const i = v - bins[0] + 0.5; svg += `<text x="${X(i)}" y="${H - 10}" font-size="10" text-anchor="middle" fill="#6b665e">${v}%</text>`; });
+  svg += `</svg><div class="legend"><span><i style="background:#9b958a"></i>plants per 1-pt bin</span><span><i style="background:#a8322b"></i>99-101% window</span><span><i style="background:#1f1d1a;border-radius:0;height:2px"></i>smooth counterfactual</span></div>`;
+  $('#hist').innerHTML = svg;
+  $('#bunch-out').innerHTML = `<div class="bstat"><div class="v">${b.observed_in_window} vs ${fmt(b.counterfactual_in_window, 1)}</div><div class="small muted">plants in the 99-101% window, observed vs expected from the smooth curve (${b.ratio}×)</div></div>
+    <div class="k"><span>Excess plants (95% bootstrap CI)</span><b>${fmt(b.excess, 1)} (${fmt(b.excess_ci95[0], 1)}-${fmt(b.excess_ci95[1], 1)})</b></div>
+    <div class="k"><span>Report exactly 100.00%</span><b>${b.exact_100} plants</b></div>
+    <div class="k"><span>Expected at exactly 100.00%</span><b>${fmt(b.expected_exact_100, 2)}</b></div>
+    <p class="small muted">${b.n} plants. Utilisation is printed to two decimals, so "exactly 100.00%" means ash used equals ash made to within 0.005%.</p>`;
+  EXACT = new Set(b.exact_100_plants);
+  $('#exact-list').textContent = b.exact_100_plants.map(titleCase).join(', ') + '.';
+}
+let EXACT = new Set();
+
+function massBalance(rows) {
+  const r = rows.filter(r => r.sector !== 'All' && r.flag !== 'in range').sort((a, b) => a.implied_ash_pct - b.implied_ash_pct);
+  $('#mbtbl tbody').innerHTML = r.map(x => `<tr><td>${x.state} · ${x.sector}</td><td class="n">${fmt(x.coal_lmt)}</td><td class="n">${fmt(x.ash_gen_lmt)}</td>
+    <td class="n" style="font-weight:600;color:${x.flag === 'in range' ? 'inherit' : 'var(--dump)'}">${fmt(x.implied_ash_pct, 1)}%</td><td class="n">${fmt(x.official_pct)}%</td>
+    <td class="n">${x.util_pct_if_35pct_ash != null ? fmt(x.util_pct_if_35pct_ash) + '%' : '—'}</td>
+    <td class="small">${x.flag === 'above 50%' ? 'Above CEA\'s own 50% ceiling: likely a reporting error. ' : ''}${x.lignite_plants.length ? 'Includes lignite: ' + x.lignite_plants.map(titleCase).join(', ') : (x.flag === 'below 35%' ? 'No lignite plant; check for imported coal' : '')}</td></tr>`).join('');
 }
 
 function lever(n) {
@@ -85,7 +126,7 @@ function legend() {
 function showCard(p) {
   const av = p.avenues.map(([n, v]) => `<div class="k"><span>${n}${['Mine', 'Low Lying Area', 'Overburden'].includes(n) ? ' <span class="tag proxy">DISPOSAL</span>' : ''}</span><b>${fmt(v)}%</b></div>`).join('');
   $('#card').innerHTML = `
-    <h3>${titleCase(p.plant)}</h3>
+    <h3>${titleCase(p.plant)}</h3>${EXACT.has(p.plant) ? '<span class="badge">Reports exactly 100.00%</span>' : ''}
     <div class="muted">${p.utility} · ${p.state} · ${p.sector}${p.sector_src === 'guess' ? ' (sector inferred from owner)' : ''} · ${fmt(p.capacity_mw, 0)} MW</div>
     <div class="pct2"><div><div class="muted small">Official</div><div class="v">${fmt(p.official_pct)}%</div></div>
       <div><div class="muted small">Honest</div><div class="v" style="color:${colorFor(p.honest_pct)}">${fmt(p.honest_pct)}%</div></div></div>

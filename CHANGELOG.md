@@ -11,3 +11,6 @@
 - Add the loophole bill: fine exposure at the 2021 ash rule's Rs 1,000/t if dumping did not count as use. India Rs 6,591 crore a year (private sector Rs 3,984 crore). Per plant: official vs honest fine exposure (PROXY).
 - Add the cement lever: slider moves dumped ash into blended cement; CO2 avoided at 0.83 t per t clinker (NITI Aayog 2026, p.5). Labelled SIMULATED; upper bound 58 Mt CO2.
 - Shrink breach panel to a side check; state plainly that plant size explains it as well.
+- Standards re-score: India 101.32% under its own rule is 78.12% under the EU WFD recycling definition and US EPA 40 CFR 257.53 beneficial use; private sector 58.76%. Plants below the rule's 80% floor: 35 official -> 80 honest.
+- Forensic test 1 (eval/bunching.py): excess-mass bunching estimator (Chetty et al. 2011; Kleven 2016; Ghanem & Zhang 2014). 51 plants in 99-101% vs 4.2 expected (12x; excess 46.8, 95% CI 34.7-59.3). 35 plants report exactly 100.00% vs 0.02 expected; 29 of them private.
+- Forensic test 2 (pipeline/mass_balance.py): ash generated / coal burned by state x sector against CEA's own 35-50% ash range. Flags domestic-coal groups below 35% (e.g. Punjab State 28.7% at 204.67% utilisation) and two groups above 50% (Tamil Nadu State 60.5%).

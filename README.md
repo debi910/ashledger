@@ -35,6 +35,16 @@ python pipeline/join.py   # -> app/data/plants.json
 
 `python pipeline/national.py` reproduces these.
 
+## Scored under international standards (`python pipeline/national.py`)
+| | India rule | EU recycling (WFD 2008/98/EC Art.3(17)) | US EPA beneficial use (40 CFR 257.53) |
+|---|---|---|---|
+| India | 101.32% | 78.12% | 78.12% |
+| Private sector | 102.97% | 58.76% | 58.76% |
+
+## Forensic tests
+- **Bunching at 100%** (`python eval/bunching.py`): excess-mass estimator (Chetty, Friedman, Olsen & Pistaferri 2011, QJE; Kleven 2016, Annu. Rev. Econ.), as used by Ghanem & Zhang (2014, JEEM 68(2)) on Chinese air-quality reports. 51 plants fall in 99-101% where a smooth fit expects 4.2 (excess 46.8, 95% bootstrap CI 34.7-59.3). 35 plants report exactly 100.00%, where 0.02 are expected. A pile-up shows rounding, a reporting convention or manipulation; it cannot say which.
+- **Mass balance** (`python pipeline/mass_balance.py`): ash reported / coal burned per state x sector against CEA's own 35-50% coal-ash range. Low ratios in groups without lignite suggest under-reported ash (which inflates utilisation) or imported coal.
+
 ## The loophole bill and the cement lever
 - India's ash notification (MoEFCC, 31 Dec 2021) charges Rs 1,000 per tonne of unutilised ash but counts low-lying land and mine filling as utilisation. If dumping did not count, India's plants would face up to **Rs 6,591 crore a year** in fine exposure (659.06 LMT x Rs 1,000/t). Exposure, not a bill: the rule uses a 3-year cycle and separate legacy-ash terms.
 - Each tonne of dumped ash moved into blended cement displaces about a tonne of clinker, avoiding 0.83 t CO2 (NITI Aayog, Roadmap for Cement Sector Decarbonisation, 2026, p.5). All 700 LMT would be 58 Mt CO2: an upper bound, since PPC caps fly ash at 35% and distance strands some ash.

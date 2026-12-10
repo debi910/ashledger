@@ -38,8 +38,8 @@ h2{font-size:28px;margin:0 0 8px}
 #map{height:560px;border-radius:10px;border:1px solid var(--line);background:#e6e2da}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;font-size:14px}
 .card h3{font-family:Georgia,serif;margin:0 0 2px;font-size:20px}
-.card .k{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:5px 0}
-.card .k b{font-variant-numeric:tabular-nums}
+.card .k{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding:5px 0}
+.card .k b{font-variant-numeric:tabular-nums;white-space:nowrap}
 .pct2{display:flex;gap:10px;margin:10px 0}
 .pct2 div{flex:1;border-radius:8px;padding:8px;background:#efece6;text-align:center}
 .pct2 .v{font:600 26px Georgia,serif}
@@ -76,3 +76,9 @@ footer{padding:24px 20px 40px}
 .lever-out .v{font:600 30px Georgia,serif;color:var(--reuse)}
 details summary{cursor:pointer;color:var(--accent);margin:6px 0}
 @media (max-width:860px){.bill,.lever-out{grid-template-columns:1fr 1fr}}
+
+.forensic{display:grid;grid-template-columns:1fr 340px;gap:16px;margin-top:10px}
+#hist svg{width:100%;height:auto;display:block}
+.bstat .v{font:600 34px Georgia,serif;color:var(--dump)}
+.badge{display:inline-block;background:#fde8e1;color:#8a2a17;border-radius:4px;padding:2px 6px;font-size:12px;font-weight:600}
+@media (max-width:860px){.forensic{grid-template-columns:1fr}}

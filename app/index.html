@@ -25,6 +25,26 @@
 </header>
 
 <main class="wrap">
+  <section id="standards">
+    <h2>India's number, scored under international rules</h2>
+    <p class="note">The same CEA tonnages <span class="tag real">REAL</span>, classified under the EU Waste Framework Directive (recycling excludes backfilling of excavated areas, Art. 3(17), 3(17a)) and the US EPA coal ash rule (beneficial use needs a product substitute; large unencapsulated land placement needs documented release data, 40 CFR 257.53). The classification of each use is in the method notes.</p>
+    <table class="rank" id="stbl"><thead><tr><th>Group</th><th class="n">India rule (CEA)</th><th class="n">EU recycling rate</th><th class="n">EU recovery incl. backfilling</th><th class="n">US EPA beneficial use</th><th class="n">Plants below the rule's 80% floor</th></tr></thead><tbody></tbody></table>
+  </section>
+
+  <section id="forensics">
+    <h2>Forensic test 1: too many plants report exactly 100%</h2>
+    <p class="note">If plants measured ash honestly, utilisation would spread smoothly around 100%. We used the excess-mass bunching estimator from economics (Chetty et al. 2011; Kleven 2016), the method Ghanem and Zhang (2014) used to catch Chinese cities reporting air quality just under a target. Bars show plants per 1-point bin. The line is the smooth curve fitted without the 99-101% window <span class="tag real">REAL data</span> <span class="tag sim">FITTED CURVE</span>.</p>
+    <div class="forensic">
+      <div id="hist" class="card"></div>
+      <div class="card" id="bunch-out"></div>
+    </div>
+    <details><summary>The plants that report exactly 100.00%</summary><p class="small" id="exact-list"></p></details>
+
+    <h2 style="margin-top:28px">Forensic test 2: does the ash add up to the coal burned?</h2>
+    <p class="note">CEA's own Year Book says Indian coal is 35-50% ash. So ash generated should be at least about 35% of the coal burned, unless the plant burns lignite or imported coal. Where reported ash falls short, the utilisation % is inflated by a smaller denominator <span class="tag real">REAL inputs</span> <span class="tag proxy">35% FLOOR = SENSITIVITY</span>.</p>
+    <table class="rank" id="mbtbl"><thead><tr><th>State · sector</th><th class="n">Coal burned (LMT)</th><th class="n">Ash reported (LMT)</th><th class="n">Ash ÷ coal</th><th class="n">Official %</th><th class="n">% if ash were 35% of coal</th><th>Fuel note</th></tr></thead><tbody></tbody></table>
+  </section>
+
   <section id="lever">
     <h2>Move the ash: what changes if dumped ash goes into cement</h2>
     <p class="note">Drag the slider to send part of the ash that now fills mines and low land into blended cement instead. Each tonne replaces about one tonne of clinker <span class="tag real">NITI Aayog, p.5</span>. This is a scenario, not a forecast <span class="tag sim">SIMULATED</span>.</p>
@@ -97,6 +117,9 @@
       <li>CEA's Table 3.9 lists identical values for "Export" and "Overburden dumps" in every sector (8.59 LMT). It may be a duplicated row in the source.</li>
       <li><b>Fines</b>: the MoEFCC ash notification of 31 Dec 2021 sets environmental compensation of ₹1,000 per tonne of unutilised ash, judged over a three-year cycle, and counts low-lying land and mine filling as utilisation. Our figure is exposure, not a bill: it ignores the cycle and legacy-ash rules. 1 lakh tonnes × ₹1,000 = ₹10 crore.</li>
       <li><b>CO2</b>: 0.83 t CO2 avoided per tonne of clinker displaced (NITI Aayog, Roadmap for Cement Sector Decarbonisation, 2026, p.5, citing IEA). Cement can't absorb all the ash: PPC allows at most 35% fly ash, and NITI notes about a third of ash is stranded by distance from cement plants. So the slider's top end is an upper bound.</li>
+      <li><b>Standards mapping</b>: EU recycling and US beneficial use = bricks, cement, concrete, roads, dams, geopolymer, sintered aggregate. Low-lying land and mine filling = EU backfilling (recovery, not recycling); under the US rule, mine placement is outside beneficial use and large land placement needs release data CEA does not publish. Overburden dumps = disposal. Agriculture is conditional and export is unverified, so neither is counted in the strict rates.</li>
+      <li><b>Bunching</b>: a pile-up at 100% is evidence of rounding to the target, a reporting convention, or manipulation. It does not tell which. Plants outside 50-150% are left out of the curve fit.</li>
+      <li><b>Mass balance</b>: state and sector totals only (CEA does not publish plant coal use). Plants on lignite or imported coal legitimately make less ash, so a low ratio is a question to ask, not proof.</li>
       <li>Breach check: 7 events, 2017-2023, against FY 2025-26 data. Plant size explains the ranking as well as our numbers do, so we make no prediction claim.</li>
     </ul>
   </section>
@@ -108,6 +131,8 @@
       <li>CEA, fly ash report for FY 2024-25: Table 4.2 (top-3 uses by state and sector), Annexure-1 (plant locations).</li>
       <li>NLC India Ltd, TPS-II Expansion ash utilisation disclosure, March 2026.</li>
       <li>Ministry of Environment, Forest and Climate Change, ash utilisation notification, 31 Dec 2021, as reported by <a href="https://theprint.in/environment/new-rules-on-fly-ash-disposal-a-positive-step-but-experts-say-health-ecology-risks-remain/795917">ThePrint</a>; amendment <a href="https://moef.gov.in/storage/tender/SO6169(E)-30122021-Amendment-Ash-Notification.pdf">S.O. 6169(E)</a>.</li>
+      <li>EU Waste Framework Directive 2008/98/EC, <a href="https://www.legislation.gov.uk/eudr/2008/98/article/3">Article 3</a>. US EPA, <a href="https://www.law.cornell.edu/cfr/text/40/257.53">40 CFR 257.53</a>.</li>
+      <li>Ghanem, D. and Zhang, J. (2014), <a href="https://ideas.repec.org/a/eee/jeeman/v68y2014i2p203-225.html">"Effortless Perfection: Do Chinese cities manipulate air pollution data?"</a>, JEEM 68(2):203-225. Chetty, Friedman, Olsen and Pistaferri (2011), QJE 126(2):749-804. Kleven (2016), Annual Review of Economics 8:435-464.</li>
       <li>NITI Aayog, <a href="https://niti.gov.in/sites/default/files/2026-01/Roadmap_for_Cement_Sector_Decarbonaisation.pdf">Roadmap for Cement Sector Decarbonisation</a> (2026), pp.5, 16.</li>
       <li>Breaches: <a href="https://350.org/third-fly-ash-dyke-collapse-in-indias-singrauli-in-eight-months/">350.org (Singrauli, 2019-2020)</a>, <a href="https://sandrp.in/2024/01/04/2023-fly-ash-bund-breach-incidents-in-india/">SANDRP (2017-2023 incidents)</a>.</li>
       <li>Code and data pipeline: <a href="https://github.com/debi910/ashledger">github.com/debi910/ashledger</a></li>

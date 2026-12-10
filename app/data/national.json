@@ -10,6 +10,65 @@
  "fine_rs_per_t": 1000,
  "co2_per_t_clinker": 0.83,
  "co2_mt_if_all_dumped_to_cement": 58.13,
+ "standards": {
+  "eu_recycling_pct": 78.12,
+  "eu_recovery_incl_backfill_pct": 100.76,
+  "us_beneficial_pct": 78.12
+ },
+ "classes": {
+  "Bricks/blocks/tiles": [
+   "recycling",
+   "beneficial"
+  ],
+  "Cement (PPC)": [
+   "recycling",
+   "beneficial"
+  ],
+  "Roads & flyovers": [
+   "recycling",
+   "beneficial"
+  ],
+  "Concrete (cement replacement)": [
+   "recycling",
+   "beneficial"
+  ],
+  "Hydro dams": [
+   "recycling",
+   "beneficial"
+  ],
+  "Geopolymer products": [
+   "recycling",
+   "beneficial"
+  ],
+  "Sintered aggregate": [
+   "recycling",
+   "beneficial"
+  ],
+  "Agriculture/wasteland": [
+   "other recovery",
+   "conditional"
+  ],
+  "Low-lying land reclamation": [
+   "backfilling",
+   "not documented"
+  ],
+  "Mine filling": [
+   "backfilling",
+   "outside rule"
+  ],
+  "Overburden dumps": [
+   "disposal",
+   "disposal"
+  ],
+  "Export": [
+   "unverified",
+   "unverified"
+  ],
+  "Others": [
+   "unverified",
+   "unverified"
+  ]
+ },
  "avenues": {
   "Bricks/blocks/tiles": 503.93,
   "Cement (PPC)": 883.17,
@@ -32,6 +91,9 @@
  ],
  "sectors": [
   {
+   "eu_recycling_pct": 92.93,
+   "eu_recovery_incl_backfill_pct": 106.02,
+   "us_beneficial_pct": 92.93,
    "sector": "Central",
    "util_lmt": 1255.06,
    "disposal_lmt": 155.65,
@@ -43,6 +105,9 @@
    "fine_cr": 824.9
   },
   {
+   "eu_recycling_pct": 79.53,
+   "eu_recovery_incl_backfill_pct": 92.74,
+   "us_beneficial_pct": 79.53,
    "sector": "State",
    "util_lmt": 911.63,
    "disposal_lmt": 117.4,
@@ -54,6 +119,9 @@
    "fine_cr": 1782.8
   },
   {
+   "eu_recycling_pct": 58.76,
+   "eu_recovery_incl_backfill_pct": 102.39,
+   "us_beneficial_pct": 58.76,
    "sector": "Private",
    "util_lmt": 1003.79,
    "disposal_lmt": 427.3,
