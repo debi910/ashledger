@@ -5,6 +5,11 @@
  "disposal_lmt": 700.35,
  "disposal_share": 0.2209,
  "honest_pct": 78.94,
+ "honest_unused_lmt": 659.06,
+ "fine_cr": 6590.6,
+ "fine_rs_per_t": 1000,
+ "co2_per_t_clinker": 0.83,
+ "co2_mt_if_all_dumped_to_cement": 58.13,
  "avenues": {
   "Bricks/blocks/tiles": 503.93,
   "Cement (PPC)": 883.17,
@@ -33,7 +38,9 @@
    "gen_lmt_derived": 1181.9,
    "official_pct": 106.19,
    "disposal_share": 0.124,
-   "honest_pct": 93.02
+   "honest_pct": 93.02,
+   "honest_unused_lmt": 82.49,
+   "fine_cr": 824.9
   },
   {
    "sector": "State",
@@ -42,7 +49,9 @@
    "gen_lmt_derived": 972.51,
    "official_pct": 93.74,
    "disposal_share": 0.1288,
-   "honest_pct": 81.67
+   "honest_pct": 81.67,
+   "honest_unused_lmt": 178.28,
+   "fine_cr": 1782.8
   },
   {
    "sector": "Private",
@@ -51,7 +60,9 @@
    "gen_lmt_derived": 974.84,
    "official_pct": 102.97,
    "disposal_share": 0.4257,
-   "honest_pct": 59.14
+   "honest_pct": 59.14,
+   "honest_unused_lmt": 398.35,
+   "fine_cr": 3983.5
   }
  ],
  "note": "Export (8.59) and Overburden dumps (8.59) carry identical values in every sector column of Table 3.9; possible duplicate row in the source.",

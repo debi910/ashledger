@@ -16,11 +16,31 @@
     <p class="lede">The official figure counts ash poured into old mine pits, low-lying land and overburden dumps as "utilisation".
       In FY 2025-26 that was <b id="h-disp">700.35</b> lakh tonnes, <b id="h-share">22.1%</b> of everything reported as used.
       <span class="tag real">REAL</span> <a href="#sources">CEA Year Book 2026, Table 3.2</a></p>
+    <div class="bill">
+      <div><div class="big-n" id="h-fine">₹6,591 crore</div><div class="small">a year in fines that India's 2021 ash rule would charge at ₹1,000 per unused tonne, if dumping did not count as "use" <span class="tag proxy">RULE × REAL</span></div></div>
+      <div><div class="big-n" id="h-co2">58 Mt CO2</div><div class="small">the most that could be avoided if that dumped ash replaced clinker in cement instead, at 0.83 t CO2 per tonne <span class="tag sim">UPPER BOUND</span></div></div>
+    </div>
     <div class="sectors" id="sectors"></div>
   </div>
 </header>
 
 <main class="wrap">
+  <section id="lever">
+    <h2>Move the ash: what changes if dumped ash goes into cement</h2>
+    <p class="note">Drag the slider to send part of the ash that now fills mines and low land into blended cement instead. Each tonne replaces about one tonne of clinker <span class="tag real">NITI Aayog, p.5</span>. This is a scenario, not a forecast <span class="tag sim">SIMULATED</span>.</p>
+    <div class="lever">
+      <label for="slider"><b id="s-pct">25%</b> of dumped ash redirected to cement</label>
+      <input type="range" id="slider" min="0" max="100" step="5" value="25">
+      <div class="lever-out">
+        <div><div class="v" id="s-t">—</div><div class="small muted">lakh tonnes of ash moved out of pits and low land</div></div>
+        <div><div class="v" id="s-co2">—</div><div class="small muted">Mt CO2 a year avoided in cement kilns</div></div>
+        <div><div class="v" id="s-fine">—</div><div class="small muted">crore of fine exposure removed, because the ash is now really used</div></div>
+        <div><div class="v" id="s-hon">—</div><div class="small muted">India's honest utilisation after the move</div></div>
+      </div>
+      <p class="small muted" id="s-ctx"></p>
+    </div>
+  </section>
+
   <section id="map-sec">
     <div class="sec-head">
       <h2>Every coal plant, two ways</h2>
@@ -41,11 +61,12 @@
   <section>
     <div class="sec-head"><h2>Where the gap is biggest</h2>
       <select id="sort">
+        <option value="fine_cr">Biggest fine exposure if dumping did not count</option>
         <option value="disposed_lmt">Most ash counted as "used" but dumped</option>
         <option value="gap">Biggest drop, official % to honest %</option>
         <option value="unaccounted_lmt">Most ash not reused this year</option>
       </select></div>
-    <table class="rank" id="rank"><thead><tr><th>#</th><th>Plant</th><th>State · sector</th><th class="n">Ash made (LMT)</th><th class="n">Official</th><th class="n">Honest</th><th class="n">Dumped (LMT)</th></tr></thead><tbody></tbody></table>
+    <table class="rank" id="rank"><thead><tr><th>#</th><th>Plant</th><th>State · sector</th><th class="n">Ash made (LMT)</th><th class="n">Official</th><th class="n">Honest</th><th class="n">Dumped (LMT)</th><th class="n">Fine, official → honest (₹ cr)</th></tr></thead><tbody></tbody></table>
   </section>
 
   <section id="score">
@@ -58,10 +79,11 @@
   </section>
 
   <section id="breaches">
-    <h2>Ash dykes that broke, and what the numbers say</h2>
-    <p class="note">Seven ash-pond breaches with public reports <span class="tag real">REAL</span>. We ranked all 196 plants by three signals and checked where these plants land (100 = flagged first).</p>
-    <table class="rank" id="btable"><thead><tr><th>When</th><th>Plant</th><th>What happened</th><th class="n">Rank by low official %</th><th class="n">Rank by ash not reused</th><th class="n">Rank by plant size</th></tr></thead><tbody></tbody></table>
-    <p class="verdict" id="verdict"></p>
+    <h2>A side check: ash dykes that broke</h2>
+    <p class="note">Seven ash-pond breaches with public reports <span class="tag real">REAL</span>. Four of the seven plants reported 100% or more "utilisation" in FY 2025-26. Khaparkheda reported 120.68% and its bund breached in 2023. A high official figure says nothing about the ash sitting in ponds.</p>
+    <details><summary>Ranks and sources</summary>
+    <table class="rank" id="btable"><thead><tr><th>When</th><th>Plant</th><th>What happened</th><th class="n">Official %</th><th class="n">Honest %</th></tr></thead><tbody></tbody></table>
+    <p class="small muted" id="verdict"></p></details>
   </section>
 
   <section id="method">
@@ -73,7 +95,9 @@
       <li>Road embankments are counted as reuse here. Some researchers treat bulk fill as near-disposal; that would push the honest figure lower.</li>
       <li>Coordinates come from the 2024-25 list; newer plants are missing from the map.</li>
       <li>CEA's Table 3.9 lists identical values for "Export" and "Overburden dumps" in every sector (8.59 LMT). It may be a duplicated row in the source.</li>
-      <li>Breach check: 7 events, 2017-2023, against FY 2025-26 data. Illustrative only.</li>
+      <li><b>Fines</b>: the MoEFCC ash notification of 31 Dec 2021 sets environmental compensation of ₹1,000 per tonne of unutilised ash, judged over a three-year cycle, and counts low-lying land and mine filling as utilisation. Our figure is exposure, not a bill: it ignores the cycle and legacy-ash rules. 1 lakh tonnes × ₹1,000 = ₹10 crore.</li>
+      <li><b>CO2</b>: 0.83 t CO2 avoided per tonne of clinker displaced (NITI Aayog, Roadmap for Cement Sector Decarbonisation, 2026, p.5, citing IEA). Cement can't absorb all the ash: PPC allows at most 35% fly ash, and NITI notes about a third of ash is stranded by distance from cement plants. So the slider's top end is an upper bound.</li>
+      <li>Breach check: 7 events, 2017-2023, against FY 2025-26 data. Plant size explains the ranking as well as our numbers do, so we make no prediction claim.</li>
     </ul>
   </section>
 
@@ -83,6 +107,8 @@
       <li>Central Electricity Authority, <i>Fly Ash Generation at Coal/Lignite Based Thermal Power Stations and its Utilization in the Country, Year Book 2026 (FY 2025-26)</i>: Tables 3.2, 3.9, 5.1-5.16. <a href="https://cea.nic.in/">cea.nic.in</a></li>
       <li>CEA, fly ash report for FY 2024-25: Table 4.2 (top-3 uses by state and sector), Annexure-1 (plant locations).</li>
       <li>NLC India Ltd, TPS-II Expansion ash utilisation disclosure, March 2026.</li>
+      <li>Ministry of Environment, Forest and Climate Change, ash utilisation notification, 31 Dec 2021, as reported by <a href="https://theprint.in/environment/new-rules-on-fly-ash-disposal-a-positive-step-but-experts-say-health-ecology-risks-remain/795917">ThePrint</a>; amendment <a href="https://moef.gov.in/storage/tender/SO6169(E)-30122021-Amendment-Ash-Notification.pdf">S.O. 6169(E)</a>.</li>
+      <li>NITI Aayog, <a href="https://niti.gov.in/sites/default/files/2026-01/Roadmap_for_Cement_Sector_Decarbonaisation.pdf">Roadmap for Cement Sector Decarbonisation</a> (2026), pp.5, 16.</li>
       <li>Breaches: <a href="https://350.org/third-fly-ash-dyke-collapse-in-indias-singrauli-in-eight-months/">350.org (Singrauli, 2019-2020)</a>, <a href="https://sandrp.in/2024/01/04/2023-fly-ash-bund-breach-incidents-in-india/">SANDRP (2017-2023 incidents)</a>.</li>
       <li>Code and data pipeline: <a href="https://github.com/debi910/ashledger">github.com/debi910/ashledger</a></li>
     </ol>

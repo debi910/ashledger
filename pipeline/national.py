@@ -22,6 +22,8 @@ AVENUES = {  # LMT: [Central, State, Private] (Table 3.9); totals match Table 3.
     'Others': [0.00, 0.00, 0.21],
 }
 DISPOSAL = ['Low-lying land reclamation', 'Mine filling', 'Overburden dumps']
+FINE_RS_PER_T = 1000  # MoEFCC ash notification, 31 Dec 2021 (reported by ThePrint)
+CO2_PER_T_CLINKER = 0.83  # t CO2 avoided per t clinker displaced, NITI Aayog cement roadmap p.5 (citing IEA)
 SECTOR_PCT = {'Central': 106.19, 'State': 93.74, 'Private': 102.97}  # Year Book p.16
 
 def main():
@@ -32,17 +34,23 @@ def main():
         gen = util / (SECTOR_PCT[name] / 100)
         sectors.append(dict(sector=name, util_lmt=round(util, 2), disposal_lmt=round(disp, 2), gen_lmt_derived=round(gen, 2),
                             official_pct=SECTOR_PCT[name], disposal_share=round(disp / util, 4),
-                            honest_pct=round((util - disp) / gen * 100, 2)))
+                            honest_pct=round((util - disp) / gen * 100, 2),
+                            honest_unused_lmt=round(max(0, gen - (util - disp)), 2),
+                            fine_cr=round(max(0, gen - (util - disp)) * 1e5 * FINE_RS_PER_T / 1e7, 1)))
     tot = {a: round(sum(v), 2) for a, v in AVENUES.items()}
     disp = sum(tot[a] for a in DISPOSAL)
     assert abs(sum(tot.values()) - UTIL) < 0.05, sum(tot.values())
     out = dict(gen_lmt=GEN, util_lmt=UTIL, official_pct=round(UTIL / GEN * 100, 2), disposal_lmt=round(disp, 2),
                disposal_share=round(disp / UTIL, 4), honest_pct=round((UTIL - disp) / GEN * 100, 2),
+               honest_unused_lmt=round(GEN - (UTIL - disp), 2),
+               fine_cr=round((GEN - (UTIL - disp)) * 1e5 * FINE_RS_PER_T / 1e7, 1),
+               fine_rs_per_t=FINE_RS_PER_T, co2_per_t_clinker=CO2_PER_T_CLINKER,
+               co2_mt_if_all_dumped_to_cement=round(disp * 1e5 * CO2_PER_T_CLINKER / 1e6, 2),
                avenues=tot, disposal_avenues=DISPOSAL, sectors=sectors,
                note='Export (8.59) and Overburden dumps (8.59) carry identical values in every sector column of Table 3.9; possible duplicate row in the source.',
                source='CEA, Fly Ash Generation at Coal/Lignite Based Thermal Power Stations and its Utilization in the Country, FY 2025-26 (Year Book 2026), Tables 3.2 and 3.9')
     json.dump(out, open('app/data/national.json', 'w'), indent=1)
-    print(json.dumps({k: out[k] for k in ['official_pct', 'disposal_lmt', 'disposal_share', 'honest_pct']}), [(s['sector'], s['official_pct'], s['honest_pct'], s['disposal_share']) for s in sectors])
+    print(json.dumps({k: out[k] for k in ['official_pct', 'disposal_lmt', 'disposal_share', 'honest_pct', 'honest_unused_lmt', 'fine_cr', 'co2_mt_if_all_dumped_to_cement']}), [(s['sector'], s['honest_pct'], s['fine_cr']) for s in sectors])
 
 if __name__ == '__main__':
     main()

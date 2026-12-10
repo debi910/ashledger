@@ -93,6 +93,8 @@ def main():
             avenues=avenues, avenue_src=avsrc, disposal_share=round(disp, 4), honest_pct=honest,
             disposed_lmt=round(util * disp, 2),
             unaccounted_lmt=round(max(0.0, gen - util * (1 - disp)), 2),
+            fine_cr=round(max(0.0, gen - util * (1 - disp)) * 10, 1),  # 1 LMT x Rs 1000/t = Rs 10 crore
+            official_fine_cr=round(max(0.0, gen - util) * 10, 1),
             yb_table=y['table'], yb_page=int(y['page'])))
     json.dump(out, open(OUT, 'w'), indent=0)
     m = sum(1 for o in out if o['lat'] is not None)

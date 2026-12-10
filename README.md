@@ -35,6 +35,10 @@ python pipeline/join.py   # -> app/data/plants.json
 
 `python pipeline/national.py` reproduces these.
 
+## The loophole bill and the cement lever
+- India's ash notification (MoEFCC, 31 Dec 2021) charges Rs 1,000 per tonne of unutilised ash but counts low-lying land and mine filling as utilisation. If dumping did not count, India's plants would face up to **Rs 6,591 crore a year** in fine exposure (659.06 LMT x Rs 1,000/t). Exposure, not a bill: the rule uses a 3-year cycle and separate legacy-ash terms.
+- Each tonne of dumped ash moved into blended cement displaces about a tonne of clinker, avoiding 0.83 t CO2 (NITI Aayog, Roadmap for Cement Sector Decarbonisation, 2026, p.5). All 700 LMT would be 58 Mt CO2: an upper bound, since PPC caps fly ash at 35% and distance strands some ash.
+
 ## Baseline check (`python eval/breach_eval.py`)
 Seven ash-dyke breaches with public reports (2017-2023, `data/curated/ash_dyke_breaches.csv`, each with a source link). Rank of each breach plant among 196 plants (100 = flagged first):
 
