@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AshLedger: how much of India's coal ash is really reused?</title>
+<meta name="description" content="India reports 101% fly ash utilisation. 22% of that is ash dumped in mine pits, low land and overburden. AshLedger separates reuse from disposal, plant by plant, from CEA data.">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">AshLedger · coal fly ash, India, FY 2025-26</p>
+    <h1>India says its coal plants used <s id="h-off">101.32%</s> of their ash.<br>Count only real reuse and it is <span class="accent" id="h-hon">78.94%</span>.</h1>
+    <p class="lede">The official figure counts ash poured into old mine pits, low-lying land and overburden dumps as "utilisation".
+      In FY 2025-26 that was <b id="h-disp">700.35</b> lakh tonnes, <b id="h-share">22.1%</b> of everything reported as used.
+      <span class="tag real">REAL</span> <a href="#sources">CEA Year Book 2026, Table 3.2</a></p>
+    <div class="sectors" id="sectors"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="map-sec">
+    <div class="sec-head">
+      <h2>Every coal plant, two ways</h2>
+      <div class="toggle" role="tablist">
+        <button id="t-off" role="tab">Official %</button>
+        <button id="t-hon" role="tab" class="on">Honest %</button>
+      </div>
+    </div>
+    <p class="note">196 plants from CEA's plant tables <span class="tag real">REAL</span>. Each plant's disposal share is its state and ownership group's average from the 2024-25 report <span class="tag proxy">PROXY</span>, a lower bound because CEA publishes only the top three uses. Circle size is ash generated. Click a plant.</p>
+    <div class="map-grid">
+      <div id="map"></div>
+      <aside id="card" class="card"><p class="muted">Click a plant on the map, or a row below.</p></aside>
+    </div>
+    <div class="legend" id="legend"></div>
+    <p class="muted small" id="unmapped"></p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Where the gap is biggest</h2>
+      <select id="sort">
+        <option value="disposed_lmt">Most ash counted as "used" but dumped</option>
+        <option value="gap">Biggest drop, official % to honest %</option>
+        <option value="unaccounted_lmt">Most ash not reused this year</option>
+      </select></div>
+    <table class="rank" id="rank"><thead><tr><th>#</th><th>Plant</th><th>State · sector</th><th class="n">Ash made (LMT)</th><th class="n">Official</th><th class="n">Honest</th><th class="n">Dumped (LMT)</th></tr></thead><tbody></tbody></table>
+  </section>
+
+  <section id="score">
+    <h2>Score a real plant disclosure</h2>
+    <p class="note">Plants post monthly ash reports by use. Enter any report's tonnes and get an exact split, no averages. The sample is NLC's Thermal Power Station II Expansion, March 2026 <span class="tag real">REAL</span> (plant's own disclosure).</p>
+    <div class="scorer">
+      <form id="form"></form>
+      <div id="score-out" class="card"></div>
+    </div>
+  </section>
+
+  <section id="breaches">
+    <h2>Ash dykes that broke, and what the numbers say</h2>
+    <p class="note">Seven ash-pond breaches with public reports <span class="tag real">REAL</span>. We ranked all 196 plants by three signals and checked where these plants land (100 = flagged first).</p>
+    <table class="rank" id="btable"><thead><tr><th>When</th><th>Plant</th><th>What happened</th><th class="n">Rank by low official %</th><th class="n">Rank by ash not reused</th><th class="n">Rank by plant size</th></tr></thead><tbody></tbody></table>
+    <p class="verdict" id="verdict"></p>
+  </section>
+
+  <section id="method">
+    <h2>Method and limits</h2>
+    <ul>
+      <li><b>Honest %</b> = ash put to product use (cement, bricks, roads, concrete, geopolymer, agriculture, export) ÷ ash generated. Disposal = mine filling + low-lying land reclamation + overburden dumps.</li>
+      <li>National and sector numbers are exact from CEA tables <span class="tag real">REAL</span>. Plant numbers use the group average for disposal <span class="tag proxy">PROXY</span>: summed across plants they find <b id="m-cap"></b> of the disposal CEA reports nationally, so they understate it.</li>
+      <li>Over 100% means a plant moved old pond ash as well as this year's ash. Honest % above 100 can still be right.</li>
+      <li>Road embankments are counted as reuse here. Some researchers treat bulk fill as near-disposal; that would push the honest figure lower.</li>
+      <li>Coordinates come from the 2024-25 list; newer plants are missing from the map.</li>
+      <li>CEA's Table 3.9 lists identical values for "Export" and "Overburden dumps" in every sector (8.59 LMT). It may be a duplicated row in the source.</li>
+      <li>Breach check: 7 events, 2017-2023, against FY 2025-26 data. Illustrative only.</li>
+    </ul>
+  </section>
+
+  <section id="sources">
+    <h2>Sources</h2>
+    <ol class="small">
+      <li>Central Electricity Authority, <i>Fly Ash Generation at Coal/Lignite Based Thermal Power Stations and its Utilization in the Country, Year Book 2026 (FY 2025-26)</i>: Tables 3.2, 3.9, 5.1-5.16. <a href="https://cea.nic.in/">cea.nic.in</a></li>
+      <li>CEA, fly ash report for FY 2024-25: Table 4.2 (top-3 uses by state and sector), Annexure-1 (plant locations).</li>
+      <li>NLC India Ltd, TPS-II Expansion ash utilisation disclosure, March 2026.</li>
+      <li>Breaches: <a href="https://350.org/third-fly-ash-dyke-collapse-in-indias-singrauli-in-eight-months/">350.org (Singrauli, 2019-2020)</a>, <a href="https://sandrp.in/2024/01/04/2023-fly-ash-bund-breach-incidents-in-india/">SANDRP (2017-2023 incidents)</a>.</li>
+      <li>Code and data pipeline: <a href="https://github.com/debi910/ashledger">github.com/debi910/ashledger</a></li>
+    </ol>
+  </section>
+</main>
+<footer class="wrap small muted">Built for Green Shift Hacks 2026. Numbers are computed by the pipeline in the repo; nothing on this page is typed in by hand except the cited tables.</footer>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

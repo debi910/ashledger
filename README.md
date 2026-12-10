@@ -24,3 +24,27 @@ python pipeline/join.py   # -> app/data/plants.json
 ## Method and limits
 - honest % = official % x (1 - disposal share). Disposal share = mine filling + low-lying area + overburden within the plant's state x sector top-3 avenues (2024-25). Only the top three avenues are published, so this is a lower bound, and it is a group average, not the plant's own mix.
 - 11 plants commissioned recently are missing from the 2024-25 coordinate list and are shown in a list, not on the map.
+
+## Headline numbers (REAL, CEA Year Book 2026 Tables 3.2 and 3.9)
+| | Official | Honest (product reuse only) | Share of "utilised" ash that was dumped |
+|---|---|---|---|
+| India | 101.32% | 78.94% | 22.1% (700.35 LMT) |
+| Central sector | 106.19% | 93.02% | 12.4% |
+| State sector | 93.74% | 81.67% | 12.9% |
+| Private sector | 102.97% | 59.14% | 42.6% |
+
+`python pipeline/national.py` reproduces these.
+
+## Baseline check (`python eval/breach_eval.py`)
+Seven ash-dyke breaches with public reports (2017-2023, `data/curated/ash_dyke_breaches.csv`, each with a source link). Rank of each breach plant among 196 plants (100 = flagged first):
+
+| Signal | Mean rank | Breach plants in top quarter |
+|---|---|---|
+| Low official % (baseline) | 55 | 3/7 |
+| Ash not reused this year (ours) | 82 | 6/7 |
+| Plant size alone (second baseline) | 88 | 6/7 |
+
+Our signal beats the official % but not plant size, so we do not claim it predicts breaches. Small n, and the dates do not line up with the FY 2025-26 data.
+
+## App
+Static site in `app/` (Leaflet vendored, no build step, no keys). Run locally: `cd app && python -m http.server`. Deploy: drag the `app` folder onto Netlify Drop, or serve it with GitHub Pages.

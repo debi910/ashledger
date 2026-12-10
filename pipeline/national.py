@@ -1,0 +1,48 @@
+"""National and sector 'honest utilisation' from CEA Fly Ash Year Book 2026 (FY 2025-26).
+Values transcribed from Table 3.2 (p.11, national avenues) and Table 3.9 (p.17, avenues by sector);
+sector utilisation % from the Year Book text (p.16). All REAL.
+Usage: python pipeline/national.py  -> app/data/national.json
+"""
+import json
+
+GEN, UTIL = 3129.19, 3170.48  # LMT, Year Book Table 3.1 totals
+AVENUES = {  # LMT: [Central, State, Private] (Table 3.9); totals match Table 3.2
+    'Bricks/blocks/tiles': [113.08, 274.90, 115.95],
+    'Cement (PPC)': [230.49, 330.27, 322.41],
+    'Roads & flyovers': [703.29, 148.82, 103.90],
+    'Concrete (cement replacement)': [25.71, 18.82, 30.53],
+    'Hydro dams': [0.00, 0.59, 0.00],
+    'Low-lying land reclamation': [55.46, 92.25, 165.11],
+    'Mine filling': [99.17, 20.30, 259.47],
+    'Agriculture/wasteland': [0.06, 15.97, 0.74],
+    'Geopolymer products': [25.70, 0.01, 0.03],
+    'Sintered aggregate': [0.06, 0.00, 0.00],
+    'Export': [1.02, 4.85, 2.72],
+    'Overburden dumps': [1.02, 4.85, 2.72],
+    'Others': [0.00, 0.00, 0.21],
+}
+DISPOSAL = ['Low-lying land reclamation', 'Mine filling', 'Overburden dumps']
+SECTOR_PCT = {'Central': 106.19, 'State': 93.74, 'Private': 102.97}  # Year Book p.16
+
+def main():
+    sectors = []
+    for k, name in enumerate(['Central', 'State', 'Private']):
+        util = sum(v[k] for v in AVENUES.values())
+        disp = sum(AVENUES[a][k] for a in DISPOSAL)
+        gen = util / (SECTOR_PCT[name] / 100)
+        sectors.append(dict(sector=name, util_lmt=round(util, 2), disposal_lmt=round(disp, 2), gen_lmt_derived=round(gen, 2),
+                            official_pct=SECTOR_PCT[name], disposal_share=round(disp / util, 4),
+                            honest_pct=round((util - disp) / gen * 100, 2)))
+    tot = {a: round(sum(v), 2) for a, v in AVENUES.items()}
+    disp = sum(tot[a] for a in DISPOSAL)
+    assert abs(sum(tot.values()) - UTIL) < 0.05, sum(tot.values())
+    out = dict(gen_lmt=GEN, util_lmt=UTIL, official_pct=round(UTIL / GEN * 100, 2), disposal_lmt=round(disp, 2),
+               disposal_share=round(disp / UTIL, 4), honest_pct=round((UTIL - disp) / GEN * 100, 2),
+               avenues=tot, disposal_avenues=DISPOSAL, sectors=sectors,
+               note='Export (8.59) and Overburden dumps (8.59) carry identical values in every sector column of Table 3.9; possible duplicate row in the source.',
+               source='CEA, Fly Ash Generation at Coal/Lignite Based Thermal Power Stations and its Utilization in the Country, FY 2025-26 (Year Book 2026), Tables 3.2 and 3.9')
+    json.dump(out, open('app/data/national.json', 'w'), indent=1)
+    print(json.dumps({k: out[k] for k in ['official_pct', 'disposal_lmt', 'disposal_share', 'honest_pct']}), [(s['sector'], s['official_pct'], s['honest_pct'], s['disposal_share']) for s in sectors])
+
+if __name__ == '__main__':
+    main()

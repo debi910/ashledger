@@ -1,0 +1,90 @@
+{
+ "n": 7,
+ "mean_pct_official": 55,
+ "mean_pct_honest": 65,
+ "mean_pct_unreused": 82,
+ "topq_official": 3,
+ "topq_honest": 3,
+ "topq_unreused": 6,
+ "mean_pct_size": 88,
+ "topq_size": 6,
+ "rows": [
+  {
+   "date": "2017-08",
+   "plant": "VEDANTA LIMITED, JHARSUGUDA",
+   "official_pct": 114.96,
+   "honest_pct": 74.46,
+   "unreused_lmt": 11.79,
+   "rank_official": 23.58974358974359,
+   "rank_honest": 61.53846153846154,
+   "rank_unreused": 90.76923076923077,
+   "rank_size": 95.38461538461539
+  },
+  {
+   "date": "2019-08",
+   "plant": "BANDHOURA",
+   "official_pct": 105.29,
+   "honest_pct": 41.73,
+   "unreused_lmt": 9.09,
+   "rank_official": 34.87179487179487,
+   "rank_honest": 82.56410256410257,
+   "rank_unreused": 86.15384615384616,
+   "rank_size": 60.0
+  },
+  {
+   "date": "2019-10",
+   "plant": "VINDHYACHAL",
+   "official_pct": 100.31,
+   "honest_pct": 81.74,
+   "unreused_lmt": 11.85,
+   "rank_official": 42.56410256410256,
+   "rank_honest": 54.35897435897436,
+   "rank_unreused": 91.28205128205128,
+   "rank_size": 99.48717948717949
+  },
+  {
+   "date": "2020-04-10",
+   "plant": "SASAN POWER LIMITED",
+   "official_pct": 77.04,
+   "honest_pct": 30.53,
+   "unreused_lmt": 36.23,
+   "rank_official": 83.07692307692308,
+   "rank_honest": 89.23076923076923,
+   "rank_unreused": 99.48717948717949,
+   "rank_size": 97.94871794871794
+  },
+  {
+   "date": "2022-07",
+   "plant": "KORADI",
+   "official_pct": 67.79,
+   "honest_pct": 67.79,
+   "unreused_lmt": 11.54,
+   "rank_official": 88.71794871794872,
+   "rank_honest": 69.23076923076923,
+   "rank_unreused": 89.74358974358974,
+   "rank_size": 91.28205128205128
+  },
+  {
+   "date": "2023-07-19",
+   "plant": "KHAPARKHEDA",
+   "official_pct": 120.68,
+   "honest_pct": 120.68,
+   "unreused_lmt": 0.0,
+   "rank_official": 17.94871794871795,
+   "rank_honest": 11.794871794871796,
+   "rank_unreused": 17.94871794871795,
+   "rank_size": 81.53846153846153
+  },
+  {
+   "date": "2023-12-09",
+   "plant": "IB Valley",
+   "official_pct": 42.51,
+   "honest_pct": 33.7,
+   "unreused_lmt": 25.01,
+   "rank_official": 94.87179487179488,
+   "rank_honest": 86.66666666666667,
+   "rank_unreused": 97.94871794871794,
+   "rank_size": 92.3076923076923
+  }
+ ]
+}

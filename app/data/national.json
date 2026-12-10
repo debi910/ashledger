@@ -1,0 +1,59 @@
+{
+ "gen_lmt": 3129.19,
+ "util_lmt": 3170.48,
+ "official_pct": 101.32,
+ "disposal_lmt": 700.35,
+ "disposal_share": 0.2209,
+ "honest_pct": 78.94,
+ "avenues": {
+  "Bricks/blocks/tiles": 503.93,
+  "Cement (PPC)": 883.17,
+  "Roads & flyovers": 956.01,
+  "Concrete (cement replacement)": 75.06,
+  "Hydro dams": 0.59,
+  "Low-lying land reclamation": 312.82,
+  "Mine filling": 378.94,
+  "Agriculture/wasteland": 16.77,
+  "Geopolymer products": 25.74,
+  "Sintered aggregate": 0.06,
+  "Export": 8.59,
+  "Overburden dumps": 8.59,
+  "Others": 0.21
+ },
+ "disposal_avenues": [
+  "Low-lying land reclamation",
+  "Mine filling",
+  "Overburden dumps"
+ ],
+ "sectors": [
+  {
+   "sector": "Central",
+   "util_lmt": 1255.06,
+   "disposal_lmt": 155.65,
+   "gen_lmt_derived": 1181.9,
+   "official_pct": 106.19,
+   "disposal_share": 0.124,
+   "honest_pct": 93.02
+  },
+  {
+   "sector": "State",
+   "util_lmt": 911.63,
+   "disposal_lmt": 117.4,
+   "gen_lmt_derived": 972.51,
+   "official_pct": 93.74,
+   "disposal_share": 0.1288,
+   "honest_pct": 81.67
+  },
+  {
+   "sector": "Private",
+   "util_lmt": 1003.79,
+   "disposal_lmt": 427.3,
+   "gen_lmt_derived": 974.84,
+   "official_pct": 102.97,
+   "disposal_share": 0.4257,
+   "honest_pct": 59.14
+  }
+ ],
+ "note": "Export (8.59) and Overburden dumps (8.59) carry identical values in every sector column of Table 3.9; possible duplicate row in the source.",
+ "source": "CEA, Fly Ash Generation at Coal/Lignite Based Thermal Power Stations and its Utilization in the Country, FY 2025-26 (Year Book 2026), Tables 3.2 and 3.9"
+}
