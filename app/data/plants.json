@@ -1,0 +1,7254 @@
+[
+{
+"id": 0,
+"plant": "SIMHADRI",
+"utility": "NTPC Ltd.",
+"state": "Andhra Pradesh",
+"capacity_mw": 2000.0,
+"ash_gen_lmt": 35.74,
+"ash_util_lmt": 37.82,
+"official_pct": 105.83,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 17.59694,
+"lon": 83.08751,
+"annex_name": "Simhadri Super",
+"match_score": 1.04,
+"avenues": [
+[
+"Road",
+76.44
+],
+[
+"Bricks",
+12.02
+],
+[
+"Cement",
+8.57
+]
+],
+"avenue_src": "Andhra Pradesh/Central",
+"disposal_share": 0.0,
+"honest_pct": 105.83,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.1",
+"yb_page": 47
+},
+{
+"id": 1,
+"plant": "Dr. NTTPS (VIJAYAWADA)",
+"utility": "A.P.GENCO",
+"state": "Andhra Pradesh",
+"capacity_mw": 2560.0,
+"ash_gen_lmt": 33.38,
+"ash_util_lmt": 26.82,
+"official_pct": 80.34,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 16.59945,
+"lon": 80.53667,
+"annex_name": "Dr. NTTPS (Vijayawada)",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+45.27
+],
+[
+"Bricks",
+28.86
+],
+[
+"Road",
+20.37
+]
+],
+"avenue_src": "Andhra Pradesh/State",
+"disposal_share": 0.0,
+"honest_pct": 80.34,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 6.56,
+"yb_table": "5.1",
+"yb_page": 47
+},
+{
+"id": 2,
+"plant": "RAYALSEEMA THERMAL POWER PROJECT",
+"utility": "A.P.GENCO",
+"state": "Andhra Pradesh",
+"capacity_mw": 1650.0,
+"ash_gen_lmt": 29.75,
+"ash_util_lmt": 32.66,
+"official_pct": 109.8,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 14.70157,
+"lon": 78.45818,
+"annex_name": "Rayalseema",
+"match_score": 0.94,
+"avenues": [
+[
+"Cement",
+45.27
+],
+[
+"Bricks",
+28.86
+],
+[
+"Road",
+20.37
+]
+],
+"avenue_src": "Andhra Pradesh/State",
+"disposal_share": 0.0,
+"honest_pct": 109.8,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.1",
+"yb_page": 47
+},
+{
+"id": 3,
+"plant": "SRI DAMODARAM SANJEEVAIAH",
+"utility": "APPDCL",
+"state": "Andhra Pradesh",
+"capacity_mw": 2400.0,
+"ash_gen_lmt": 20.68,
+"ash_util_lmt": 22.51,
+"official_pct": 108.88,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 14.341575,
+"lon": 80.114264,
+"annex_name": "Sri Damodaram Sanjeeviah TPS",
+"match_score": 0.81,
+"avenues": [
+[
+"Cement",
+45.27
+],
+[
+"Bricks",
+28.86
+],
+[
+"Road",
+20.37
+]
+],
+"avenue_src": "Andhra Pradesh/State",
+"disposal_share": 0.0,
+"honest_pct": 108.88,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.1",
+"yb_page": 47
+},
+{
+"id": 4,
+"plant": "JINDAL POWER LIMITED (SIMHAPURI UNIT)",
+"utility": "SEL",
+"state": "Andhra Pradesh",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 3.61,
+"ash_util_lmt": 3.64,
+"official_pct": 100.72,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 14.2073,
+"lon": 80.08636,
+"annex_name": "Jindal Power Limited (Simhapuri Unit)",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+41.22
+],
+[
+"Road",
+30.94
+],
+[
+"Bricks",
+12.66
+]
+],
+"avenue_src": "Andhra Pradesh/Private",
+"disposal_share": 0.0,
+"honest_pct": 100.72,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.1",
+"yb_page": 47
+},
+{
+"id": 5,
+"plant": "SEMBCORP ENERGY INDIA LIMITED (FORMERLY THERMAL POWERTECH CORPORATION INDIA LIMITED)",
+"utility": "THERMAL POWERTECH CORPORATION OF INDIA LIMITED",
+"state": "Andhra Pradesh",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 21.25,
+"ash_util_lmt": 19.72,
+"official_pct": 92.79,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 14.35085,
+"lon": 80.15141,
+"annex_name": "Sembcorp Energy India Limited Project-II",
+"match_score": 0.68,
+"avenues": [
+[
+"Cement",
+41.22
+],
+[
+"Road",
+30.94
+],
+[
+"Bricks",
+12.66
+]
+],
+"avenue_src": "Andhra Pradesh/Private",
+"disposal_share": 0.0,
+"honest_pct": 92.79,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 1.53,
+"yb_table": "5.1",
+"yb_page": 47
+},
+{
+"id": 6,
+"plant": "SEMBCORP ENERGY INDIA LIMITED PROJECT-2",
+"utility": "THERMAL POWERTECH CORPORATION OF INDIA LIMITED",
+"state": "Andhra Pradesh",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 17.18,
+"ash_util_lmt": 15.74,
+"official_pct": 91.61,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 14.4426,
+"lon": 79.98646,
+"annex_name": "Sembcorp Energy India Limited Project-I",
+"match_score": 0.99,
+"avenues": [
+[
+"Cement",
+41.22
+],
+[
+"Road",
+30.94
+],
+[
+"Bricks",
+12.66
+]
+],
+"avenue_src": "Andhra Pradesh/Private",
+"disposal_share": 0.0,
+"honest_pct": 91.61,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 1.44,
+"yb_table": "5.1",
+"yb_page": 47
+},
+{
+"id": 7,
+"plant": "THAMMINAPATNAM",
+"utility": "MEENAKSHI ENERGY LIMITED",
+"state": "Andhra Pradesh",
+"capacity_mw": 1000.0,
+"ash_gen_lmt": 2.74,
+"ash_util_lmt": 1.88,
+"official_pct": 68.52,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 14.21308,
+"lon": 80.09098,
+"annex_name": "Thamminapatnam",
+"match_score": 1.0,
+"avenues": [
+[
+"Cement",
+41.22
+],
+[
+"Road",
+30.94
+],
+[
+"Bricks",
+12.66
+]
+],
+"avenue_src": "Andhra Pradesh/Private",
+"disposal_share": 0.0,
+"honest_pct": 68.52,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.86,
+"yb_table": "5.1",
+"yb_page": 47
+},
+{
+"id": 8,
+"plant": "HINDUJA POWER PLANT, VISAKHAPATNAM",
+"utility": "HINDUJA NATIONAL POWER CORPORATION LTD",
+"state": "Andhra Pradesh",
+"capacity_mw": 1040.0,
+"ash_gen_lmt": 18.74,
+"ash_util_lmt": 20.74,
+"official_pct": 110.67,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 17.67351,
+"lon": 83.2164,
+"annex_name": "Hinduja National Power corporation , Visakhapatnam",
+"match_score": 0.75,
+"avenues": [
+[
+"Cement",
+41.22
+],
+[
+"Road",
+30.94
+],
+[
+"Bricks",
+12.66
+]
+],
+"avenue_src": "Andhra Pradesh/Private",
+"disposal_share": 0.0,
+"honest_pct": 110.67,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.1",
+"yb_page": 47
+},
+{
+"id": 9,
+"plant": "BONGAIGAON",
+"utility": "",
+"state": "Assam",
+"capacity_mw": 750.0,
+"ash_gen_lmt": 9.87,
+"ash_util_lmt": 17.95,
+"official_pct": 181.86,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 26.4545,
+"lon": 90.3445,
+"annex_name": "Bongaigaon",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+80.55
+],
+[
+"Road",
+12.92
+],
+[
+"Bricks",
+5.02
+]
+],
+"avenue_src": "Assam/Central",
+"disposal_share": 0.0,
+"honest_pct": 181.86,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.2",
+"yb_page": 49
+},
+{
+"id": 10,
+"plant": "BARAUNI TPS",
+"utility": "NTPC Ltd.",
+"state": "Bihar",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 9.37,
+"ash_util_lmt": 11.85,
+"official_pct": 126.5,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 25.466,
+"lon": 85.987,
+"annex_name": "Barauni",
+"match_score": 0.91,
+"avenues": [
+[
+"Road",
+75.63
+],
+[
+"Cement",
+19.65
+],
+[
+"Low Lying Area",
+3.15
+]
+],
+"avenue_src": "Bihar/Central",
+"disposal_share": 0.0315,
+"honest_pct": 122.52,
+"disposed_lmt": 0.37,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.3",
+"yb_page": 52
+},
+{
+"id": 11,
+"plant": "BARH SUPER",
+"utility": "NTPC Ltd.",
+"state": "Bihar",
+"capacity_mw": 3300.0,
+"ash_gen_lmt": 48.27,
+"ash_util_lmt": 53.56,
+"official_pct": 110.97,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 25.48724,
+"lon": 85.74767,
+"annex_name": "Barh Super",
+"match_score": 1.0,
+"avenues": [
+[
+"Road",
+75.63
+],
+[
+"Cement",
+19.65
+],
+[
+"Low Lying Area",
+3.15
+]
+],
+"avenue_src": "Bihar/Central",
+"disposal_share": 0.0315,
+"honest_pct": 107.47,
+"disposed_lmt": 1.69,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.3",
+"yb_page": 52
+},
+{
+"id": 12,
+"plant": "KAHALGAON",
+"utility": "NTPC Ltd.",
+"state": "Bihar",
+"capacity_mw": 2340.0,
+"ash_gen_lmt": 49.18,
+"ash_util_lmt": 82.01,
+"official_pct": 166.75,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 25.23717,
+"lon": 87.26723,
+"annex_name": "Kahalgaon Super",
+"match_score": 1.05,
+"avenues": [
+[
+"Road",
+75.63
+],
+[
+"Cement",
+19.65
+],
+[
+"Low Lying Area",
+3.15
+]
+],
+"avenue_src": "Bihar/Central",
+"disposal_share": 0.0315,
+"honest_pct": 161.5,
+"disposed_lmt": 2.58,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.3",
+"yb_page": 52
+},
+{
+"id": 13,
+"plant": "KANTI TPS",
+"utility": "NTPC Ltd.",
+"state": "Bihar",
+"capacity_mw": 390.0,
+"ash_gen_lmt": 6.65,
+"ash_util_lmt": 9.03,
+"official_pct": 135.94,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 26.19493,
+"lon": 85.30444,
+"annex_name": "Muzaffarpur, Kanti",
+"match_score": 0.6,
+"avenues": [
+[
+"Road",
+75.63
+],
+[
+"Cement",
+19.65
+],
+[
+"Low Lying Area",
+3.15
+]
+],
+"avenue_src": "Bihar/Central",
+"disposal_share": 0.0315,
+"honest_pct": 131.66,
+"disposed_lmt": 0.28,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.3",
+"yb_page": 52
+},
+{
+"id": 14,
+"plant": "NPGC NABINAGAR",
+"utility": "NTPC Ltd.",
+"state": "Bihar",
+"capacity_mw": 1980.0,
+"ash_gen_lmt": 32.78,
+"ash_util_lmt": 45.79,
+"official_pct": 139.71,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 24.776,
+"lon": 84.158,
+"annex_name": "NPGC Nabinagar",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+75.63
+],
+[
+"Cement",
+19.65
+],
+[
+"Low Lying Area",
+3.15
+]
+],
+"avenue_src": "Bihar/Central",
+"disposal_share": 0.0315,
+"honest_pct": 135.31,
+"disposed_lmt": 1.44,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.3",
+"yb_page": 52
+},
+{
+"id": 15,
+"plant": "BRBCL NABINAGAR",
+"utility": "NTPC Ltd.",
+"state": "Bihar",
+"capacity_mw": 1000.0,
+"ash_gen_lmt": 15.28,
+"ash_util_lmt": 20.32,
+"official_pct": 133.0,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 22.25,
+"lon": 82.35,
+"annex_name": "Brbcl Nabinagar",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+75.63
+],
+[
+"Cement",
+19.65
+],
+[
+"Low Lying Area",
+3.15
+]
+],
+"avenue_src": "Bihar/Central",
+"disposal_share": 0.0315,
+"honest_pct": 128.81,
+"disposed_lmt": 0.64,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.3",
+"yb_page": 52
+},
+{
+"id": 16,
+"plant": "BUXAR THERMAL POWER PROJECT",
+"utility": "SJVNL",
+"state": "Bihar",
+"capacity_mw": 660.0,
+"ash_gen_lmt": 3.48,
+"ash_util_lmt": 0.0,
+"official_pct": 0.0,
+"sector": "Private",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Road",
+75.63
+],
+[
+"Cement",
+19.65
+],
+[
+"Low Lying Area",
+3.15
+]
+],
+"avenue_src": "Bihar/All",
+"disposal_share": 0.0315,
+"honest_pct": 0.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 3.48,
+"yb_table": "5.3",
+"yb_page": 52
+},
+{
+"id": 17,
+"plant": "BHILAI",
+"utility": "NTPC Ltd.",
+"state": "Chhattisgarh",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 11.91,
+"ash_util_lmt": 12.53,
+"official_pct": 105.15,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 21.18393,
+"lon": 81.42365,
+"annex_name": "Bhilai",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+71.34
+],
+[
+"Low Lying Area",
+13.02
+],
+[
+"Bricks",
+5.13
+]
+],
+"avenue_src": "Chhattisgarh/Central",
+"disposal_share": 0.1302,
+"honest_pct": 91.46,
+"disposed_lmt": 1.63,
+"unaccounted_lmt": 1.01,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 18,
+"plant": "KORBA",
+"utility": "NTPC Ltd.",
+"state": "Chhattisgarh",
+"capacity_mw": 2600.0,
+"ash_gen_lmt": 55.97,
+"ash_util_lmt": 60.71,
+"official_pct": 108.48,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 22.38627,
+"lon": 82.68142,
+"annex_name": "Korba Super",
+"match_score": 1.0,
+"avenues": [
+[
+"Road",
+71.34
+],
+[
+"Low Lying Area",
+13.02
+],
+[
+"Bricks",
+5.13
+]
+],
+"avenue_src": "Chhattisgarh/Central",
+"disposal_share": 0.1302,
+"honest_pct": 94.36,
+"disposed_lmt": 7.9,
+"unaccounted_lmt": 3.16,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 19,
+"plant": "LARA",
+"utility": "NTPC Ltd.",
+"state": "Chhattisgarh",
+"capacity_mw": 1600.0,
+"ash_gen_lmt": 29.23,
+"ash_util_lmt": 24.96,
+"official_pct": 85.39,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 21.90718,
+"lon": 83.3979,
+"annex_name": "Lara Super",
+"match_score": 0.98,
+"avenues": [
+[
+"Road",
+71.34
+],
+[
+"Low Lying Area",
+13.02
+],
+[
+"Bricks",
+5.13
+]
+],
+"avenue_src": "Chhattisgarh/Central",
+"disposal_share": 0.1302,
+"honest_pct": 74.27,
+"disposed_lmt": 3.25,
+"unaccounted_lmt": 7.52,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 20,
+"plant": "SIPAT",
+"utility": "NTPC Ltd.",
+"state": "Chhattisgarh",
+"capacity_mw": 2980.0,
+"ash_gen_lmt": 46.18,
+"ash_util_lmt": 47.34,
+"official_pct": 102.53,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 22.13216,
+"lon": 82.2907,
+"annex_name": "Sipat Super",
+"match_score": 1.0,
+"avenues": [
+[
+"Road",
+71.34
+],
+[
+"Low Lying Area",
+13.02
+],
+[
+"Bricks",
+5.13
+]
+],
+"avenue_src": "Chhattisgarh/Central",
+"disposal_share": 0.1302,
+"honest_pct": 89.18,
+"disposed_lmt": 6.16,
+"unaccounted_lmt": 5.0,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 21,
+"plant": "DSPM",
+"utility": "C.S.P.G.C.L.",
+"state": "Chhattisgarh",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 9.56,
+"ash_util_lmt": 11.28,
+"official_pct": 117.99,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 21.24662,
+"lon": 81.65727,
+"annex_name": "DSPM (Dr Shyama Prasad Mukherjee) Korba East",
+"match_score": 0.0,
+"avenues": [
+[
+"Road",
+51.91
+],
+[
+"Low Lying Area",
+28.78
+],
+[
+"Bricks",
+5.89
+]
+],
+"avenue_src": "Chhattisgarh/State",
+"disposal_share": 0.2878,
+"honest_pct": 84.03,
+"disposed_lmt": 3.25,
+"unaccounted_lmt": 1.53,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 22,
+"plant": "HASDEO (KORBA WEST)",
+"utility": "C.S.P.G.C.L.",
+"state": "Chhattisgarh",
+"capacity_mw": 1340.0,
+"ash_gen_lmt": 5.7,
+"ash_util_lmt": 5.05,
+"official_pct": 88.67,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 22.35945,
+"lon": 82.75006,
+"annex_name": "Hasdeo (Korba West)",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+51.91
+],
+[
+"Low Lying Area",
+28.78
+],
+[
+"Bricks",
+5.89
+]
+],
+"avenue_src": "Chhattisgarh/State",
+"disposal_share": 0.2878,
+"honest_pct": 63.15,
+"disposed_lmt": 1.45,
+"unaccounted_lmt": 2.1,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 23,
+"plant": "ATAL BIHARI VAJPAYEE TPP, MARWA",
+"utility": "C.S.P.G.C.L.",
+"state": "Chhattisgarh",
+"capacity_mw": 1000.0,
+"ash_gen_lmt": 21.67,
+"ash_util_lmt": 30.21,
+"official_pct": 139.45,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 22.05,
+"lon": 82.61,
+"annex_name": "Atal Bihari Vajpayee , Marwa",
+"match_score": 1.13,
+"avenues": [
+[
+"Road",
+51.91
+],
+[
+"Low Lying Area",
+28.78
+],
+[
+"Bricks",
+5.89
+]
+],
+"avenue_src": "Chhattisgarh/State",
+"disposal_share": 0.2878,
+"honest_pct": 99.32,
+"disposed_lmt": 8.69,
+"unaccounted_lmt": 0.15,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 24,
+"plant": "APL RAIGARH",
+"utility": "APL",
+"state": "Chhattisgarh",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 11.45,
+"ash_util_lmt": 15.53,
+"official_pct": 135.6,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.4424,
+"lon": 83.1627,
+"annex_name": "Adani Power Limited Raigarh",
+"match_score": 0.58,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 38.61,
+"disposed_lmt": 11.11,
+"unaccounted_lmt": 7.03,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 25,
+"plant": "APL RAIPUR",
+"utility": "APL",
+"state": "Chhattisgarh",
+"capacity_mw": 1370.0,
+"ash_gen_lmt": 24.21,
+"ash_util_lmt": 24.07,
+"official_pct": 99.44,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.44965,
+"lon": 81.85342,
+"annex_name": "Adani Power Limited Raipur",
+"match_score": 0.57,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 28.31,
+"disposed_lmt": 17.22,
+"unaccounted_lmt": 17.36,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 26,
+"plant": "CHAKABURA TPP",
+"utility": "ACB (INDIA) Ltd.",
+"state": "Chhattisgarh",
+"capacity_mw": 30.0,
+"ash_gen_lmt": 1.84,
+"ash_util_lmt": 1.84,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.38895,
+"lon": 82.5549,
+"annex_name": "Chakabura TPP",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 28.47,
+"disposed_lmt": 1.32,
+"unaccounted_lmt": 1.32,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 27,
+"plant": "KASAIPALI",
+"utility": "ACB (INDIA) Ltd.",
+"state": "Chhattisgarh",
+"capacity_mw": 270.0,
+"ash_gen_lmt": 3.05,
+"ash_util_lmt": 3.05,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.39825,
+"lon": 82.56457,
+"annex_name": "Kasaipali",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 28.47,
+"disposed_lmt": 2.18,
+"unaccounted_lmt": 2.18,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 28,
+"plant": "SVPPL RENKI",
+"utility": "ACB (INDIA) Ltd.",
+"state": "Chhattisgarh",
+"capacity_mw": 63.0,
+"ash_gen_lmt": 1.17,
+"ash_util_lmt": 1.17,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.30998,
+"lon": 82.51317,
+"annex_name": "SVPPL Renki",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 28.47,
+"disposed_lmt": 0.84,
+"unaccounted_lmt": 0.84,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 29,
+"plant": "VEDANTA LIMITED CHHATTISGARH THERMAL POWER PLANT",
+"utility": "VEDANTA LIMITED",
+"state": "Chhattisgarh",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 6.63,
+"ash_util_lmt": 4.99,
+"official_pct": 75.28,
+"sector": "Private",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 21.43,
+"disposed_lmt": 3.57,
+"unaccounted_lmt": 5.21,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 30,
+"plant": "O.P. JINDAL SUPER TPP (STAGE-I)",
+"utility": "JINDAL POWER LTD.",
+"state": "Chhattisgarh",
+"capacity_mw": 1000.0,
+"ash_gen_lmt": 27.05,
+"ash_util_lmt": 29.25,
+"official_pct": 108.12,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.10444,
+"lon": 83.45111,
+"annex_name": "O.P.Jindal Super TPP (Stage-I)",
+"match_score": 1.14,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 30.78,
+"disposed_lmt": 20.92,
+"unaccounted_lmt": 18.72,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 31,
+"plant": "O.P. JINDAL SUPER TPP(STAGE-II)",
+"utility": "JINDAL POWER LTD.",
+"state": "Chhattisgarh",
+"capacity_mw": 2400.0,
+"ash_gen_lmt": 65.82,
+"ash_util_lmt": 71.27,
+"official_pct": 108.27,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.10444,
+"lon": 83.45111,
+"annex_name": "O.P.Jindal Super TPP(Stage-II)",
+"match_score": 1.14,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 30.82,
+"disposed_lmt": 50.98,
+"unaccounted_lmt": 45.53,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 32,
+"plant": "KMPCL (AKALTARA)",
+"utility": "KSK MAHANADI POWER COMPANY LIMITED",
+"state": "Chhattisgarh",
+"capacity_mw": 1800.0,
+"ash_gen_lmt": 29.41,
+"ash_util_lmt": 29.92,
+"official_pct": 101.73,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.5732,
+"lon": 82.2403,
+"annex_name": "KMPCL (Akaltara)",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 28.96,
+"disposed_lmt": 21.4,
+"unaccounted_lmt": 20.89,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 33,
+"plant": "BALCO",
+"utility": "BHARAT ALUMINIUM COMPANY LIMITED",
+"state": "Chhattisgarh",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 23.87,
+"ash_util_lmt": 23.84,
+"official_pct": 99.89,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.39,
+"lon": 82.74,
+"annex_name": "Bharat Aluminium Company Ltd",
+"match_score": 0.0,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 28.44,
+"disposed_lmt": 17.05,
+"unaccounted_lmt": 17.08,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 34,
+"plant": "MCCPL BANDHAKHAR",
+"utility": "MARUTI CLEAN COAL AND POWER LIMITED",
+"state": "Chhattisgarh",
+"capacity_mw": 300.0,
+"ash_gen_lmt": 6.36,
+"ash_util_lmt": 6.36,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.34355,
+"lon": 82.42779,
+"annex_name": "MCCPL Bandhakhar",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 28.47,
+"disposed_lmt": 4.55,
+"unaccounted_lmt": 4.55,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 35,
+"plant": "BARADARHA",
+"utility": "DB POWER LIMITED",
+"state": "Chhattisgarh",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 22.85,
+"ash_util_lmt": 29.55,
+"official_pct": 129.32,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.91104,
+"lon": 83.18794,
+"annex_name": "DB Power , Badadarha",
+"match_score": 0.0,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 36.82,
+"disposed_lmt": 21.14,
+"unaccounted_lmt": 14.44,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 36,
+"plant": "TRN POWER PLANT",
+"utility": "TRN ENERGY PVT LTD",
+"state": "Chhattisgarh",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 10.11,
+"ash_util_lmt": 15.9,
+"official_pct": 157.27,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.13103,
+"lon": 83.26389,
+"annex_name": "TRN Power Plant, Raigarh",
+"match_score": 0.76,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 44.77,
+"disposed_lmt": 11.37,
+"unaccounted_lmt": 5.58,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 37,
+"plant": "KORBA POWER LIMITED",
+"utility": "KORBA POWER LIMITED",
+"state": "Chhattisgarh",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 12.21,
+"ash_util_lmt": 15.98,
+"official_pct": 130.85,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.68222,
+"lon": 81.75322,
+"annex_name": "Korba Power Limited (Lanco Amarkantak)",
+"match_score": 0.62,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 37.25,
+"disposed_lmt": 11.43,
+"unaccounted_lmt": 7.66,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 38,
+"plant": "RATIZA TPS",
+"utility": "SPECTRUM COAL AND POWER LIMITED",
+"state": "Chhattisgarh",
+"capacity_mw": 100.0,
+"ash_gen_lmt": 0.36,
+"ash_util_lmt": 0.36,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.34001,
+"lon": 82.49279,
+"annex_name": "Ratiza Tps",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 28.47,
+"disposed_lmt": 0.26,
+"unaccounted_lmt": 0.26,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 39,
+"plant": "UCHPINDA POWER STATION",
+"utility": "RKM THERMAL POWER PVT LTD",
+"state": "Chhattisgarh",
+"capacity_mw": 1440.0,
+"ash_gen_lmt": 27.45,
+"ash_util_lmt": 24.82,
+"official_pct": 90.4,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.88766,
+"lon": 83.12067,
+"annex_name": "Uchpinda Power Station",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 25.74,
+"disposed_lmt": 17.75,
+"unaccounted_lmt": 20.38,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 40,
+"plant": "BINJKOTE TPP",
+"utility": "SARDA ENERGY & MINERALS LIMITED",
+"state": "Chhattisgarh",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 13.06,
+"ash_util_lmt": 14.98,
+"official_pct": 114.8,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.01585,
+"lon": 83.21184,
+"annex_name": "M/S Sarda Energy & Minerals Ltd, Binjkot",
+"match_score": 0.0,
+"avenues": [
+[
+"Mine",
+49.43
+],
+[
+"Low Lying Area",
+22.1
+],
+[
+"Road",
+14.74
+]
+],
+"avenue_src": "Chhattisgarh/Private",
+"disposal_share": 0.7153,
+"honest_pct": 32.68,
+"disposed_lmt": 10.72,
+"unaccounted_lmt": 8.8,
+"yb_table": "5.4",
+"yb_page": 55
+},
+{
+"id": 41,
+"plant": "BHAVNAGAR LIGNITE THERMAL POWER STATION, PADVA",
+"utility": "G.S.E.C.L.",
+"state": "Gujarat",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 2.26,
+"ash_util_lmt": 1.01,
+"official_pct": 44.7,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 21.5849,
+"lon": 72.2221,
+"annex_name": "Bhavnagar Lignite Thermal Power Station, Padva",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+45.83
+],
+[
+"Cement",
+26.11
+],
+[
+"Concrete",
+13.78
+]
+],
+"avenue_src": "Gujarat/State",
+"disposal_share": 0.0,
+"honest_pct": 44.7,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 1.25,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 42,
+"plant": "GANDHINAGAR",
+"utility": "G.S.E.C.L.",
+"state": "Gujarat",
+"capacity_mw": 630.0,
+"ash_gen_lmt": 2.95,
+"ash_util_lmt": 5.79,
+"official_pct": 196.23,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 23.24972,
+"lon": 72.67389,
+"annex_name": "Gandhinagar",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+45.83
+],
+[
+"Cement",
+26.11
+],
+[
+"Concrete",
+13.78
+]
+],
+"avenue_src": "Gujarat/State",
+"disposal_share": 0.0,
+"honest_pct": 196.23,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 43,
+"plant": "KUTCH LIGNITE THERMAL POWER STATION",
+"utility": "G.S.E.C.L.",
+"state": "Gujarat",
+"capacity_mw": 150.0,
+"ash_gen_lmt": 0.45,
+"ash_util_lmt": 0.45,
+"official_pct": 100.0,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 23.66389,
+"lon": 68.78361,
+"annex_name": "Kutch Lignite",
+"match_score": 0.97,
+"avenues": [
+[
+"Bricks",
+45.83
+],
+[
+"Cement",
+26.11
+],
+[
+"Concrete",
+13.78
+]
+],
+"avenue_src": "Gujarat/State",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 44,
+"plant": "SIKKA",
+"utility": "G.S.E.C.L.",
+"state": "Gujarat",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 0.14,
+"ash_util_lmt": 0.1,
+"official_pct": 71.31,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 22.42222,
+"lon": 69.82694,
+"annex_name": "Sikka",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+45.83
+],
+[
+"Cement",
+26.11
+],
+[
+"Concrete",
+13.78
+]
+],
+"avenue_src": "Gujarat/State",
+"disposal_share": 0.0,
+"honest_pct": 71.31,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.04,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 45,
+"plant": "UKAI",
+"utility": "G.S.E.C.L.",
+"state": "Gujarat",
+"capacity_mw": 1110.0,
+"ash_gen_lmt": 7.41,
+"ash_util_lmt": 7.39,
+"official_pct": 99.8,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 21.21083,
+"lon": 73.55722,
+"annex_name": "Ukai",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+45.83
+],
+[
+"Cement",
+26.11
+],
+[
+"Concrete",
+13.78
+]
+],
+"avenue_src": "Gujarat/State",
+"disposal_share": 0.0,
+"honest_pct": 99.8,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.02,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 46,
+"plant": "WANAKBORI",
+"utility": "G.S.E.C.L.",
+"state": "Gujarat",
+"capacity_mw": 2270.0,
+"ash_gen_lmt": 14.3,
+"ash_util_lmt": 19.22,
+"official_pct": 134.41,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 22.8775,
+"lon": 73.35973,
+"annex_name": "Wanakbori",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+45.83
+],
+[
+"Cement",
+26.11
+],
+[
+"Concrete",
+13.78
+]
+],
+"avenue_src": "Gujarat/State",
+"disposal_share": 0.0,
+"honest_pct": 134.41,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 47,
+"plant": "AKRIMOTA",
+"utility": "G.M.D.C.L.",
+"state": "Gujarat",
+"capacity_mw": 250.0,
+"ash_gen_lmt": 0.69,
+"ash_util_lmt": 0.69,
+"official_pct": 100.0,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 23.76978,
+"lon": 68.64545,
+"annex_name": "Akrimota",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+45.83
+],
+[
+"Cement",
+26.11
+],
+[
+"Concrete",
+13.78
+]
+],
+"avenue_src": "Gujarat/State",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 48,
+"plant": "MUNDRA TPS",
+"utility": "APL",
+"state": "Gujarat",
+"capacity_mw": 4620.0,
+"ash_gen_lmt": 5.84,
+"ash_util_lmt": 7.63,
+"official_pct": 130.73,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.83952,
+"lon": 69.72133,
+"annex_name": "Mundra TPS",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+32.76
+],
+[
+"Road",
+21.28
+],
+[
+"Concrete",
+20.21
+]
+],
+"avenue_src": "Gujarat/Private",
+"disposal_share": 0.0,
+"honest_pct": 130.73,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 49,
+"plant": "MUNDRA UMPP",
+"utility": "COASTAL GUJARAT POWER LTD.",
+"state": "Gujarat",
+"capacity_mw": 4000.0,
+"ash_gen_lmt": 1.74,
+"ash_util_lmt": 1.83,
+"official_pct": 104.8,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.82278,
+"lon": 69.55278,
+"annex_name": "Mundra Umpp",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+32.76
+],
+[
+"Road",
+21.28
+],
+[
+"Concrete",
+20.21
+]
+],
+"avenue_src": "Gujarat/Private",
+"disposal_share": 0.0,
+"honest_pct": 104.8,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 50,
+"plant": "SABARMATI",
+"utility": "TORENT POWER Ltd.",
+"state": "Gujarat",
+"capacity_mw": 362.0,
+"ash_gen_lmt": 4.89,
+"ash_util_lmt": 5.13,
+"official_pct": 104.77,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 23.07,
+"lon": 72.59,
+"annex_name": "Sabarmati",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+32.76
+],
+[
+"Road",
+21.28
+],
+[
+"Concrete",
+20.21
+]
+],
+"avenue_src": "Gujarat/Private",
+"disposal_share": 0.0,
+"honest_pct": 104.77,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 51,
+"plant": "SALAYA",
+"utility": "ESSAR POWER",
+"state": "Gujarat",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 2.5,
+"ash_util_lmt": 2.5,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.3049,
+"lon": 69.7101,
+"annex_name": "Salaya",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+32.76
+],
+[
+"Road",
+21.28
+],
+[
+"Concrete",
+20.21
+]
+],
+"avenue_src": "Gujarat/Private",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 52,
+"plant": "SURAT LIGNITE POWER PLANT",
+"utility": "GUJARAT INDUSTRIES POWER COMPANY LIMITED",
+"state": "Gujarat",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 3.54,
+"ash_util_lmt": 3.54,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.39441,
+"lon": 73.10693,
+"annex_name": "Surat Lignite",
+"match_score": 1.02,
+"avenues": [
+[
+"Cement",
+32.76
+],
+[
+"Road",
+21.28
+],
+[
+"Concrete",
+20.21
+]
+],
+"avenue_src": "Gujarat/Private",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.5",
+"yb_page": 58
+},
+{
+"id": 53,
+"plant": "IGSTPS JHAJJAR",
+"utility": "NTPC Ltd.",
+"state": "Haryana",
+"capacity_mw": 1500.0,
+"ash_gen_lmt": 20.48,
+"ash_util_lmt": 23.92,
+"official_pct": 116.8,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 28.48578,
+"lon": 76.37682,
+"annex_name": "Indira Gandhi TPS",
+"match_score": 0.0,
+"avenues": [
+[
+"Concrete",
+37.48
+],
+[
+"Bricks",
+33.36
+],
+[
+"Cement",
+25.83
+]
+],
+"avenue_src": "Haryana/Central",
+"disposal_share": 0.0,
+"honest_pct": 116.8,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.6",
+"yb_page": 61
+},
+{
+"id": 54,
+"plant": "PANIPAT THERMAL POWER STATION, PANIPAT",
+"utility": "H.P.G.C.L.",
+"state": "Haryana",
+"capacity_mw": 710.0,
+"ash_gen_lmt": 9.86,
+"ash_util_lmt": 19.19,
+"official_pct": 194.54,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 29.3975,
+"lon": 76.87556,
+"annex_name": "Panipat",
+"match_score": 0.87,
+"avenues": [
+[
+"Cement",
+55.24
+],
+[
+"Bricks",
+23.06
+],
+[
+"Road",
+14.6
+]
+],
+"avenue_src": "Haryana/State",
+"disposal_share": 0.0,
+"honest_pct": 194.54,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.6",
+"yb_page": 61
+},
+{
+"id": 55,
+"plant": "RAJIV GANDHI TPS, HISAR",
+"utility": "H.P.G.C.L.",
+"state": "Haryana",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 14.13,
+"ash_util_lmt": 12.1,
+"official_pct": 85.62,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 29.4,
+"lon": 79.85,
+"annex_name": "Rajiv Gandhi TPS, Hisar",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+55.24
+],
+[
+"Bricks",
+23.06
+],
+[
+"Road",
+14.6
+]
+],
+"avenue_src": "Haryana/State",
+"disposal_share": 0.0,
+"honest_pct": 85.62,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 2.03,
+"yb_table": "5.6",
+"yb_page": 61
+},
+{
+"id": 56,
+"plant": "YAMUNANAGAR",
+"utility": "H.P.G.C.L.",
+"state": "Haryana",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 10.5,
+"ash_util_lmt": 9.21,
+"official_pct": 87.68,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 30.10847,
+"lon": 77.32522,
+"annex_name": "Deen Bandhu Chhotu Ram TPS, Yamunanagar",
+"match_score": 0.0,
+"avenues": [
+[
+"Cement",
+55.24
+],
+[
+"Bricks",
+23.06
+],
+[
+"Road",
+14.6
+]
+],
+"avenue_src": "Haryana/State",
+"disposal_share": 0.0,
+"honest_pct": 87.68,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 1.29,
+"yb_table": "5.6",
+"yb_page": 61
+},
+{
+"id": 57,
+"plant": "JHAJJAR MAHATMA GANDHI",
+"utility": "POWER LIMITED",
+"state": "Haryana",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 18.91,
+"ash_util_lmt": 18.83,
+"official_pct": 99.58,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 28.48925,
+"lon": 76.3557,
+"annex_name": "Mahatma Gandhi",
+"match_score": 0.86,
+"avenues": [
+[
+"Cement",
+88.47
+],
+[
+"Bricks",
+7.06
+],
+[
+"Concrete",
+4.47
+]
+],
+"avenue_src": "Haryana/Private",
+"disposal_share": 0.0,
+"honest_pct": 99.58,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.08,
+"yb_table": "5.6",
+"yb_page": 61
+},
+{
+"id": 58,
+"plant": "NORTH KARANPUARA STP",
+"utility": "NTPC Ltd.",
+"state": "Jharkhand",
+"capacity_mw": 1980.0,
+"ash_gen_lmt": 34.43,
+"ash_util_lmt": 17.09,
+"official_pct": 49.63,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 23.8365,
+"lon": 85.00941,
+"annex_name": "North Karanpuara STP",
+"match_score": 1.0,
+"avenues": [
+[
+"Road",
+78.91
+],
+[
+"Cement",
+15.83
+],
+[
+"Low Lying Area",
+2.3
+]
+],
+"avenue_src": "Jharkhand/Central",
+"disposal_share": 0.023,
+"honest_pct": 48.49,
+"disposed_lmt": 0.39,
+"unaccounted_lmt": 17.73,
+"yb_table": "5.7",
+"yb_page": 64
+},
+{
+"id": 59,
+"plant": "BTPS",
+"utility": "D.V.C.",
+"state": "Jharkhand",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 0.0,
+"ash_util_lmt": 1.45,
+"official_pct": 0.0,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 23.78444,
+"lon": 85.88055,
+"annex_name": "BTPS",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+78.91
+],
+[
+"Cement",
+15.83
+],
+[
+"Low Lying Area",
+2.3
+]
+],
+"avenue_src": "Jharkhand/Central",
+"disposal_share": 0.023,
+"honest_pct": 0.0,
+"disposed_lmt": 0.03,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.7",
+"yb_page": 64
+},
+{
+"id": 60,
+"plant": "CHANDRAPURA",
+"utility": "D.V.C.",
+"state": "Jharkhand",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 10.63,
+"ash_util_lmt": 8.14,
+"official_pct": 76.53,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 23.7376,
+"lon": 86.1273,
+"annex_name": "Chandrapura",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+78.91
+],
+[
+"Cement",
+15.83
+],
+[
+"Low Lying Area",
+2.3
+]
+],
+"avenue_src": "Jharkhand/Central",
+"disposal_share": 0.023,
+"honest_pct": 74.77,
+"disposed_lmt": 0.19,
+"unaccounted_lmt": 2.68,
+"yb_table": "5.7",
+"yb_page": 64
+},
+{
+"id": 61,
+"plant": "KODERMA",
+"utility": "D.V.C.",
+"state": "Jharkhand",
+"capacity_mw": 1000.0,
+"ash_gen_lmt": 19.9,
+"ash_util_lmt": 31.64,
+"official_pct": 158.97,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 24.39008,
+"lon": 85.56108,
+"annex_name": "Koderma",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+78.91
+],
+[
+"Cement",
+15.83
+],
+[
+"Low Lying Area",
+2.3
+]
+],
+"avenue_src": "Jharkhand/Central",
+"disposal_share": 0.023,
+"honest_pct": 155.31,
+"disposed_lmt": 0.73,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.7",
+"yb_page": 64
+},
+{
+"id": 62,
+"plant": "PATRATU SUPER THERMAL",
+"utility": "PATRATU VIDYUT UTPADAN NIGAM LIMITED",
+"state": "Jharkhand",
+"capacity_mw": 800.0,
+"ash_gen_lmt": 5.34,
+"ash_util_lmt": 5.62092,
+"official_pct": 105.2,
+"sector": "Central",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Road",
+78.91
+],
+[
+"Cement",
+15.83
+],
+[
+"Low Lying Area",
+2.3
+]
+],
+"avenue_src": "Jharkhand/Central",
+"disposal_share": 0.023,
+"honest_pct": 102.78,
+"disposed_lmt": 0.13,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.7",
+"yb_page": 64
+},
+{
+"id": 63,
+"plant": "TENUGHAT THERMAL POWER STATION",
+"utility": "TENUGHAT VIDYUT NIGAM LIMITED",
+"state": "Jharkhand",
+"capacity_mw": 420.0,
+"ash_gen_lmt": 5.32,
+"ash_util_lmt": 6.78,
+"official_pct": 127.46,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 23.73212,
+"lon": 85.75897,
+"annex_name": "Tenughat Thermal Power Station",
+"match_score": 1.15,
+"avenues": [
+[
+"Low Lying Area",
+97.8
+],
+[
+"Cement",
+2.19
+],
+[
+"Bricks",
+0.01
+]
+],
+"avenue_src": "Jharkhand/State",
+"disposal_share": 0.978,
+"honest_pct": 2.8,
+"disposed_lmt": 6.63,
+"unaccounted_lmt": 5.17,
+"yb_table": "5.7",
+"yb_page": 64
+},
+{
+"id": 64,
+"plant": "JOJOBERA",
+"utility": "T.P.CO.",
+"state": "Jharkhand",
+"capacity_mw": 240.0,
+"ash_gen_lmt": 9.33,
+"ash_util_lmt": 10.48,
+"official_pct": 112.35,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.75583,
+"lon": 86.24917,
+"annex_name": "Jojobera",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+45.8
+],
+[
+"Mine",
+21.26
+],
+[
+"Low Lying Area",
+19.09
+]
+],
+"avenue_src": "Jharkhand/Private",
+"disposal_share": 0.4035,
+"honest_pct": 67.02,
+"disposed_lmt": 4.23,
+"unaccounted_lmt": 3.08,
+"yb_table": "5.7",
+"yb_page": 64
+},
+{
+"id": 65,
+"plant": "ADHUNIK PNRLTD.",
+"utility": "ADHUNIK POWER & NATURAL RESOURCES LIMITED",
+"state": "Jharkhand",
+"capacity_mw": 540.0,
+"ash_gen_lmt": 10.18,
+"ash_util_lmt": 12.02,
+"official_pct": 118.07,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.84166,
+"lon": 86.05453,
+"annex_name": "Adhunik PNR Ltd.",
+"match_score": 0.74,
+"avenues": [
+[
+"Cement",
+45.8
+],
+[
+"Mine",
+21.26
+],
+[
+"Low Lying Area",
+19.09
+]
+],
+"avenue_src": "Jharkhand/Private",
+"disposal_share": 0.4035,
+"honest_pct": 70.43,
+"disposed_lmt": 4.85,
+"unaccounted_lmt": 3.01,
+"yb_table": "5.7",
+"yb_page": 64
+},
+{
+"id": 66,
+"plant": "MAITHON RBTPP",
+"utility": "MAITHON POWER LIMITED",
+"state": "Jharkhand",
+"capacity_mw": 1050.0,
+"ash_gen_lmt": 17.47,
+"ash_util_lmt": 18.74,
+"official_pct": 107.27,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 23.82102,
+"lon": 86.75994,
+"annex_name": "Maithon RB TPP",
+"match_score": 0.74,
+"avenues": [
+[
+"Cement",
+45.8
+],
+[
+"Mine",
+21.26
+],
+[
+"Low Lying Area",
+19.09
+]
+],
+"avenue_src": "Jharkhand/Private",
+"disposal_share": 0.4035,
+"honest_pct": 63.99,
+"disposed_lmt": 7.56,
+"unaccounted_lmt": 6.29,
+"yb_table": "5.7",
+"yb_page": 64
+},
+{
+"id": 67,
+"plant": "KUDGI",
+"utility": "NTPC Ltd.",
+"state": "Karnataka",
+"capacity_mw": 2400.0,
+"ash_gen_lmt": 26.65,
+"ash_util_lmt": 27.6,
+"official_pct": 103.56,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 16.4968,
+"lon": 75.84265,
+"annex_name": "Kudgi",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+62.66
+],
+[
+"Bricks",
+30.21
+],
+[
+"Concrete",
+5.49
+]
+],
+"avenue_src": "Karnataka/Central",
+"disposal_share": 0.0,
+"honest_pct": 103.56,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.8",
+"yb_page": 67
+},
+{
+"id": 68,
+"plant": "BALLARI",
+"utility": "K.P.C.L",
+"state": "Karnataka",
+"capacity_mw": 1700.0,
+"ash_gen_lmt": 24.56,
+"ash_util_lmt": 18.56,
+"official_pct": 75.56,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 15.19361,
+"lon": 76.72111,
+"annex_name": "Ballari",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+52.96
+],
+[
+"Bricks",
+45.67
+],
+[
+"Road",
+1.37
+]
+],
+"avenue_src": "Karnataka/State",
+"disposal_share": 0.0,
+"honest_pct": 75.56,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 6.0,
+"yb_table": "5.8",
+"yb_page": 67
+},
+{
+"id": 69,
+"plant": "RAICHUR",
+"utility": "K.P.C.L",
+"state": "Karnataka",
+"capacity_mw": 1720.0,
+"ash_gen_lmt": 26.98,
+"ash_util_lmt": 32.85,
+"official_pct": 121.75,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 16.212,
+"lon": 77.34393,
+"annex_name": "Raichur",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+52.96
+],
+[
+"Bricks",
+45.67
+],
+[
+"Road",
+1.37
+]
+],
+"avenue_src": "Karnataka/State",
+"disposal_share": 0.0,
+"honest_pct": 121.75,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.8",
+"yb_page": 67
+},
+{
+"id": 70,
+"plant": "YERMARUS THERMAL POWER STATION",
+"utility": "K.P.C.L",
+"state": "Karnataka",
+"capacity_mw": 1600.0,
+"ash_gen_lmt": 11.84,
+"ash_util_lmt": 7.42,
+"official_pct": 62.62,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 16.29582,
+"lon": 77.35811,
+"annex_name": "Yermarus Thermal Power Station",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+52.96
+],
+[
+"Bricks",
+45.67
+],
+[
+"Road",
+1.37
+]
+],
+"avenue_src": "Karnataka/State",
+"disposal_share": 0.0,
+"honest_pct": 62.62,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 4.42,
+"yb_table": "5.8",
+"yb_page": 67
+},
+{
+"id": 71,
+"plant": "UDUPI",
+"utility": "APL",
+"state": "Karnataka",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 1.38,
+"ash_util_lmt": 1.42,
+"official_pct": 103.13,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 13.16058,
+"lon": 74.8037,
+"annex_name": "Udupi",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+58.08
+],
+[
+"Bricks",
+16.52
+],
+[
+"Road",
+13.76
+]
+],
+"avenue_src": "Karnataka/Private",
+"disposal_share": 0.0,
+"honest_pct": 103.13,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.8",
+"yb_page": 67
+},
+{
+"id": 72,
+"plant": "VIJAYANAGAR",
+"utility": "JSW ENERGY LIMITED",
+"state": "Karnataka",
+"capacity_mw": 860.0,
+"ash_gen_lmt": 1.75,
+"ash_util_lmt": 1.75,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 15.18422,
+"lon": 76.66267,
+"annex_name": "Vijayanagar",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+58.08
+],
+[
+"Bricks",
+16.52
+],
+[
+"Road",
+13.76
+]
+],
+"avenue_src": "Karnataka/Private",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.8",
+"yb_page": 67
+},
+{
+"id": 73,
+"plant": "MOUDA",
+"utility": "NTPC Ltd.",
+"state": "Maharashtra",
+"capacity_mw": 2320.0,
+"ash_gen_lmt": 41.68,
+"ash_util_lmt": 38.23,
+"official_pct": 91.74,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 21.1047,
+"lon": 79.235,
+"annex_name": "Mouda Super TPS",
+"match_score": 0.95,
+"avenues": [
+[
+"Road",
+27.35
+],
+[
+"Cement",
+25.22
+],
+[
+"Bricks",
+24.79
+]
+],
+"avenue_src": "Maharashtra/Central",
+"disposal_share": 0.0,
+"honest_pct": 91.74,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 3.45,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 74,
+"plant": "SOLAPUR",
+"utility": "NTPC Ltd.",
+"state": "Maharashtra",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 20.72,
+"ash_util_lmt": 20.38,
+"official_pct": 98.38,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 17.55458,
+"lon": 75.98327,
+"annex_name": "Solapur Super TPS",
+"match_score": 0.98,
+"avenues": [
+[
+"Road",
+27.35
+],
+[
+"Cement",
+25.22
+],
+[
+"Bricks",
+24.79
+]
+],
+"avenue_src": "Maharashtra/Central",
+"disposal_share": 0.0,
+"honest_pct": 98.38,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.34,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 75,
+"plant": "CHANDRAPUR",
+"utility": "M.S.P.G.C.L.",
+"state": "Maharashtra",
+"capacity_mw": 2920.0,
+"ash_gen_lmt": 43.95,
+"ash_util_lmt": 18.4,
+"official_pct": 41.87,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 20.00667,
+"lon": 79.28917,
+"annex_name": "Chandrapur",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+46.57
+],
+[
+"Cement",
+19.98
+],
+[
+"Road",
+13.04
+]
+],
+"avenue_src": "Maharashtra/State",
+"disposal_share": 0.0,
+"honest_pct": 41.87,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 25.55,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 76,
+"plant": "KHAPARKHEDA",
+"utility": "M.S.P.G.C.L.",
+"state": "Maharashtra",
+"capacity_mw": 1340.0,
+"ash_gen_lmt": 26.83,
+"ash_util_lmt": 32.37,
+"official_pct": 120.68,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 21.28194,
+"lon": 79.115,
+"annex_name": "Khaparkheda",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+46.57
+],
+[
+"Cement",
+19.98
+],
+[
+"Road",
+13.04
+]
+],
+"avenue_src": "Maharashtra/State",
+"disposal_share": 0.0,
+"honest_pct": 120.68,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 77,
+"plant": "KORADI",
+"utility": "M.S.P.G.C.L.",
+"state": "Maharashtra",
+"capacity_mw": 2190.0,
+"ash_gen_lmt": 35.83,
+"ash_util_lmt": 24.29,
+"official_pct": 67.79,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 21.2378,
+"lon": 79.11251,
+"annex_name": "Koradi",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+46.57
+],
+[
+"Cement",
+19.98
+],
+[
+"Road",
+13.04
+]
+],
+"avenue_src": "Maharashtra/State",
+"disposal_share": 0.0,
+"honest_pct": 67.79,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 11.54,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 78,
+"plant": "NASHIK",
+"utility": "M.S.P.G.C.L.",
+"state": "Maharashtra",
+"capacity_mw": 630.0,
+"ash_gen_lmt": 5.55,
+"ash_util_lmt": 6.95,
+"official_pct": 125.2,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 19.977292,
+"lon": 73.866646,
+"annex_name": "Nashik TPS",
+"match_score": 1.05,
+"avenues": [
+[
+"Bricks",
+46.57
+],
+[
+"Cement",
+19.98
+],
+[
+"Road",
+13.04
+]
+],
+"avenue_src": "Maharashtra/State",
+"disposal_share": 0.0,
+"honest_pct": 125.2,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 79,
+"plant": "PARAS",
+"utility": "M.S.P.G.C.L.",
+"state": "Maharashtra",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 9.28,
+"ash_util_lmt": 10.17,
+"official_pct": 109.6,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 20.72191,
+"lon": 76.81155,
+"annex_name": "Paras",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+46.57
+],
+[
+"Cement",
+19.98
+],
+[
+"Road",
+13.04
+]
+],
+"avenue_src": "Maharashtra/State",
+"disposal_share": 0.0,
+"honest_pct": 109.6,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 80,
+"plant": "PARLI",
+"utility": "M.S.P.G.C.L.",
+"state": "Maharashtra",
+"capacity_mw": 750.0,
+"ash_gen_lmt": 11.1,
+"ash_util_lmt": 11.1,
+"official_pct": 100.0,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 18.90583,
+"lon": 76.54333,
+"annex_name": "Parli TPS",
+"match_score": 1.04,
+"avenues": [
+[
+"Bricks",
+46.57
+],
+[
+"Cement",
+19.98
+],
+[
+"Road",
+13.04
+]
+],
+"avenue_src": "Maharashtra/State",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 81,
+"plant": "BHUSAWAL",
+"utility": "M.S.P.G.C.L.",
+"state": "Maharashtra",
+"capacity_mw": 1870.0,
+"ash_gen_lmt": 28.62,
+"ash_util_lmt": 19.23,
+"official_pct": 67.19,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 20.97893,
+"lon": 75.88253,
+"annex_name": "Bhusawal TPS",
+"match_score": 1.07,
+"avenues": [
+[
+"Bricks",
+46.57
+],
+[
+"Cement",
+19.98
+],
+[
+"Road",
+13.04
+]
+],
+"avenue_src": "Maharashtra/State",
+"disposal_share": 0.0,
+"honest_pct": 67.19,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 9.39,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 82,
+"plant": "TIRODA",
+"utility": "APL",
+"state": "Maharashtra",
+"capacity_mw": 3300.0,
+"ash_gen_lmt": 45.75,
+"ash_util_lmt": 59.36,
+"official_pct": 129.73,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.40683,
+"lon": 79.93091,
+"annex_name": "Tiroda",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+26.75
+],
+[
+"Low Lying Area",
+26.62
+],
+[
+"Bricks",
+23.91
+]
+],
+"avenue_src": "Maharashtra/Private",
+"disposal_share": 0.2662,
+"honest_pct": 95.2,
+"disposed_lmt": 15.8,
+"unaccounted_lmt": 2.19,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 83,
+"plant": "APL",
+"utility": "ADANI ELECTRICITY MUMBAI LIMITED",
+"state": "Maharashtra",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 7.79,
+"ash_util_lmt": 7.79,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 19.98107,
+"lon": 72.74518,
+"annex_name": "Adani Power Limited, Dhanu",
+"match_score": 0.0,
+"avenues": [
+[
+"Cement",
+26.75
+],
+[
+"Low Lying Area",
+26.62
+],
+[
+"Bricks",
+23.91
+]
+],
+"avenue_src": "Maharashtra/Private",
+"disposal_share": 0.2662,
+"honest_pct": 73.38,
+"disposed_lmt": 2.07,
+"unaccounted_lmt": 2.07,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 84,
+"plant": "SHIRPUR POWER PVT LTD",
+"utility": "JINDAL POWER LTD.",
+"state": "Maharashtra",
+"capacity_mw": 300.0,
+"ash_gen_lmt": 4.22,
+"ash_util_lmt": 4.22,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.08591,
+"lon": 74.51052,
+"annex_name": "Shirpur Power Pvt Ltd",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+26.75
+],
+[
+"Low Lying Area",
+26.62
+],
+[
+"Bricks",
+23.91
+]
+],
+"avenue_src": "Maharashtra/Private",
+"disposal_share": 0.2662,
+"honest_pct": 73.38,
+"disposed_lmt": 1.12,
+"unaccounted_lmt": 1.12,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 85,
+"plant": "RATNAGIRI",
+"utility": "JSW ENERGY LIMITED",
+"state": "Maharashtra",
+"capacity_mw": 300.0,
+"ash_gen_lmt": 3.41,
+"ash_util_lmt": 4.05,
+"official_pct": 118.8,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 17.29644,
+"lon": 73.21236,
+"annex_name": "Ratnagiri",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+26.75
+],
+[
+"Low Lying Area",
+26.62
+],
+[
+"Bricks",
+23.91
+]
+],
+"avenue_src": "Maharashtra/Private",
+"disposal_share": 0.2662,
+"honest_pct": 87.18,
+"disposed_lmt": 1.08,
+"unaccounted_lmt": 0.44,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 86,
+"plant": "AMRAVATI",
+"utility": "RATTANINDIA POWER LIMITED",
+"state": "Maharashtra",
+"capacity_mw": 1350.0,
+"ash_gen_lmt": 23.53,
+"ash_util_lmt": 22.75,
+"official_pct": 96.68,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.07276,
+"lon": 77.90246,
+"annex_name": "Amravati TPS",
+"match_score": 1.07,
+"avenues": [
+[
+"Cement",
+26.75
+],
+[
+"Low Lying Area",
+26.62
+],
+[
+"Bricks",
+23.91
+]
+],
+"avenue_src": "Maharashtra/Private",
+"disposal_share": 0.2662,
+"honest_pct": 70.94,
+"disposed_lmt": 6.06,
+"unaccounted_lmt": 6.84,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 87,
+"plant": "DHARIWAL INFRASTRUCTURE Ltd.",
+"utility": "DHARIWAL INFRASTRUCTURE LTD.",
+"state": "Maharashtra",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 10.63,
+"ash_util_lmt": 10.63,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 20.01081,
+"lon": 79.20362,
+"annex_name": "Dhariwal Infrastructure Ltd.",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+26.75
+],
+[
+"Low Lying Area",
+26.62
+],
+[
+"Bricks",
+23.91
+]
+],
+"avenue_src": "Maharashtra/Private",
+"disposal_share": 0.2662,
+"honest_pct": 73.38,
+"disposed_lmt": 2.83,
+"unaccounted_lmt": 2.83,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 88,
+"plant": "GMR WARORA ENERGY LIMITED",
+"utility": "GMR WARORA ENERGY LIMITED",
+"state": "Maharashtra",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 9.77,
+"ash_util_lmt": 9.77,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 20.27961,
+"lon": 78.97651,
+"annex_name": "Gmr Warora Energy Limited",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+26.75
+],
+[
+"Low Lying Area",
+26.62
+],
+[
+"Bricks",
+23.91
+]
+],
+"avenue_src": "Maharashtra/Private",
+"disposal_share": 0.2662,
+"honest_pct": 73.38,
+"disposed_lmt": 2.6,
+"unaccounted_lmt": 2.6,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 89,
+"plant": "SAI WARDHA POWER Ltd. ,WARORA",
+"utility": "WARDHA POWER COMPANY LTD",
+"state": "Maharashtra",
+"capacity_mw": 540.0,
+"ash_gen_lmt": 6.47,
+"ash_util_lmt": 6.47,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 20.74564,
+"lon": 78.59093,
+"annex_name": "Sai Wardha Power Ltd., Warora",
+"match_score": 1.14,
+"avenues": [
+[
+"Cement",
+26.75
+],
+[
+"Low Lying Area",
+26.62
+],
+[
+"Bricks",
+23.91
+]
+],
+"avenue_src": "Maharashtra/Private",
+"disposal_share": 0.2662,
+"honest_pct": 73.38,
+"disposed_lmt": 1.72,
+"unaccounted_lmt": 1.72,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 90,
+"plant": "BELA TPS",
+"utility": "IDEAL ENERGY PROJECTS LIMITED",
+"state": "Maharashtra",
+"capacity_mw": 270.0,
+"ash_gen_lmt": 3.55,
+"ash_util_lmt": 5.29,
+"official_pct": 148.97,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 20.80399,
+"lon": 79.05533,
+"annex_name": "Bela TPS",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+26.75
+],
+[
+"Low Lying Area",
+26.62
+],
+[
+"Bricks",
+23.91
+]
+],
+"avenue_src": "Maharashtra/Private",
+"disposal_share": 0.2662,
+"honest_pct": 109.31,
+"disposed_lmt": 1.41,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 91,
+"plant": "TROMBAY",
+"utility": "TATA POWER COMPANY LTD.",
+"state": "Maharashtra",
+"capacity_mw": 750.0,
+"ash_gen_lmt": 0.77,
+"ash_util_lmt": 0.77,
+"official_pct": 99.88,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 19.0025,
+"lon": 72.89833,
+"annex_name": "Trombay",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+26.75
+],
+[
+"Low Lying Area",
+26.62
+],
+[
+"Bricks",
+23.91
+]
+],
+"avenue_src": "Maharashtra/Private",
+"disposal_share": 0.2662,
+"honest_pct": 73.29,
+"disposed_lmt": 0.2,
+"unaccounted_lmt": 0.2,
+"yb_table": "5.9",
+"yb_page": 70
+},
+{
+"id": 92,
+"plant": "GADARWARA",
+"utility": "NTPC Ltd.",
+"state": "Madhya Pradesh",
+"capacity_mw": 1600.0,
+"ash_gen_lmt": 25.5,
+"ash_util_lmt": 24.73,
+"official_pct": 97.0,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 22.921,
+"lon": 78.7778,
+"annex_name": "Gadarwara Super",
+"match_score": 1.05,
+"avenues": [
+[
+"Road",
+51.95
+],
+[
+"Mine",
+18.51
+],
+[
+"Cement",
+13.08
+]
+],
+"avenue_src": "Madhya Pradesh/Central",
+"disposal_share": 0.1851,
+"honest_pct": 79.05,
+"disposed_lmt": 4.58,
+"unaccounted_lmt": 5.35,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 93,
+"plant": "KHARGONE",
+"utility": "NTPC Ltd.",
+"state": "Madhya Pradesh",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 23.89,
+"ash_util_lmt": 24.03,
+"official_pct": 100.58,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 22.05694,
+"lon": 75.84389,
+"annex_name": "Khargone Super TPS",
+"match_score": 1.0,
+"avenues": [
+[
+"Road",
+51.95
+],
+[
+"Mine",
+18.51
+],
+[
+"Cement",
+13.08
+]
+],
+"avenue_src": "Madhya Pradesh/Central",
+"disposal_share": 0.1851,
+"honest_pct": 81.96,
+"disposed_lmt": 4.45,
+"unaccounted_lmt": 4.31,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 94,
+"plant": "VINDHYACHAL",
+"utility": "NTPC Ltd.",
+"state": "Madhya Pradesh",
+"capacity_mw": 4760.0,
+"ash_gen_lmt": 64.96,
+"ash_util_lmt": 65.17,
+"official_pct": 100.31,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 24.09701,
+"lon": 82.67365,
+"annex_name": "Vindhyachal",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+51.95
+],
+[
+"Mine",
+18.51
+],
+[
+"Cement",
+13.08
+]
+],
+"avenue_src": "Madhya Pradesh/Central",
+"disposal_share": 0.1851,
+"honest_pct": 81.74,
+"disposed_lmt": 12.06,
+"unaccounted_lmt": 11.85,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 95,
+"plant": "JHABUA POWER LIMITED",
+"utility": "JHABUA POWER LTD.-JV of NTPC Ltd",
+"state": "Madhya Pradesh",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 14.02,
+"ash_util_lmt": 18.16,
+"official_pct": 129.48,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 22.91591,
+"lon": 74.68688,
+"annex_name": "Jhabua Power Limited",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+51.95
+],
+[
+"Mine",
+18.51
+],
+[
+"Cement",
+13.08
+]
+],
+"avenue_src": "Madhya Pradesh/Central",
+"disposal_share": 0.1851,
+"honest_pct": 105.51,
+"disposed_lmt": 3.36,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 96,
+"plant": "AMARKANTAK",
+"utility": "M.P.P.G.C.L.",
+"state": "Madhya Pradesh",
+"capacity_mw": 210.0,
+"ash_gen_lmt": 4.15,
+"ash_util_lmt": 4.05,
+"official_pct": 97.72,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 23.16444,
+"lon": 81.63805,
+"annex_name": "Amarkantak",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+61.59
+],
+[
+"Cement",
+20.75
+],
+[
+"Low Lying Area",
+7.66
+]
+],
+"avenue_src": "Madhya Pradesh/State",
+"disposal_share": 0.0766,
+"honest_pct": 90.23,
+"disposed_lmt": 0.31,
+"unaccounted_lmt": 0.41,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 97,
+"plant": "SANJAY GANDHI",
+"utility": "M.P.P.G.C.L.",
+"state": "Madhya Pradesh",
+"capacity_mw": 1340.0,
+"ash_gen_lmt": 17.0,
+"ash_util_lmt": 31.44,
+"official_pct": 184.96,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 23.305,
+"lon": 81.06416,
+"annex_name": "Sanjay Gandhi",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+61.59
+],
+[
+"Cement",
+20.75
+],
+[
+"Low Lying Area",
+7.66
+]
+],
+"avenue_src": "Madhya Pradesh/State",
+"disposal_share": 0.0766,
+"honest_pct": 170.79,
+"disposed_lmt": 2.41,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 98,
+"plant": "SATPURA",
+"utility": "M.P.P.G.C.L.",
+"state": "Madhya Pradesh",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 8.4,
+"ash_util_lmt": 6.74,
+"official_pct": 80.21,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 22.06974,
+"lon": 78.17924,
+"annex_name": "Satpura",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+61.59
+],
+[
+"Cement",
+20.75
+],
+[
+"Low Lying Area",
+7.66
+]
+],
+"avenue_src": "Madhya Pradesh/State",
+"disposal_share": 0.0766,
+"honest_pct": 74.07,
+"disposed_lmt": 0.52,
+"unaccounted_lmt": 2.18,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 99,
+"plant": "SHREE SINGAJI TPS",
+"utility": "M.P.P.G.C.L.",
+"state": "Madhya Pradesh",
+"capacity_mw": 2520.0,
+"ash_gen_lmt": 33.51,
+"ash_util_lmt": 57.69,
+"official_pct": 172.18,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 22.09764,
+"lon": 76.53194,
+"annex_name": "Shree Singaji TPS",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+61.59
+],
+[
+"Cement",
+20.75
+],
+[
+"Low Lying Area",
+7.66
+]
+],
+"avenue_src": "Madhya Pradesh/State",
+"disposal_share": 0.0766,
+"honest_pct": 158.99,
+"disposed_lmt": 4.42,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 100,
+"plant": "ANUPPUR TPS",
+"utility": "MB POWER LIMITED",
+"state": "Madhya Pradesh",
+"capacity_mw": 1250.0,
+"ash_gen_lmt": 19.15,
+"ash_util_lmt": 19.15,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 23.06326,
+"lon": 81.78127,
+"annex_name": "Power Anuppur TPS Limited",
+"match_score": 0.99,
+"avenues": [
+[
+"Mine",
+45.57
+],
+[
+"Cement",
+27.6
+],
+[
+"Low Lying Area",
+14.8
+]
+],
+"avenue_src": "Madhya Pradesh/Private",
+"disposal_share": 0.6037,
+"honest_pct": 39.63,
+"disposed_lmt": 11.56,
+"unaccounted_lmt": 11.56,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 101,
+"plant": "JAYPEE BINA TPP",
+"utility": "JAIPRAKASH POWER VENTURES LTD.",
+"state": "Madhya Pradesh",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 2.14,
+"ash_util_lmt": 1.77,
+"official_pct": 82.88,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 24.17634,
+"lon": 78.19634,
+"annex_name": "Jaypee Bina Tpp",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+45.57
+],
+[
+"Cement",
+27.6
+],
+[
+"Low Lying Area",
+14.8
+]
+],
+"avenue_src": "Madhya Pradesh/Private",
+"disposal_share": 0.6037,
+"honest_pct": 32.85,
+"disposed_lmt": 1.07,
+"unaccounted_lmt": 1.44,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 102,
+"plant": "BANDHOURA",
+"utility": "MAHAN ENERGEN LIMITED",
+"state": "Madhya Pradesh",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 15.59,
+"ash_util_lmt": 16.41,
+"official_pct": 105.29,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 23.995,
+"lon": 82.41256,
+"annex_name": "Bandhoura",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+45.57
+],
+[
+"Cement",
+27.6
+],
+[
+"Low Lying Area",
+14.8
+]
+],
+"avenue_src": "Madhya Pradesh/Private",
+"disposal_share": 0.6037,
+"honest_pct": 41.73,
+"disposed_lmt": 9.91,
+"unaccounted_lmt": 9.09,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 103,
+"plant": "JAYPEE NIGRIE SUPER THERMAL POWER PLANT",
+"utility": "JAIPRAKASH POWER VENTURES LTD.",
+"state": "Madhya Pradesh",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 18.36,
+"ash_util_lmt": 19.08,
+"official_pct": 103.93,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 24.14516,
+"lon": 81.91415,
+"annex_name": "Jaypee Nigrie Super Thermal Power Plant",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+45.57
+],
+[
+"Cement",
+27.6
+],
+[
+"Low Lying Area",
+14.8
+]
+],
+"avenue_src": "Madhya Pradesh/Private",
+"disposal_share": 0.6037,
+"honest_pct": 41.19,
+"disposed_lmt": 11.52,
+"unaccounted_lmt": 10.8,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 104,
+"plant": "NIWARI TPP",
+"utility": "BLA POWER PVT.LTD.",
+"state": "Madhya Pradesh",
+"capacity_mw": 90.0,
+"ash_gen_lmt": 1.61,
+"ash_util_lmt": 1.6,
+"official_pct": 99.45,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.9601,
+"lon": 78.7301,
+"annex_name": "Niwari TPP",
+"match_score": 1.15,
+"avenues": [
+[
+"Mine",
+45.57
+],
+[
+"Cement",
+27.6
+],
+[
+"Low Lying Area",
+14.8
+]
+],
+"avenue_src": "Madhya Pradesh/Private",
+"disposal_share": 0.6037,
+"honest_pct": 39.41,
+"disposed_lmt": 0.97,
+"unaccounted_lmt": 0.98,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 105,
+"plant": "SASAN POWER LIMITED",
+"utility": "RELIANCE POWER LIMITED",
+"state": "Madhya Pradesh",
+"capacity_mw": 3960.0,
+"ash_gen_lmt": 52.15,
+"ash_util_lmt": 40.18,
+"official_pct": 77.04,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 23.96556,
+"lon": 82.625,
+"annex_name": "Sasan UMPP Power Limited",
+"match_score": 1.1,
+"avenues": [
+[
+"Mine",
+45.57
+],
+[
+"Cement",
+27.6
+],
+[
+"Low Lying Area",
+14.8
+]
+],
+"avenue_src": "Madhya Pradesh/Private",
+"disposal_share": 0.6037,
+"honest_pct": 30.53,
+"disposed_lmt": 24.26,
+"unaccounted_lmt": 36.23,
+"yb_table": "5.10",
+"yb_page": 73
+},
+{
+"id": 106,
+"plant": "DARLIPALLI",
+"utility": "NTPC Ltd.",
+"state": "Odisha",
+"capacity_mw": 1600.0,
+"ash_gen_lmt": 36.69,
+"ash_util_lmt": 59.31,
+"official_pct": 161.65,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 21.8825,
+"lon": 83.95861,
+"annex_name": "Darlipalli Super TPS",
+"match_score": 1.02,
+"avenues": [
+[
+"Road",
+74.82
+],
+[
+"Mine",
+17.86
+],
+[
+"Low Lying Area",
+6.02
+]
+],
+"avenue_src": "Odisha/Central",
+"disposal_share": 0.2388,
+"honest_pct": 123.05,
+"disposed_lmt": 14.16,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.11",
+"yb_page": 76
+},
+{
+"id": 107,
+"plant": "TALCHER-KANIHA",
+"utility": "NTPC Ltd.",
+"state": "Odisha",
+"capacity_mw": 3000.0,
+"ash_gen_lmt": 63.96,
+"ash_util_lmt": 73.58,
+"official_pct": 115.05,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 21.09662,
+"lon": 85.07393,
+"annex_name": "Talcher-Kaniha",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+74.82
+],
+[
+"Mine",
+17.86
+],
+[
+"Low Lying Area",
+6.02
+]
+],
+"avenue_src": "Odisha/Central",
+"disposal_share": 0.2388,
+"honest_pct": 87.58,
+"disposed_lmt": 17.57,
+"unaccounted_lmt": 7.95,
+"yb_table": "5.11",
+"yb_page": 76
+},
+{
+"id": 108,
+"plant": "IB Valley",
+"utility": "OPGCL",
+"state": "Odisha",
+"capacity_mw": 1740.0,
+"ash_gen_lmt": 37.72,
+"ash_util_lmt": 16.04,
+"official_pct": 42.51,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 21.80256,
+"lon": 83.86306,
+"annex_name": "Ib Valley",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+34.63
+],
+[
+"Other",
+27.11
+],
+[
+"Low Lying Area",
+20.73
+]
+],
+"avenue_src": "Odisha/State",
+"disposal_share": 0.2073,
+"honest_pct": 33.7,
+"disposed_lmt": 3.33,
+"unaccounted_lmt": 25.01,
+"yb_table": "5.11",
+"yb_page": 76
+},
+{
+"id": 109,
+"plant": "VEDANTA LIMITED, JHARSUGUDA",
+"utility": "VEDANTA LIMITED",
+"state": "Odisha",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 46.16,
+"ash_util_lmt": 53.07,
+"official_pct": 114.96,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.8171,
+"lon": 85.1557,
+"annex_name": "Vedanta Limited, Jharsuguda",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+35.32
+],
+[
+"Low Lying Area",
+35.23
+],
+[
+"Bricks",
+18.57
+]
+],
+"avenue_src": "Odisha/Private",
+"disposal_share": 0.3523,
+"honest_pct": 74.46,
+"disposed_lmt": 18.7,
+"unaccounted_lmt": 11.79,
+"yb_table": "5.11",
+"yb_page": 76
+},
+{
+"id": 110,
+"plant": "JINDAL INDIA THERMAL POWER LTD",
+"utility": "JINDAL INDIA THERMAL POWER LTD",
+"state": "Odisha",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 23.99,
+"ash_util_lmt": 22.04,
+"official_pct": 91.89,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.748,
+"lon": 84.593,
+"annex_name": "Jindal India Thermal Power Ltd",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+35.32
+],
+[
+"Low Lying Area",
+35.23
+],
+[
+"Bricks",
+18.57
+]
+],
+"avenue_src": "Odisha/Private",
+"disposal_share": 0.3523,
+"honest_pct": 59.52,
+"disposed_lmt": 7.76,
+"unaccounted_lmt": 9.71,
+"yb_table": "5.11",
+"yb_page": 76
+},
+{
+"id": 111,
+"plant": "JSW ENERGY (UTKAL) LIMITED",
+"utility": "JSW ENERGY LIMITED",
+"state": "Odisha",
+"capacity_mw": 700.0,
+"ash_gen_lmt": 14.65,
+"ash_util_lmt": 11.43,
+"official_pct": 78.01,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 21.39146,
+"lon": 83.55051,
+"annex_name": "JSW Energy (Utkal) Limited",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+35.32
+],
+[
+"Low Lying Area",
+35.23
+],
+[
+"Bricks",
+18.57
+]
+],
+"avenue_src": "Odisha/Private",
+"disposal_share": 0.3523,
+"honest_pct": 50.53,
+"disposed_lmt": 4.03,
+"unaccounted_lmt": 7.25,
+"yb_table": "5.11",
+"yb_page": 76
+},
+{
+"id": 112,
+"plant": "GMR KAMALANGA TPP",
+"utility": "GMR KAMALANGA ENERGY Ltd.",
+"state": "Odisha",
+"capacity_mw": 1050.0,
+"ash_gen_lmt": 28.47,
+"ash_util_lmt": 28.47,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 20.5316,
+"lon": 85.1607,
+"annex_name": "Gmr Kamalanga TPP",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+35.32
+],
+[
+"Low Lying Area",
+35.23
+],
+[
+"Bricks",
+18.57
+]
+],
+"avenue_src": "Odisha/Private",
+"disposal_share": 0.3523,
+"honest_pct": 64.77,
+"disposed_lmt": 10.03,
+"unaccounted_lmt": 10.03,
+"yb_table": "5.11",
+"yb_page": 76
+},
+{
+"id": 113,
+"plant": "MAADURGA THERMAL POWER COMPANY LTD.",
+"utility": "GRIDCO LTD & NPCL",
+"state": "Odisha",
+"capacity_mw": 60.0,
+"ash_gen_lmt": 1.27,
+"ash_util_lmt": 1.27,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Road",
+35.32
+],
+[
+"Low Lying Area",
+35.23
+],
+[
+"Bricks",
+18.57
+]
+],
+"avenue_src": "Odisha/Private",
+"disposal_share": 0.3523,
+"honest_pct": 64.77,
+"disposed_lmt": 0.45,
+"unaccounted_lmt": 0.45,
+"yb_table": "5.11",
+"yb_page": 76
+},
+{
+"id": 114,
+"plant": "LEHRAMOHABAT",
+"utility": "P.S.P.C.L.",
+"state": "Punjab",
+"capacity_mw": 920.0,
+"ash_gen_lmt": 10.11,
+"ash_util_lmt": 13.38,
+"official_pct": 132.36,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 30.25897,
+"lon": 75.16912,
+"annex_name": "Guru Hargobind TPP, Lehra Mohabbat",
+"match_score": 0.0,
+"avenues": [
+[
+"Road",
+47.76
+],
+[
+"Agriculture",
+27.74
+],
+[
+"Cement",
+19.07
+]
+],
+"avenue_src": "Punjab/State",
+"disposal_share": 0.0,
+"honest_pct": 132.36,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.12",
+"yb_page": 79
+},
+{
+"id": 115,
+"plant": "ROPAR",
+"utility": "P.S.P.C.L.",
+"state": "Punjab",
+"capacity_mw": 840.0,
+"ash_gen_lmt": 7.71,
+"ash_util_lmt": 29.06,
+"official_pct": 376.68,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 31.04222,
+"lon": 76.58389,
+"annex_name": "Guru Gobind Singh TPP, Ropar",
+"match_score": 0.0,
+"avenues": [
+[
+"Road",
+47.76
+],
+[
+"Agriculture",
+27.74
+],
+[
+"Cement",
+19.07
+]
+],
+"avenue_src": "Punjab/State",
+"disposal_share": 0.0,
+"honest_pct": 376.68,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.12",
+"yb_page": 79
+},
+{
+"id": 116,
+"plant": "GVK POWER (GOINDWAL SAHIB)",
+"utility": "GVK POWER (GOINDWAL SAHIB) LTD.",
+"state": "Punjab",
+"capacity_mw": 540.0,
+"ash_gen_lmt": 4.41,
+"ash_util_lmt": 3.06,
+"official_pct": 69.41,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 31.35909,
+"lon": 75.13947,
+"annex_name": "GVK Power (Goindwal Sahib)",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+47.76
+],
+[
+"Agriculture",
+27.74
+],
+[
+"Cement",
+19.07
+]
+],
+"avenue_src": "Punjab/State",
+"disposal_share": 0.0,
+"honest_pct": 69.41,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 1.35,
+"yb_table": "5.12",
+"yb_page": 79
+},
+{
+"id": 117,
+"plant": "RAJPURA",
+"utility": "NABHA POWER LIMITED",
+"state": "Punjab",
+"capacity_mw": 1400.0,
+"ash_gen_lmt": 18.82,
+"ash_util_lmt": 18.81,
+"official_pct": 99.95,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 30.48398,
+"lon": 76.59395,
+"annex_name": "Rajpura",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+52.55
+],
+[
+"Road",
+29.31
+],
+[
+"Low Lying Area",
+6.08
+]
+],
+"avenue_src": "Punjab/Private",
+"disposal_share": 0.0608,
+"honest_pct": 93.87,
+"disposed_lmt": 1.14,
+"unaccounted_lmt": 1.15,
+"yb_table": "5.12",
+"yb_page": 79
+},
+{
+"id": 118,
+"plant": "TALWANDI SABO POWER LTD.",
+"utility": "TALWANDI SABO POWER LTD.",
+"state": "Punjab",
+"capacity_mw": 1980.0,
+"ash_gen_lmt": 27.8,
+"ash_util_lmt": 30.75,
+"official_pct": 110.6,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 25.15021,
+"lon": 75.8425,
+"annex_name": "Talwandi Sabo Power Ltd.",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+52.55
+],
+[
+"Road",
+29.31
+],
+[
+"Low Lying Area",
+6.08
+]
+],
+"avenue_src": "Punjab/Private",
+"disposal_share": 0.0608,
+"honest_pct": 103.88,
+"disposed_lmt": 1.87,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.12",
+"yb_page": 79
+},
+{
+"id": 119,
+"plant": "BARSINGSAR LIGNITE THERMAL POWER STATION",
+"utility": "N.L.C.LTD",
+"state": "Rajasthan",
+"capacity_mw": 250.0,
+"ash_gen_lmt": 1.68,
+"ash_util_lmt": 1.68,
+"official_pct": 100.0,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 27.81917,
+"lon": 73.20778,
+"annex_name": "Barsingsar Lignite",
+"match_score": 1.0,
+"avenues": [
+[
+"Bricks",
+52.89
+],
+[
+"Cement",
+29.29
+],
+[
+"Mine",
+17.82
+]
+],
+"avenue_src": "Rajasthan/Central",
+"disposal_share": 0.1782,
+"honest_pct": 82.18,
+"disposed_lmt": 0.3,
+"unaccounted_lmt": 0.3,
+"yb_table": "5.13",
+"yb_page": 82
+},
+{
+"id": 120,
+"plant": "CHHABRA",
+"utility": "RRVUNL",
+"state": "Rajasthan",
+"capacity_mw": 1000.0,
+"ash_gen_lmt": 14.94,
+"ash_util_lmt": 23.02,
+"official_pct": 154.13,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 24.62056,
+"lon": 77.03611,
+"annex_name": "Chhabra",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+67.36
+],
+[
+"Bricks",
+24.69
+],
+[
+"Road",
+4.33
+]
+],
+"avenue_src": "Rajasthan/State",
+"disposal_share": 0.0,
+"honest_pct": 154.13,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.13",
+"yb_page": 82
+},
+{
+"id": 121,
+"plant": "CHHABRA-2",
+"utility": "RRVUNL",
+"state": "Rajasthan",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 13.13,
+"ash_util_lmt": 15.49,
+"official_pct": 118.02,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 24.6212,
+"lon": 77.0364,
+"annex_name": "Chhabra-2",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+67.36
+],
+[
+"Bricks",
+24.69
+],
+[
+"Road",
+4.33
+]
+],
+"avenue_src": "Rajasthan/State",
+"disposal_share": 0.0,
+"honest_pct": 118.02,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.13",
+"yb_page": 82
+},
+{
+"id": 122,
+"plant": "KALISINDH",
+"utility": "RRVUNL",
+"state": "Rajasthan",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 14.47,
+"ash_util_lmt": 17.51,
+"official_pct": 121.03,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 26.04556,
+"lon": 71.25361,
+"annex_name": "Kalisindh Super",
+"match_score": 1.05,
+"avenues": [
+[
+"Cement",
+67.36
+],
+[
+"Bricks",
+24.69
+],
+[
+"Road",
+4.33
+]
+],
+"avenue_src": "Rajasthan/State",
+"disposal_share": 0.0,
+"honest_pct": 121.03,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.13",
+"yb_page": 82
+},
+{
+"id": 123,
+"plant": "KOTA",
+"utility": "RRVUNL",
+"state": "Rajasthan",
+"capacity_mw": 1240.0,
+"ash_gen_lmt": 20.95,
+"ash_util_lmt": 18.89,
+"official_pct": 90.16,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 25.17139,
+"lon": 75.815,
+"annex_name": "Kota Super",
+"match_score": 0.98,
+"avenues": [
+[
+"Cement",
+67.36
+],
+[
+"Bricks",
+24.69
+],
+[
+"Road",
+4.33
+]
+],
+"avenue_src": "Rajasthan/State",
+"disposal_share": 0.0,
+"honest_pct": 90.16,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 2.06,
+"yb_table": "5.13",
+"yb_page": 82
+},
+{
+"id": 124,
+"plant": "SURTAGARH SUPER CRITICAL TPP U-7&8",
+"utility": "RRVUNL",
+"state": "Rajasthan",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 15.03,
+"ash_util_lmt": 12.56,
+"official_pct": 83.57,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 29.3276,
+"lon": 73.8995,
+"annex_name": "Surtagarh Spercritical Thermal power plant",
+"match_score": 0.52,
+"avenues": [
+[
+"Cement",
+67.36
+],
+[
+"Bricks",
+24.69
+],
+[
+"Road",
+4.33
+]
+],
+"avenue_src": "Rajasthan/State",
+"disposal_share": 0.0,
+"honest_pct": 83.57,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 2.47,
+"yb_table": "5.13",
+"yb_page": 82
+},
+{
+"id": 125,
+"plant": "SURATGARH",
+"utility": "RRVUNL",
+"state": "Rajasthan",
+"capacity_mw": 1500.0,
+"ash_gen_lmt": 17.1,
+"ash_util_lmt": 18.7,
+"official_pct": 109.35,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 29.18253,
+"lon": 74.02238,
+"annex_name": "Suratgarh",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+67.36
+],
+[
+"Bricks",
+24.69
+],
+[
+"Road",
+4.33
+]
+],
+"avenue_src": "Rajasthan/State",
+"disposal_share": 0.0,
+"honest_pct": 109.35,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.13",
+"yb_page": 82
+},
+{
+"id": 126,
+"plant": "KAWAI",
+"utility": "APL",
+"state": "Rajasthan",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 13.77,
+"ash_util_lmt": 15.89,
+"official_pct": 115.43,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 24.75847,
+"lon": 76.73138,
+"annex_name": "Kawai",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+68.57
+],
+[
+"Bricks",
+29.86
+],
+[
+"Low Lying Area",
+1.43
+]
+],
+"avenue_src": "Rajasthan/Private",
+"disposal_share": 0.0143,
+"honest_pct": 113.78,
+"disposed_lmt": 0.23,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.13",
+"yb_page": 82
+},
+{
+"id": 127,
+"plant": "JALIPA KAPURDI",
+"utility": "RWPL",
+"state": "Rajasthan",
+"capacity_mw": 1080.0,
+"ash_gen_lmt": 9.33,
+"ash_util_lmt": 9.22,
+"official_pct": 98.81,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 25.75001,
+"lon": 71.38329,
+"annex_name": "Jalipa Kapurdi",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+68.57
+],
+[
+"Bricks",
+29.86
+],
+[
+"Low Lying Area",
+1.43
+]
+],
+"avenue_src": "Rajasthan/Private",
+"disposal_share": 0.0143,
+"honest_pct": 97.4,
+"disposed_lmt": 0.13,
+"unaccounted_lmt": 0.24,
+"yb_table": "5.13",
+"yb_page": 82
+},
+{
+"id": 128,
+"plant": "SHREE CEMENT LTD TPS",
+"utility": "SHREE CEMENT LTD",
+"state": "Rajasthan",
+"capacity_mw": 344.0,
+"ash_gen_lmt": 1.39,
+"ash_util_lmt": 1.39,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 26.0439,
+"lon": 74.2338,
+"annex_name": "Shree Cement Limited TPS",
+"match_score": 0.96,
+"avenues": [
+[
+"Cement",
+68.57
+],
+[
+"Bricks",
+29.86
+],
+[
+"Low Lying Area",
+1.43
+]
+],
+"avenue_src": "Rajasthan/Private",
+"disposal_share": 0.0143,
+"honest_pct": 98.57,
+"disposed_lmt": 0.02,
+"unaccounted_lmt": 0.02,
+"yb_table": "5.13",
+"yb_page": 82
+},
+{
+"id": 129,
+"plant": "VALLUR",
+"utility": "NTPC Ltd.",
+"state": "Tamil Nadu",
+"capacity_mw": 1500.0,
+"ash_gen_lmt": 25.89,
+"ash_util_lmt": 27.34,
+"official_pct": 105.61,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 13.2371,
+"lon": 80.3023,
+"annex_name": "Vallur",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+45.26
+],
+[
+"Cement",
+26.62
+],
+[
+"Bricks",
+23.54
+]
+],
+"avenue_src": "Tamil Nadu/Central",
+"disposal_share": 0.0,
+"honest_pct": 105.61,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 130,
+"plant": "NEYVELI -I EXPN",
+"utility": "N.L.C.LTD",
+"state": "Tamil Nadu",
+"capacity_mw": 420.0,
+"ash_gen_lmt": 2.35,
+"ash_util_lmt": 2.35,
+"official_pct": 100.0,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 11.59278,
+"lon": 79.47139,
+"annex_name": "Neyveli - I Expn",
+"match_score": 1.14,
+"avenues": [
+[
+"Road",
+45.26
+],
+[
+"Cement",
+26.62
+],
+[
+"Bricks",
+23.54
+]
+],
+"avenue_src": "Tamil Nadu/Central",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 131,
+"plant": "NEYVELI NEW THERMAL POWER STATION",
+"utility": "N.L.C.LTD",
+"state": "Tamil Nadu",
+"capacity_mw": 1000.0,
+"ash_gen_lmt": 6.83,
+"ash_util_lmt": 6.83,
+"official_pct": 100.01,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 11.59278,
+"lon": 79.47139,
+"annex_name": "Neyveli New Thermal Power Station",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+45.26
+],
+[
+"Cement",
+26.62
+],
+[
+"Bricks",
+23.54
+]
+],
+"avenue_src": "Tamil Nadu/Central",
+"disposal_share": 0.0,
+"honest_pct": 100.01,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 132,
+"plant": "THERMAL POWER STATION II",
+"utility": "N.L.C.LTD",
+"state": "Tamil Nadu",
+"capacity_mw": 1470.0,
+"ash_gen_lmt": 6.26,
+"ash_util_lmt": 11.92,
+"official_pct": 190.47,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 11.55778,
+"lon": 79.44195,
+"annex_name": "Neyveli - II",
+"match_score": 0.0,
+"avenues": [
+[
+"Road",
+45.26
+],
+[
+"Cement",
+26.62
+],
+[
+"Bricks",
+23.54
+]
+],
+"avenue_src": "Tamil Nadu/Central",
+"disposal_share": 0.0,
+"honest_pct": 190.47,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 133,
+"plant": "NEYVELI II EXPN",
+"utility": "N.L.C.LTD",
+"state": "Tamil Nadu",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 1.66,
+"ash_util_lmt": 1.66,
+"official_pct": 100.0,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 11.55778,
+"lon": 79.44195,
+"annex_name": "Neyveli - II Expn",
+"match_score": 1.12,
+"avenues": [
+[
+"Road",
+45.26
+],
+[
+"Cement",
+26.62
+],
+[
+"Bricks",
+23.54
+]
+],
+"avenue_src": "Tamil Nadu/Central",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 134,
+"plant": "NTPL-TUTICORIN THERMAL POWER PROJECT",
+"utility": "NLC TAMILNADU POWER LIMITED",
+"state": "Tamil Nadu",
+"capacity_mw": 1000.0,
+"ash_gen_lmt": 14.23,
+"ash_util_lmt": 15.15,
+"official_pct": 106.51,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 8.76163,
+"lon": 78.16887,
+"annex_name": "NTPL Tuticorin Thermal Power Project",
+"match_score": 1.14,
+"avenues": [
+[
+"Road",
+45.26
+],
+[
+"Cement",
+26.62
+],
+[
+"Bricks",
+23.54
+]
+],
+"avenue_src": "Tamil Nadu/Central",
+"disposal_share": 0.0,
+"honest_pct": 106.51,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 135,
+"plant": "METTUR THERMAL POWER STATION I",
+"utility": "TNPGCL",
+"state": "Tamil Nadu",
+"capacity_mw": 840.0,
+"ash_gen_lmt": 15.01,
+"ash_util_lmt": 18.03,
+"official_pct": 120.11,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 11.77118,
+"lon": 77.83,
+"annex_name": "Mettur - I",
+"match_score": 0.93,
+"avenues": [
+[
+"Cement",
+57.31
+],
+[
+"Bricks",
+28.05
+],
+[
+"Road",
+13.91
+]
+],
+"avenue_src": "Tamil Nadu/State",
+"disposal_share": 0.0,
+"honest_pct": 120.11,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 136,
+"plant": "METTUR-II",
+"utility": "TNPGCL",
+"state": "Tamil Nadu",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 8.9,
+"ash_util_lmt": 8.48,
+"official_pct": 95.23,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 11.77154,
+"lon": 77.82243,
+"annex_name": "Mettur - II",
+"match_score": 1.11,
+"avenues": [
+[
+"Cement",
+57.31
+],
+[
+"Bricks",
+28.05
+],
+[
+"Road",
+13.91
+]
+],
+"avenue_src": "Tamil Nadu/State",
+"disposal_share": 0.0,
+"honest_pct": 95.23,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.42,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 137,
+"plant": "NORTH CHENNAI-I",
+"utility": "TNPGCL",
+"state": "Tamil Nadu",
+"capacity_mw": 630.0,
+"ash_gen_lmt": 10.47,
+"ash_util_lmt": 12.84,
+"official_pct": 122.64,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 13.24626,
+"lon": 80.32053,
+"annex_name": "North Chennai-I",
+"match_score": 1.0,
+"avenues": [
+[
+"Cement",
+57.31
+],
+[
+"Bricks",
+28.05
+],
+[
+"Road",
+13.91
+]
+],
+"avenue_src": "Tamil Nadu/State",
+"disposal_share": 0.0,
+"honest_pct": 122.64,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 138,
+"plant": "NORTH CHENNAI-II",
+"utility": "TNPGCL",
+"state": "Tamil Nadu",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 18.86,
+"ash_util_lmt": 17.33,
+"official_pct": 91.9,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 13.24626,
+"lon": 80.32053,
+"annex_name": "North Chennai-II",
+"match_score": 1.0,
+"avenues": [
+[
+"Cement",
+57.31
+],
+[
+"Bricks",
+28.05
+],
+[
+"Road",
+13.91
+]
+],
+"avenue_src": "Tamil Nadu/State",
+"disposal_share": 0.0,
+"honest_pct": 91.9,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 1.53,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 139,
+"plant": "TUTICORIN THERMAL POWER STATION",
+"utility": "TNPGCL",
+"state": "Tamil Nadu",
+"capacity_mw": 1050.0,
+"ash_gen_lmt": 11.85,
+"ash_util_lmt": 11.06,
+"official_pct": 93.36,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 8.762475,
+"lon": 78.17639,
+"annex_name": "Tuticorin Thermal Power Station",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+57.31
+],
+[
+"Bricks",
+28.05
+],
+[
+"Road",
+13.91
+]
+],
+"avenue_src": "Tamil Nadu/State",
+"disposal_share": 0.0,
+"honest_pct": 93.36,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.79,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 140,
+"plant": "NORTH CHENNAI TPS STAGE 3",
+"utility": "TNPGCL",
+"state": "Tamil Nadu",
+"capacity_mw": 800.0,
+"ash_gen_lmt": 2.89,
+"ash_util_lmt": 2.88,
+"official_pct": 99.66,
+"sector": "Central",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Road",
+45.26
+],
+[
+"Cement",
+26.62
+],
+[
+"Bricks",
+23.54
+]
+],
+"avenue_src": "Tamil Nadu/Central",
+"disposal_share": 0.0,
+"honest_pct": 99.66,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.01,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 141,
+"plant": "ILFS TAMIL NADU POWER PLANT",
+"utility": "ILFS TAMIL NADU POWER COMPANY LTD",
+"state": "Tamil Nadu",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 1.2,
+"ash_util_lmt": 1.22,
+"official_pct": 101.89,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 11.52616,
+"lon": 79.75176,
+"annex_name": "IL & FS Tamil Nadu Power Plant",
+"match_score": 0.77,
+"avenues": [
+[
+"Cement",
+46.92
+],
+[
+"Bricks",
+39.32
+],
+[
+"Road",
+9.15
+]
+],
+"avenue_src": "Tamil Nadu/Private",
+"disposal_share": 0.0,
+"honest_pct": 101.89,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 142,
+"plant": "MUTIARA",
+"utility": "MOXIE POWER GENEATION LTD",
+"state": "Tamil Nadu",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 4.57,
+"ash_util_lmt": 4.57,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 8.906438,
+"lon": 78.14113,
+"annex_name": "Mutiara",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+46.92
+],
+[
+"Bricks",
+39.32
+],
+[
+"Road",
+9.15
+]
+],
+"avenue_src": "Tamil Nadu/Private",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 143,
+"plant": "TAQA NEYVELI POWER PLANT CUDDALORE",
+"utility": "TAQA NEYVELI POWER COMPANY PRIVATE LIMITED",
+"state": "Tamil Nadu",
+"capacity_mw": 250.0,
+"ash_gen_lmt": 0.93,
+"ash_util_lmt": 1.42,
+"official_pct": 152.61,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 11.7447,
+"lon": 79.76802,
+"annex_name": "TAQA Neyveli Power Plant Cuddalore",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+46.92
+],
+[
+"Bricks",
+39.32
+],
+[
+"Road",
+9.15
+]
+],
+"avenue_src": "Tamil Nadu/Private",
+"disposal_share": 0.0,
+"honest_pct": 152.61,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 144,
+"plant": "OPG POWER GENERATION PRIVATE LIMITED",
+"utility": "OPG POWER GENERATION PRIVATE LIMITED",
+"state": "Tamil Nadu",
+"capacity_mw": 414.0,
+"ash_gen_lmt": 2.8,
+"ash_util_lmt": 2.8,
+"official_pct": 99.96,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 13.43988,
+"lon": 80.09873,
+"annex_name": "OPG Power Generation Private Limited",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+46.92
+],
+[
+"Bricks",
+39.32
+],
+[
+"Road",
+9.15
+]
+],
+"avenue_src": "Tamil Nadu/Private",
+"disposal_share": 0.0,
+"honest_pct": 99.96,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 145,
+"plant": "SEPC POWER PRIVATE LIMITED",
+"utility": "SEPC POWER PRIVATE LIMITED",
+"state": "Tamil Nadu",
+"capacity_mw": 525.0,
+"ash_gen_lmt": 2.77,
+"ash_util_lmt": 2.77,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 8.4556,
+"lon": 77.54538,
+"annex_name": "SEPC Power Private Limited",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+46.92
+],
+[
+"Bricks",
+39.32
+],
+[
+"Road",
+9.15
+]
+],
+"avenue_src": "Tamil Nadu/Private",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 146,
+"plant": "TULSYAN NEC LIMITED",
+"utility": "TULSYAN NEC LIMITED",
+"state": "Tamil Nadu",
+"capacity_mw": 70.0,
+"ash_gen_lmt": 0.12,
+"ash_util_lmt": 0.12,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Cement",
+46.92
+],
+[
+"Bricks",
+39.32
+],
+[
+"Road",
+9.15
+]
+],
+"avenue_src": "Tamil Nadu/Private",
+"disposal_share": 0.0,
+"honest_pct": 100.0,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.14",
+"yb_page": 85
+},
+{
+"id": 147,
+"plant": "RAMAGUNDAM",
+"utility": "NTPC Ltd.",
+"state": "Telangana",
+"capacity_mw": 2600.0,
+"ash_gen_lmt": 32.66,
+"ash_util_lmt": 35.59,
+"official_pct": 108.97,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 18.75556,
+"lon": 79.46043,
+"annex_name": "Ramagundam",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+48.71
+],
+[
+"Bricks",
+18.1
+],
+[
+"Geo-polymer",
+14.63
+]
+],
+"avenue_src": "Telangana/Central",
+"disposal_share": 0.0,
+"honest_pct": 108.97,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.15",
+"yb_page": 88
+},
+{
+"id": 148,
+"plant": "TELANGANA STPP",
+"utility": "NTPC Ltd.",
+"state": "Telangana",
+"capacity_mw": 1600.0,
+"ash_gen_lmt": 22.31,
+"ash_util_lmt": 19.06,
+"official_pct": 85.44,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 18.71714,
+"lon": 79.47353,
+"annex_name": "Telangana STPP",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+48.71
+],
+[
+"Bricks",
+18.1
+],
+[
+"Geo-polymer",
+14.63
+]
+],
+"avenue_src": "Telangana/Central",
+"disposal_share": 0.0,
+"honest_pct": 85.44,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 3.25,
+"yb_table": "5.15",
+"yb_page": 88
+},
+{
+"id": 149,
+"plant": "BHADRADRI THERMAL POWER STATION",
+"utility": "T.S.G.E.N.C.O",
+"state": "Telangana",
+"capacity_mw": 1080.0,
+"ash_gen_lmt": 18.28,
+"ash_util_lmt": 4.37,
+"official_pct": 23.94,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 18.143,
+"lon": 80.4422,
+"annex_name": "Bhadradri Thermal Power Station",
+"match_score": 1.15,
+"avenues": [
+[
+"Bricks",
+38.44
+],
+[
+"Cement",
+37.3
+],
+[
+"Mine",
+10.3
+]
+],
+"avenue_src": "Telangana/State",
+"disposal_share": 0.103,
+"honest_pct": 21.47,
+"disposed_lmt": 0.45,
+"unaccounted_lmt": 14.36,
+"yb_table": "5.15",
+"yb_page": 88
+},
+{
+"id": 150,
+"plant": "KAKATIA (Stage-I)",
+"utility": "T.S.G.E.N.C.O",
+"state": "Telangana",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 6.78,
+"ash_util_lmt": 4.17,
+"official_pct": 61.48,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 18.38389,
+"lon": 79.82833,
+"annex_name": "Kakatia (Stage-I)",
+"match_score": 1.0,
+"avenues": [
+[
+"Bricks",
+38.44
+],
+[
+"Cement",
+37.3
+],
+[
+"Mine",
+10.3
+]
+],
+"avenue_src": "Telangana/State",
+"disposal_share": 0.103,
+"honest_pct": 55.15,
+"disposed_lmt": 0.43,
+"unaccounted_lmt": 3.04,
+"yb_table": "5.15",
+"yb_page": 88
+},
+{
+"id": 151,
+"plant": "KAKATIA (Stage-II)",
+"utility": "T.S.G.E.N.C.O",
+"state": "Telangana",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 8.6,
+"ash_util_lmt": 4.85,
+"official_pct": 56.45,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 18.02808,
+"lon": 79.55191,
+"annex_name": "Kakatia (Stage-II)",
+"match_score": 1.0,
+"avenues": [
+[
+"Bricks",
+38.44
+],
+[
+"Cement",
+37.3
+],
+[
+"Mine",
+10.3
+]
+],
+"avenue_src": "Telangana/State",
+"disposal_share": 0.103,
+"honest_pct": 50.64,
+"disposed_lmt": 0.5,
+"unaccounted_lmt": 4.25,
+"yb_table": "5.15",
+"yb_page": 88
+},
+{
+"id": 152,
+"plant": "KOTHAGUDEM-V",
+"utility": "T.S.G.E.N.C.O",
+"state": "Telangana",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 11.47,
+"ash_util_lmt": 7.2,
+"official_pct": 62.76,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 17.556,
+"lon": 80.6144,
+"annex_name": "Kothagudem-V",
+"match_score": 1.0,
+"avenues": [
+[
+"Bricks",
+38.44
+],
+[
+"Cement",
+37.3
+],
+[
+"Mine",
+10.3
+]
+],
+"avenue_src": "Telangana/State",
+"disposal_share": 0.103,
+"honest_pct": 56.3,
+"disposed_lmt": 0.74,
+"unaccounted_lmt": 5.01,
+"yb_table": "5.15",
+"yb_page": 88
+},
+{
+"id": 153,
+"plant": "KOTHAGUDEM-VI",
+"utility": "T.S.G.E.N.C.O",
+"state": "Telangana",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 5.9,
+"ash_util_lmt": 6.65,
+"official_pct": 112.62,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 17.556,
+"lon": 80.6144,
+"annex_name": "Kothagudem-VI",
+"match_score": 1.0,
+"avenues": [
+[
+"Bricks",
+38.44
+],
+[
+"Cement",
+37.3
+],
+[
+"Mine",
+10.3
+]
+],
+"avenue_src": "Telangana/State",
+"disposal_share": 0.103,
+"honest_pct": 101.02,
+"disposed_lmt": 0.68,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.15",
+"yb_page": 88
+},
+{
+"id": 154,
+"plant": "KOTHAGUDEM-(Stage VII)",
+"utility": "T.S.G.E.N.C.O",
+"state": "Telangana",
+"capacity_mw": 800.0,
+"ash_gen_lmt": 10.96,
+"ash_util_lmt": 3.47,
+"official_pct": 31.69,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 17.65261,
+"lon": 80.69486,
+"annex_name": "Kothagudem- (Stage VII)",
+"match_score": 1.14,
+"avenues": [
+[
+"Bricks",
+38.44
+],
+[
+"Cement",
+37.3
+],
+[
+"Mine",
+10.3
+]
+],
+"avenue_src": "Telangana/State",
+"disposal_share": 0.103,
+"honest_pct": 28.43,
+"disposed_lmt": 0.36,
+"unaccounted_lmt": 7.85,
+"yb_table": "5.15",
+"yb_page": 88
+},
+{
+"id": 155,
+"plant": "YADADRI TPS",
+"utility": "TSGENCO",
+"state": "Telangana",
+"capacity_mw": 2400.0,
+"ash_gen_lmt": 21.92,
+"ash_util_lmt": 6.94,
+"official_pct": 31.65,
+"sector": "State",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Bricks",
+38.44
+],
+[
+"Cement",
+37.3
+],
+[
+"Mine",
+10.3
+]
+],
+"avenue_src": "Telangana/State",
+"disposal_share": 0.103,
+"honest_pct": 28.39,
+"disposed_lmt": 0.71,
+"unaccounted_lmt": 15.69,
+"yb_table": "5.15",
+"yb_page": 88
+},
+{
+"id": 156,
+"plant": "SCCL POWER PLANT (PEGADAPALLY)",
+"utility": "SINGARENI COLLIERIES COMPANY LIMITED",
+"state": "Telangana",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 19.27,
+"ash_util_lmt": 17.7,
+"official_pct": 91.85,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 17.54149,
+"lon": 80.63444,
+"annex_name": "Singareni TPP (Pegadapally)",
+"match_score": 0.6,
+"avenues": [
+[
+"Bricks",
+38.44
+],
+[
+"Cement",
+37.3
+],
+[
+"Mine",
+10.3
+]
+],
+"avenue_src": "Telangana/State",
+"disposal_share": 0.103,
+"honest_pct": 82.39,
+"disposed_lmt": 1.82,
+"unaccounted_lmt": 3.39,
+"yb_table": "5.15",
+"yb_page": 88
+},
+{
+"id": 157,
+"plant": "DADRI",
+"utility": "NTPC Ltd.",
+"state": "Uttar Pradesh",
+"capacity_mw": 1820.0,
+"ash_gen_lmt": 26.81,
+"ash_util_lmt": 26.87,
+"official_pct": 100.25,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 28.59955,
+"lon": 77.6083,
+"annex_name": "Dadri",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+57.38
+],
+[
+"Cement",
+24.35
+],
+[
+"Concrete",
+5.87
+]
+],
+"avenue_src": "Uttar Pradesh/Central",
+"disposal_share": 0.0,
+"honest_pct": 100.25,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 158,
+"plant": "MEJA TPP",
+"utility": "NTPC Ltd.",
+"state": "Uttar Pradesh",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 19.34,
+"ash_util_lmt": 16.08,
+"official_pct": 83.15,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 25.1458,
+"lon": 81.9406,
+"annex_name": "Meja TPP",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+57.38
+],
+[
+"Cement",
+24.35
+],
+[
+"Concrete",
+5.87
+]
+],
+"avenue_src": "Uttar Pradesh/Central",
+"disposal_share": 0.0,
+"honest_pct": 83.15,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 3.26,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 159,
+"plant": "RIHAND",
+"utility": "NTPC Ltd.",
+"state": "Uttar Pradesh",
+"capacity_mw": 3000.0,
+"ash_gen_lmt": 41.09,
+"ash_util_lmt": 24.83,
+"official_pct": 60.43,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 24.0293,
+"lon": 82.79022,
+"annex_name": "Rihand",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+57.38
+],
+[
+"Cement",
+24.35
+],
+[
+"Concrete",
+5.87
+]
+],
+"avenue_src": "Uttar Pradesh/Central",
+"disposal_share": 0.0,
+"honest_pct": 60.43,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 16.26,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 160,
+"plant": "SINGRAULI",
+"utility": "NTPC Ltd.",
+"state": "Uttar Pradesh",
+"capacity_mw": 2000.0,
+"ash_gen_lmt": 29.14,
+"ash_util_lmt": 17.62,
+"official_pct": 60.46,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 24.10464,
+"lon": 82.705,
+"annex_name": "Singrauli",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+57.38
+],
+[
+"Cement",
+24.35
+],
+[
+"Concrete",
+5.87
+]
+],
+"avenue_src": "Uttar Pradesh/Central",
+"disposal_share": 0.0,
+"honest_pct": 60.46,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 11.52,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 161,
+"plant": "TANDA",
+"utility": "NTPC Ltd.",
+"state": "Uttar Pradesh",
+"capacity_mw": 1760.0,
+"ash_gen_lmt": 25.15,
+"ash_util_lmt": 27.78,
+"official_pct": 110.47,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 26.58916,
+"lon": 82.60062,
+"annex_name": "Tanda",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+57.38
+],
+[
+"Cement",
+24.35
+],
+[
+"Concrete",
+5.87
+]
+],
+"avenue_src": "Uttar Pradesh/Central",
+"disposal_share": 0.0,
+"honest_pct": 110.47,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 162,
+"plant": "UNCHACHAR",
+"utility": "NTPC Ltd.",
+"state": "Uttar Pradesh",
+"capacity_mw": 1550.0,
+"ash_gen_lmt": 26.33,
+"ash_util_lmt": 29.14,
+"official_pct": 110.68,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 25.91508,
+"lon": 81.32707,
+"annex_name": "Feroze Gandhai Unchachar",
+"match_score": 0.57,
+"avenues": [
+[
+"Road",
+57.38
+],
+[
+"Cement",
+24.35
+],
+[
+"Concrete",
+5.87
+]
+],
+"avenue_src": "Uttar Pradesh/Central",
+"disposal_share": 0.0,
+"honest_pct": 110.68,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 0.0,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 163,
+"plant": "GHATAMPUR THERMAL POWER PROJECT",
+"utility": "NEYVELI UTTAR PRADESH POWER LIMITED",
+"state": "Uttar Pradesh",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 12.17,
+"ash_util_lmt": 5.44,
+"official_pct": 44.7,
+"sector": "Private",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 36.21,
+"disposed_lmt": 1.03,
+"unaccounted_lmt": 7.76,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 164,
+"plant": "KHURJA SUPER THERMAL POWER PROJECT",
+"utility": "THDC INDIA LIMITED",
+"state": "Uttar Pradesh",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 8.88,
+"ash_util_lmt": 7.5,
+"official_pct": 84.53,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 28.14367,
+"lon": 77.91071,
+"annex_name": "Khurja Super Thermal Power Project",
+"match_score": 1.0,
+"avenues": [
+[
+"Road",
+57.38
+],
+[
+"Cement",
+24.35
+],
+[
+"Concrete",
+5.87
+]
+],
+"avenue_src": "Uttar Pradesh/Central",
+"disposal_share": 0.0,
+"honest_pct": 84.53,
+"disposed_lmt": 0.0,
+"unaccounted_lmt": 1.38,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 165,
+"plant": "ANPARA TPS (A B D)",
+"utility": "U.P.R.V.U.N.L.",
+"state": "Uttar Pradesh",
+"capacity_mw": 2630.0,
+"ash_gen_lmt": 46.38,
+"ash_util_lmt": 20.77,
+"official_pct": 44.78,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 24.20444,
+"lon": 82.78912,
+"annex_name": "Anpara Tps (A B D)",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+57.73
+],
+[
+"Low Lying Area",
+34.67
+],
+[
+"Bricks",
+5.77
+]
+],
+"avenue_src": "Uttar Pradesh/State",
+"disposal_share": 0.3467,
+"honest_pct": 29.25,
+"disposed_lmt": 7.2,
+"unaccounted_lmt": 32.81,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 166,
+"plant": "HARDUAGANJ 610 MW",
+"utility": "U.P.R.V.U.N.L.",
+"state": "Uttar Pradesh",
+"capacity_mw": 610.0,
+"ash_gen_lmt": 3.65,
+"ash_util_lmt": 3.6,
+"official_pct": 98.67,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 28.0049,
+"lon": 78.0617,
+"annex_name": "Harduaganj 610 Mw",
+"match_score": 1.0,
+"avenues": [
+[
+"Cement",
+57.73
+],
+[
+"Low Lying Area",
+34.67
+],
+[
+"Bricks",
+5.77
+]
+],
+"avenue_src": "Uttar Pradesh/State",
+"disposal_share": 0.3467,
+"honest_pct": 64.46,
+"disposed_lmt": 1.25,
+"unaccounted_lmt": 1.3,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 167,
+"plant": "HARDUAGANJ EXTN. 660 MW",
+"utility": "U.P.R.V.U.N.L.",
+"state": "Uttar Pradesh",
+"capacity_mw": 660.0,
+"ash_gen_lmt": 7.05,
+"ash_util_lmt": 7.65,
+"official_pct": 108.49,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 28.01,
+"lon": 78.0552,
+"annex_name": "Harduaganj Extn. 660 Mw",
+"match_score": 1.0,
+"avenues": [
+[
+"Cement",
+57.73
+],
+[
+"Low Lying Area",
+34.67
+],
+[
+"Bricks",
+5.77
+]
+],
+"avenue_src": "Uttar Pradesh/State",
+"disposal_share": 0.3467,
+"honest_pct": 70.88,
+"disposed_lmt": 2.65,
+"unaccounted_lmt": 2.05,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 168,
+"plant": "OBRA",
+"utility": "U.P.R.V.U.N.L.",
+"state": "Uttar Pradesh",
+"capacity_mw": 1000.0,
+"ash_gen_lmt": 16.17,
+"ash_util_lmt": 19.91,
+"official_pct": 123.15,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 24.44472,
+"lon": 82.97806,
+"annex_name": "Obra",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+57.73
+],
+[
+"Low Lying Area",
+34.67
+],
+[
+"Bricks",
+5.77
+]
+],
+"avenue_src": "Uttar Pradesh/State",
+"disposal_share": 0.3467,
+"honest_pct": 80.45,
+"disposed_lmt": 6.9,
+"unaccounted_lmt": 3.16,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 169,
+"plant": "PARICHHA",
+"utility": "U.P.R.V.U.N.L.",
+"state": "Uttar Pradesh",
+"capacity_mw": 920.0,
+"ash_gen_lmt": 13.34,
+"ash_util_lmt": 10.02,
+"official_pct": 75.09,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 25.51417,
+"lon": 78.76,
+"annex_name": "Parichha",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+57.73
+],
+[
+"Low Lying Area",
+34.67
+],
+[
+"Bricks",
+5.77
+]
+],
+"avenue_src": "Uttar Pradesh/State",
+"disposal_share": 0.3467,
+"honest_pct": 49.06,
+"disposed_lmt": 3.47,
+"unaccounted_lmt": 6.79,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 170,
+"plant": "OBRA-C STPP",
+"utility": "U.P.R.V.U.N.L.",
+"state": "Uttar Pradesh",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 14.5,
+"ash_util_lmt": 0.73,
+"official_pct": 5.03,
+"sector": "Private",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 4.07,
+"disposed_lmt": 0.14,
+"unaccounted_lmt": 13.91,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 171,
+"plant": "PANKI TPS EXT",
+"utility": "U.P.R.V.U.N.L.",
+"state": "Uttar Pradesh",
+"capacity_mw": 660.0,
+"ash_gen_lmt": 5.69,
+"ash_util_lmt": 1.19,
+"official_pct": 20.84,
+"sector": "Private",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 16.88,
+"disposed_lmt": 0.23,
+"unaccounted_lmt": 4.73,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 172,
+"plant": "JAWAHARPUR THERMAL POWER PLANT",
+"utility": "U.P.R.V.U.N.L.",
+"state": "Uttar Pradesh",
+"capacity_mw": 1320.0,
+"ash_gen_lmt": 5.09,
+"ash_util_lmt": 0.18,
+"official_pct": 3.56,
+"sector": "Private",
+"sector_src": "guess",
+"lat": null,
+"lon": null,
+"annex_name": null,
+"match_score": null,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 2.88,
+"disposed_lmt": 0.03,
+"unaccounted_lmt": 4.94,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 173,
+"plant": "BARKHERA",
+"utility": "BAJAJ ENERGY PVT. LTD.",
+"state": "Uttar Pradesh",
+"capacity_mw": 90.0,
+"ash_gen_lmt": 0.84,
+"ash_util_lmt": 0.84,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 28.45427,
+"lon": 79.8063,
+"annex_name": "Barkhera",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 81.01,
+"disposed_lmt": 0.16,
+"unaccounted_lmt": 0.16,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 174,
+"plant": "KHAMBER KHERA",
+"utility": "BAJAJ ENERGY PVT. LTD.",
+"state": "Uttar Pradesh",
+"capacity_mw": 90.0,
+"ash_gen_lmt": 0.87,
+"ash_util_lmt": 0.87,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 27.99849,
+"lon": 80.82671,
+"annex_name": "Khamber Khera",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 81.01,
+"disposed_lmt": 0.17,
+"unaccounted_lmt": 0.17,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 175,
+"plant": "KUNDARKI",
+"utility": "BAJAJ ENERGY PVT. LTD.",
+"state": "Uttar Pradesh",
+"capacity_mw": 90.0,
+"ash_gen_lmt": 0.82,
+"ash_util_lmt": 0.82,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 28.69109,
+"lon": 78.7838,
+"annex_name": "Kundarki",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 81.01,
+"disposed_lmt": 0.16,
+"unaccounted_lmt": 0.16,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 176,
+"plant": "MAQSOODAPUR",
+"utility": "BAJAJ ENERGY PVT. LTD.",
+"state": "Uttar Pradesh",
+"capacity_mw": 90.0,
+"ash_gen_lmt": 0.83,
+"ash_util_lmt": 0.83,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 30.13383,
+"lon": 77.46159,
+"annex_name": "Maqsoodapur",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 81.01,
+"disposed_lmt": 0.16,
+"unaccounted_lmt": 0.16,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 177,
+"plant": "UTRAULA",
+"utility": "BAJAJ ENERGY PVT. LTD.",
+"state": "Uttar Pradesh",
+"capacity_mw": 90.0,
+"ash_gen_lmt": 0.82,
+"ash_util_lmt": 0.82,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 27.31752,
+"lon": 82.4184,
+"annex_name": "Utraula",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 81.01,
+"disposed_lmt": 0.16,
+"unaccounted_lmt": 0.16,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 178,
+"plant": "LANCO ANPARA TPS",
+"utility": "KORBA POWER LIMITED",
+"state": "Uttar Pradesh",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 17.42,
+"ash_util_lmt": 5.72,
+"official_pct": 32.81,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 24.20488,
+"lon": 82.78325,
+"annex_name": "Lanco Anpara ' C' TPS",
+"match_score": 0.9,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 26.58,
+"disposed_lmt": 1.09,
+"unaccounted_lmt": 12.79,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 179,
+"plant": "LALITPUR",
+"utility": "LALITPU POWER GENERATION COMPANY LIMITED",
+"state": "Uttar Pradesh",
+"capacity_mw": 1980.0,
+"ash_gen_lmt": 27.78,
+"ash_util_lmt": 27.73,
+"official_pct": 99.82,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 24.64876,
+"lon": 78.47516,
+"annex_name": "Lalitpur",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 80.86,
+"disposed_lmt": 5.27,
+"unaccounted_lmt": 5.32,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 180,
+"plant": "PAYAGRAJ TPS",
+"utility": "PRAYAGRAJ POWER GENERATION COMPANY LIMITED",
+"state": "Uttar Pradesh",
+"capacity_mw": 1980.0,
+"ash_gen_lmt": 23.76,
+"ash_util_lmt": 22.34,
+"official_pct": 94.02,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 25.4358,
+"lon": 81.84631,
+"annex_name": "Payagraj TPS",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 76.17,
+"disposed_lmt": 4.24,
+"unaccounted_lmt": 5.66,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 181,
+"plant": "ROSA PHASE-I",
+"utility": "RPSCL",
+"state": "Uttar Pradesh",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 15.92,
+"ash_util_lmt": 15.98,
+"official_pct": 100.38,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 27.82314,
+"lon": 79.91594,
+"annex_name": "Rosa Phase-I",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+54.49
+],
+[
+"Road",
+21.03
+],
+[
+"Low Lying Area",
+18.99
+]
+],
+"avenue_src": "Uttar Pradesh/Private",
+"disposal_share": 0.1899,
+"honest_pct": 81.32,
+"disposed_lmt": 3.03,
+"unaccounted_lmt": 2.97,
+"yb_table": "5.16",
+"yb_page": 91
+},
+{
+"id": 182,
+"plant": "FARAKKA",
+"utility": "NTPC Ltd.",
+"state": "West Bengal",
+"capacity_mw": 2100.0,
+"ash_gen_lmt": 31.64,
+"ash_util_lmt": 32.41,
+"official_pct": 102.44,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 24.77294,
+"lon": 87.8963,
+"annex_name": "Farakka Super",
+"match_score": 1.03,
+"avenues": [
+[
+"Road",
+44.45
+],
+[
+"Cement",
+26.26
+],
+[
+"Mine",
+18.49
+]
+],
+"avenue_src": "West Bengal/Central",
+"disposal_share": 0.1849,
+"honest_pct": 83.5,
+"disposed_lmt": 5.99,
+"unaccounted_lmt": 5.22,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 183,
+"plant": "DURGAPUR STEEL THERMAL POWER STATION",
+"utility": "D.V.C.",
+"state": "West Bengal",
+"capacity_mw": 1000.0,
+"ash_gen_lmt": 17.65,
+"ash_util_lmt": 13.12,
+"official_pct": 74.35,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 23.58556,
+"lon": 87.20861,
+"annex_name": "Durgapur Steel Thermal Power Station",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+44.45
+],
+[
+"Cement",
+26.26
+],
+[
+"Mine",
+18.49
+]
+],
+"avenue_src": "West Bengal/Central",
+"disposal_share": 0.1849,
+"honest_pct": 60.6,
+"disposed_lmt": 2.43,
+"unaccounted_lmt": 6.96,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 184,
+"plant": "MEJIA",
+"utility": "D.V.C.",
+"state": "West Bengal",
+"capacity_mw": 2340.0,
+"ash_gen_lmt": 43.56,
+"ash_util_lmt": 52.46,
+"official_pct": 120.44,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 23.46028,
+"lon": 87.13472,
+"annex_name": "Mejia",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+44.45
+],
+[
+"Cement",
+26.26
+],
+[
+"Mine",
+18.49
+]
+],
+"avenue_src": "West Bengal/Central",
+"disposal_share": 0.1849,
+"honest_pct": 98.17,
+"disposed_lmt": 9.7,
+"unaccounted_lmt": 0.8,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 185,
+"plant": "RAGHUNATHPUR",
+"utility": "D.V.C.",
+"state": "West Bengal",
+"capacity_mw": 1200.0,
+"ash_gen_lmt": 23.5,
+"ash_util_lmt": 17.29,
+"official_pct": 73.56,
+"sector": "Central",
+"sector_src": "annex1",
+"lat": 23.62222,
+"lon": 86.66389,
+"annex_name": "Raghunathpur",
+"match_score": 1.15,
+"avenues": [
+[
+"Road",
+44.45
+],
+[
+"Cement",
+26.26
+],
+[
+"Mine",
+18.49
+]
+],
+"avenue_src": "West Bengal/Central",
+"disposal_share": 0.1849,
+"honest_pct": 59.96,
+"disposed_lmt": 3.2,
+"unaccounted_lmt": 9.41,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 186,
+"plant": "BAKRESWAR",
+"utility": "W.B.P.D.C.L",
+"state": "West Bengal",
+"capacity_mw": 1050.0,
+"ash_gen_lmt": 14.93,
+"ash_util_lmt": 21.09,
+"official_pct": 141.26,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 23.82861,
+"lon": 87.45167,
+"annex_name": "Bakreswar",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+36.58
+],
+[
+"Low Lying Area",
+31.32
+],
+[
+"Export of ash",
+10.54
+]
+],
+"avenue_src": "West Bengal/State",
+"disposal_share": 0.3132,
+"honest_pct": 97.02,
+"disposed_lmt": 6.61,
+"unaccounted_lmt": 0.45,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 187,
+"plant": "BANDEL",
+"utility": "W.B.P.D.C.L",
+"state": "West Bengal",
+"capacity_mw": 270.0,
+"ash_gen_lmt": 3.68,
+"ash_util_lmt": 5.13,
+"official_pct": 139.36,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 22.99556,
+"lon": 88.40361,
+"annex_name": "Bandel",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+36.58
+],
+[
+"Low Lying Area",
+31.32
+],
+[
+"Export of ash",
+10.54
+]
+],
+"avenue_src": "West Bengal/State",
+"disposal_share": 0.3132,
+"honest_pct": 95.71,
+"disposed_lmt": 1.61,
+"unaccounted_lmt": 0.16,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 188,
+"plant": "KOLAGHAT",
+"utility": "W.B.P.D.C.L",
+"state": "West Bengal",
+"capacity_mw": 840.0,
+"ash_gen_lmt": 9.27,
+"ash_util_lmt": 11.15,
+"official_pct": 120.2,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 22.41667,
+"lon": 87.87083,
+"annex_name": "Kolaghat",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+36.58
+],
+[
+"Low Lying Area",
+31.32
+],
+[
+"Export of ash",
+10.54
+]
+],
+"avenue_src": "West Bengal/State",
+"disposal_share": 0.3132,
+"honest_pct": 82.55,
+"disposed_lmt": 3.49,
+"unaccounted_lmt": 1.61,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 189,
+"plant": "SAGARDIGHI",
+"utility": "W.B.P.D.C.L",
+"state": "West Bengal",
+"capacity_mw": 2260.0,
+"ash_gen_lmt": 12.5,
+"ash_util_lmt": 9.25,
+"official_pct": 73.94,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 24.37889,
+"lon": 88.09556,
+"annex_name": "Sagardighi",
+"match_score": 1.0,
+"avenues": [
+[
+"Cement",
+36.58
+],
+[
+"Low Lying Area",
+31.32
+],
+[
+"Export of ash",
+10.54
+]
+],
+"avenue_src": "West Bengal/State",
+"disposal_share": 0.3132,
+"honest_pct": 50.78,
+"disposed_lmt": 2.9,
+"unaccounted_lmt": 6.15,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 190,
+"plant": "SANTALDIH",
+"utility": "W.B.P.D.C.L",
+"state": "West Bengal",
+"capacity_mw": 500.0,
+"ash_gen_lmt": 8.2,
+"ash_util_lmt": 7.97,
+"official_pct": 97.28,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 23.60222,
+"lon": 86.46833,
+"annex_name": "Santaldih",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+36.58
+],
+[
+"Low Lying Area",
+31.32
+],
+[
+"Export of ash",
+10.54
+]
+],
+"avenue_src": "West Bengal/State",
+"disposal_share": 0.3132,
+"honest_pct": 66.81,
+"disposed_lmt": 2.5,
+"unaccounted_lmt": 2.73,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 191,
+"plant": "D.P.P.S.",
+"utility": "D.P.L",
+"state": "West Bengal",
+"capacity_mw": 550.0,
+"ash_gen_lmt": 9.03,
+"ash_util_lmt": 7.59,
+"official_pct": 84.1,
+"sector": "State",
+"sector_src": "annex1",
+"lat": 23.69189,
+"lon": 86.85513,
+"annex_name": "D.P.P.S.",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+36.58
+],
+[
+"Low Lying Area",
+31.32
+],
+[
+"Export of ash",
+10.54
+]
+],
+"avenue_src": "West Bengal/State",
+"disposal_share": 0.3132,
+"honest_pct": 57.76,
+"disposed_lmt": 2.38,
+"unaccounted_lmt": 3.82,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 192,
+"plant": "BUDGE BUDGE GGENERATION STATION(BBGS)",
+"utility": "CESC LTD.",
+"state": "West Bengal",
+"capacity_mw": 750.0,
+"ash_gen_lmt": 11.56,
+"ash_util_lmt": 11.56,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.46689,
+"lon": 88.13829,
+"annex_name": "Budge Budge Generation Station",
+"match_score": 0.71,
+"avenues": [
+[
+"Cement",
+80.92
+],
+[
+"Low Lying Area",
+12.09
+],
+[
+"Bricks",
+3.31
+]
+],
+"avenue_src": "West Bengal/Private",
+"disposal_share": 0.1209,
+"honest_pct": 87.91,
+"disposed_lmt": 1.4,
+"unaccounted_lmt": 1.4,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 193,
+"plant": "SOUTHERN GENERATING STATION(SGS)",
+"utility": "CESC LTD.",
+"state": "West Bengal",
+"capacity_mw": 135.0,
+"ash_gen_lmt": 1.35,
+"ash_util_lmt": 1.35,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.54901,
+"lon": 88.29173,
+"annex_name": "Southern Generating Station",
+"match_score": 0.82,
+"avenues": [
+[
+"Cement",
+80.92
+],
+[
+"Low Lying Area",
+12.09
+],
+[
+"Bricks",
+3.31
+]
+],
+"avenue_src": "West Bengal/Private",
+"disposal_share": 0.1209,
+"honest_pct": 87.91,
+"disposed_lmt": 0.16,
+"unaccounted_lmt": 0.16,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 194,
+"plant": "HALDIA ENERGY LIMITED",
+"utility": "HALDIA ENERGY LIMITED",
+"state": "West Bengal",
+"capacity_mw": 600.0,
+"ash_gen_lmt": 12.39,
+"ash_util_lmt": 12.39,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.1026,
+"lon": 88.1794,
+"annex_name": "Haldia Energy Limited",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+80.92
+],
+[
+"Low Lying Area",
+12.09
+],
+[
+"Bricks",
+3.31
+]
+],
+"avenue_src": "West Bengal/Private",
+"disposal_share": 0.1209,
+"honest_pct": 87.91,
+"disposed_lmt": 1.5,
+"unaccounted_lmt": 1.5,
+"yb_table": "5.17",
+"yb_page": 94
+},
+{
+"id": 195,
+"plant": "HIRANMAYE ENERGY LIMITED, HALDIA",
+"utility": "HIRANMAYE ENERGY LIMITED",
+"state": "West Bengal",
+"capacity_mw": 300.0,
+"ash_gen_lmt": 9.57,
+"ash_util_lmt": 9.57,
+"official_pct": 100.0,
+"sector": "Private",
+"sector_src": "annex1",
+"lat": 22.08363,
+"lon": 88.10484,
+"annex_name": "Hiranmaye Energy Limited, Haldia",
+"match_score": 1.15,
+"avenues": [
+[
+"Cement",
+80.92
+],
+[
+"Low Lying Area",
+12.09
+],
+[
+"Bricks",
+3.31
+]
+],
+"avenue_src": "West Bengal/Private",
+"disposal_share": 0.1209,
+"honest_pct": 87.91,
+"disposed_lmt": 1.16,
+"unaccounted_lmt": 1.16,
+"yb_table": "5.17",
+"yb_page": 94
+}
+]

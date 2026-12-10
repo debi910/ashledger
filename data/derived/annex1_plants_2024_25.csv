@@ -1,0 +1,190 @@
+sno,utility,plant,state,sector,ph,capacity_mw,lat,lon
+1,A.P.G.E.N.C.O.,Dr. NTTPS (Vijayawada),Andhra Pradesh,State,NPH,2560.0,16.59945,80.53667
+2,A.P.G.E.N.C.O.,Rayalseema,Andhra Pradesh,State,NPH,1650.0,14.70157,78.45818
+3,ACB (India) Ltd.,Chakabura TPP,Chhattisgarh,Private,NPH,30.0,22.38895,82.5549
+4,ACB (India) Ltd.,Chakabura TPP (Extn.),Chhattisgarh,Private,NPH,30.0,22.39159,82.55601
+5,ACB (India) Ltd.,Kasaipali,Chhattisgarh,Private,NPH,270.0,22.39825,82.56457
+6,ACB (India) Ltd.,SVPPL Renki,Chhattisgarh,Private,NPH,63.0,22.30998,82.51317
+7,Adani Electricity Mumbai Limited,"Adani Power Limited, Dhanu",Maharashtra,Private,NPH,500.0,19.98107,72.74518
+8,Adani Power Limited,Adani Power Limited Raigarh,Chhattisgarh,Private,NPH,600.0,21.4424,83.1627
+9,Adani Power Limited,Adani Power Limited Raipur,Chhattisgarh,Private,NPH,1370.0,21.44965,81.85342
+10,Adani Power Limited,Kawai,Rajasthan,Private,NPH,1320.0,24.75847,76.73138
+11,Adani Power Limited,Mundra TPS,Gujarat,Private,NPH,4620.0,22.83952,69.72133
+12,Adani Power Limited,Tiroda,Maharashtra,Private,NPH,3300.0,21.40683,79.93091
+13,Adani Power Limited Udupi,Udupi,Karnataka,Private,NPH,1200.0,13.16058,74.8037
+14,Adhunik Power & Natural Resources Limied,Adhunik PNR Ltd.,Jharkhand,Private,NPH,540.0,22.84166,86.05453
+15,Bajaj Energy Limited,Barkhera,Uttar Pradesh,Private,NPH,90.0,28.45427,79.8063
+16,Bajaj Energy Limited,Khamber Khera,Uttar Pradesh,Private,NPH,90.0,27.99849,80.82671
+17,Bajaj Energy Limited,Kundarki,Uttar Pradesh,Private,NPH,90.0,28.69109,78.7838
+18,Bajaj Energy Limited,Maqsoodapur,Uttar Pradesh,Private,NPH,90.0,30.13383,77.46159
+19,Bajaj Energy Limited,Utraula,Uttar Pradesh,Private,NPH,90.0,27.31752,82.4184
+20,Bharat Aluminium Company Limited,Bharat Aluminium Company Ltd,Chhattisgarh,Private,NPH,600.0,22.39,82.74
+21,C.S.P.G.C.L.,"Atal Bihari Vajpayee , Marwa",Chhattisgarh,State,NPH,1000.0,22.05,82.61
+22,C.S.P.G.C.L.,DSPM (Dr Shyama Prasad Mukherjee) Korba East,Chhattisgarh,State,NPH,500.0,21.24662,81.65727
+23,Calcutta Electric Supply Company Limited,Budge Budge Generation Station,West Bengal,Private,NPH,750.0,22.46689,88.13829
+24,Calcutta Electric Supply Company Limited,Southern Generating Station,West Bengal,Private,NPH,135.0,22.54901,88.29173
+25,Calcutta Electric Supply Company Limited,Titagarh Generation Station,West Bengal,Private,NPH,240.0,22.73167,88.3716
+26,Coastal Gujarat Power Limited,Mundra Umpp,Gujarat,Private,NPH,4000.0,22.82278,69.55278
+27,D.V.C.,BTPS,Jharkhand,Central,NPH,500.0,23.78444,85.88055
+28,D.V.C.,Chandrapura,Jharkhand,Central,NPH,500.0,23.7376,86.1273
+29,D.V.C.,Durgapur Steel Thermal Power Station,West Bengal,Central,NPH,1000.0,23.58556,87.20861
+30,D.V.C.,Koderma,Jharkhand,Central,NPH,1000.0,24.39008,85.56108
+31,D.V.C.,Mejia,West Bengal,Central,NPH,2340.0,23.46028,87.13472
+32,D.V.C.,Raghunathpur,West Bengal,Central,NPH,1200.0,23.62222,86.66389
+33,DB Power Limited,"DB Power , Badadarha",Chhattisgarh,Private,NPH,1200.0,21.91104,83.18794
+34,Dhariwal Infrastructure Ltd.,Dhariwal Infrastructure Ltd.,Maharashtra,Private,NPH,600.0,20.01081,79.20362
+35,Essar Power,Salaya,Gujarat,Private,NPH,1200.0,22.3049,69.7101
+36,Gujarat State Electricity Corporation Limited,Gandhinagar,Gujarat,State,NPH,630.0,23.24972,72.67389
+37,Gujarat State Electricity Corporation Limited,Sikka,Gujarat,State,NPH,500.0,22.42222,69.82694
+38,Gujarat State Electricity Corporation Limited,Ukai,Gujarat,State,NPH,1110.0,21.21083,73.55722
+39,Gujarat State Electricity Corporation Limited,Wanakbori,Gujarat,State,NPH,2270.0,22.8775,73.35973
+40,Gmr Kamalanga Energy Ltd.,Gmr Kamalanga TPP,Odisha,Private,NPH,1050.0,20.5316,85.1607
+41,Gmr Warora Energy Limited,Gmr Warora Energy Limited,Maharashtra,Private,NPH,600.0,20.27961,78.97651
+42,Punjab State Power Corporation Limited,GVK Power (Goindwal Sahib),Punjab,State,NPH,540.0,31.35909,75.13947
+43,""" Haryana Power Generation Corporation Limited""","Rajiv Gandhi TPS, Hisar",Haryana,State,NPH,1200.0,29.4,79.85
+44,H.P.G.C.L.,Panipat,Haryana,State,NPH,710.0,29.3975,76.87556
+45,H.P.G.C.L.,"Deen Bandhu Chhotu Ram TPS, Yamunanagar",Haryana,State,NPH,600.0,30.10847,77.32522
+46,Haldia Energy Limited,Haldia Energy Limited,West Bengal,Private,NPH,600.0,22.1026,88.1794
+47,Hinduja National Power corporation Ltd,"Hinduja National Power corporation , Visakhapatnam",Andhra Pradesh,Private,NPH,1040.0,17.67351,83.2164
+48,Hiranmaye Energy Limited,"Hiranmaye Energy Limited, Haldia",West Bengal,Private,NPH,300.0,22.08363,88.10484
+49,IL & FS Tamil Nadu Power Company Ltd.,IL & FS Tamil Nadu Power Plant,Tamil Nadu,Private,NPH,1200.0,11.52616,79.75176
+50,India Power Corporation Ltd.,Dishergarh Power Station,West Bengal,Private,NPH,12.0,79.75176,86.85309
+51,Jai Prakash Power Ventures Ltd.,Jaypee Bina Tpp,Madhya Pradesh,Private,NPH,500.0,24.17634,78.19634
+52,Jai Prakash Power Ventures Ltd.,Jaypee Nigrie Super Thermal Power Plant,Madhya Pradesh,Private,NPH,1320.0,24.14516,81.91415
+53,Jhabua Power Limited,Jhabua Power Limited,Madhya Pradesh,Central,NPH,600.0,22.91591,74.68688
+54,Jhabua Power Limited,Mahatma Gandhi,Haryana,Private,NPH,1320.0,28.48925,76.3557
+55,Jindal India Thermal Power Ltd,Jindal India Thermal Power Ltd,Odisha,Private,NPH,1200.0,21.748,84.593
+56,Jindal India Power Ltd,Shirpur Power Pvt Ltd,Maharashtra,Private,NPH,300.0,21.08591,74.51052
+57,Jindal India Power Ltd,O.P.Jindal Super TPP (Stage-I),Chhattisgarh,Private,NPH,1000.0,22.10444,83.45111
+58,Jindal India Power Ltd,O.P.Jindal Super TPP(Stage-II),Chhattisgarh,Private,NPH,2400.0,22.10444,83.45111
+59,Jsw Energy Limited,Ratnagiri,Maharashtra,Private,NPH,300.0,17.29644,73.21236
+60,K.P.C.L,Ballari,Karnataka,State,NPH,1700.0,15.19361,76.72111
+61,K.P.C.L,Raichur,Karnataka,State,NPH,1720.0,16.212,77.34393
+62,K.P.C.L,Yermarus Thermal Power Station,Karnataka,State,NPH,1600.0,16.29582,77.35811
+63,Ksk Mahanadi Power Company Limited,KMPCL (Akaltara),Chhattisgarh,Private,NPH,1800.0,21.5732,82.2403
+64,Lalitpur Power Generation Company Limited,Lalitpur,Uttar Pradesh,Private,NPH,1980.0,24.64876,78.47516
+65,M.P.P.G.C.L.,Sanjay Gandhi,Madhya Pradesh,State,NPH,1340.0,23.305,81.06416
+66,M.P.P.G.C.L.,Satpura,Madhya Pradesh,State,NPH,500.0,22.06974,78.17924
+67,M.P.P.G.C.L.,Shree Singaji TPS,Madhya Pradesh,State,NPH,2520.0,22.09764,76.53194
+68,M.S.P.G.C.L.,Chandrapur,Maharashtra,State,NPH,2920.0,20.00667,79.28917
+69,M.S.P.G.C.L.,Khaparkheda,Maharashtra,State,NPH,1340.0,21.28194,79.115
+70,M.S.P.G.C.L.,Koradi,Maharashtra,State,NPH,2190.0,21.2378,79.11251
+71,M.S.P.G.C.L.,Paras,Maharashtra,State,NPH,500.0,20.72191,76.81155
+72,M.S.P.G.C.L.,Parli TPS,Maharashtra,State,NPH,750.0,18.90583,76.54333
+73,Maruti Clean Coal and Power Limited,MCCPL Bandhakhar,Chhattisgarh,Private,NPH,300.0,22.34355,82.42779
+74,MB,Power Anuppur TPS Limited,Madhya Pradesh,Private,NPH,1250.0,23.06326,81.78127
+75,Moxie Power Generation Ltd.,Mutiara,Tamil Nadu,Private,NPH,1200.0,8.906438,78.14113
+76,MPL,Maithon RB TPP,Jharkhand,Private,NPH,1050.0,23.82102,86.75994
+77,Nabha Power Limited,Rajpura,Punjab,Private,NPH,1400.0,30.48398,76.59395
+78,NLC Tamilnadu Power Limited,NTPL Tuticorin Thermal Power Project,Tamil Nadu,Central,NPH,1000.0,8.76163,78.16887
+79,NTPC Limited,Barauni,Bihar,Central,NPH,720.0,25.466,85.987
+80,NTPC Limited,Barh Super,Bihar,Central,NPH,2640.0,25.48724,85.74767
+81,NTPC Limited,Bhilai,Chhattisgarh,Central,NPH,500.0,21.18393,81.42365
+82,NTPC Limited,Bongaigaon,Assam,Central,NPH,750.0,26.4545,90.3445
+83,NTPC Limited,Brbcl Nabinagar,Bihar,Central,NPH,1000.0,22.25,82.35
+84,NTPC Limited,Dadri,Uttar Pradesh,Central,NPH,1820.0,28.59955,77.6083
+85,NTPC Limited,Gadarwara Super,Madhya Pradesh,Central,NPH,1600.0,22.921,78.7778
+86,""" Aravali Power Corporation Pvt Ltd. (NTPC-JV)""",Indira Gandhi TPS,Haryana,Central,NPH,1500.0,28.48578,76.37682
+87,NTPC Limited,"Muzaffarpur, Kanti",Bihar,Central,NPH,390.0,26.19493,85.30444
+88,NTPC Limited,Khargone Super TPS,Madhya Pradesh,Central,NPH,1320.0,22.05694,75.84389
+89,NTPC Limited,Kudgi,Karnataka,Central,NPH,2400.0,16.4968,75.84265
+90,NTPC Limited,Meja TPP,Uttar Pradesh,Central,NPH,1320.0,25.1458,81.9406
+91,NTPC Limited,Mouda Super TPS,Maharashtra,Central,NPH,2320.0,21.1047,79.235
+92,NTPC Limited,NPGC Nabinagar,Bihar,Central,NPH,1980.0,24.776,84.158
+93,NTPC Limited,Simhadri Super,Andhra Pradesh,Central,NPH,2000.0,17.59694,83.08751
+94,NTPC Limited,Solapur Super TPS,Maharashtra,Central,NPH,1320.0,17.55458,75.98327
+95,NTPC Limited,Tanda,Uttar Pradesh,Central,NPH,1760.0,26.58916,82.60062
+96,NTPC Limited,Telangana STPP,Telangana,Central,NPH,1600.0,18.71714,79.47353
+97,NTPC Limited,Feroze Gandhai Unchachar,Uttar Pradesh,Central,NPH,1550.0,25.91508,81.32707
+98,NTPC Limited,Vallur,Tamil Nadu,Central,NPH,1500.0,13.2371,80.3023
+99,OPG Power Generation Private Limited,OPG Power Generation Private Limited,Tamil Nadu,Private,NPH,414.0,13.43988,80.09873
+100,P.S.P.C.L.,"Guru Hargobind TPP, Lehra Mohabbat",Punjab,State,NPH,920.0,30.25897,75.16912
+101,P.S.P.C.L.,"Guru Gobind Singh TPP, Ropar",Punjab,State,NPH,840.0,31.04222,76.58389
+102,Prayagraj Power Generation Company Limited,Payagraj TPS,Uttar Pradesh,Private,NPH,1980.0,25.4358,81.84631
+103,Rattan India Power Limited,Amravati TPS,Maharashtra,Private,NPH,1350.0,21.07276,77.90246
+104,RKM Thermal Power Pvt Ltd.,Uchpinda Power Station,Chhattisgarh,Private,NPH,1440.0,21.88766,83.12067
+105,Rosa Power Supply Company Limited,Rosa Phase-I,Uttar Pradesh,Private,NPH,1200.0,27.82314,79.91594
+106,RRVUNL,Chhabra,Rajasthan,State,NPH,1000.0,24.62056,77.03611
+107,RRVUNL,Chhabra-2,Rajasthan,State,NPH,1320.0,24.6212,77.0364
+108,RRVUNL,Kalisindh Super,Rajasthan,State,NPH,1200.0,26.04556,71.25361
+109,RRVUNL,Kota Super,Rajasthan,State,NPH,1240.0,25.17139,75.815
+110,RRVUNL,Suratgarh,Rajasthan,State,NPH,1500.0,29.18253,74.02238
+111,Singareni Collieries Company Limited,Singareni TPP (Pegadapally),Telangana,State,NPH,1200.0,17.54149,80.63444
+112,SEL,Jindal Power Limited (Simhapuri Unit),Andhra Pradesh,Private,NPH,600.0,14.2073,80.08636
+113,SEPC Power Private Limited,SEPC Power Private Limited,Tamil Nadu,Private,NPH,525.0,8.4556,77.54538
+114,Spectrum Coal And Power Limited,Ratiza Tps,Chhattisgarh,Private,NPH,100.0,22.34001,82.49279
+115,The Tata Power Company Limited,Jojobera,Jharkhand,Private,NPH,240.0,22.75583,86.24917
+116,The Tata Power Company Limited,Trombay,Maharashtra,Private,NPH,750.0,19.0025,72.89833
+117,T.S.G.E.N.C.O.,Bhadradri Thermal Power Station,Telangana,State,NPH,1080.0,18.143,80.4422
+118,T.S.G.E.N.C.O.,Kakatia (Stage-I),Telangana,State,NPH,1100.0,18.38389,79.82833
+119,T.S.G.E.N.C.O.,Kakatia (Stage-II),Telangana,State,NPH,0.0,18.02808,79.55191
+120,T.S.G.E.N.C.O.,Kothagudem- (Stage VII),Telangana,State,NPH,800.0,17.65261,80.69486
+121,T.S.G.E.N.C.O.,Kothagudem-V,Telangana,State,NPH,1000.0,17.556,80.6144
+122,T.S.G.E.N.C.O.,Kothagudem-VI,Telangana,State,NPH,0.0,17.556,80.6144
+123,T.S.G.E.N.C.O.,Ramagundam B,Telangana,State,NPH,62.5,18.76972,79.4493
+124,"""Tenughat Vidhyut Nigam Limited """,Tenughat Thermal Power Station,Jharkhand,State,NPH,420.0,23.73212,85.75897
+125,Talwandi Sabo Power Ltd.,Talwandi Sabo Power Ltd.,Punjab,Private,NPH,1980.0,25.15021,75.8425
+126,Tamilnadu Power Generation Corporation Ltd.,Mettur - I,Tamil Nadu,State,NPH,840.0,11.77118,77.83
+127,Tamilnadu Power Generation Corporation Ltd.,Mettur - II,Tamil Nadu,State,NPH,600.0,11.77154,77.82243
+128,Tamilnadu Power Generation Corporation Ltd.,North Chennai-I,Tamil Nadu,State,NPH,1830.0,13.24626,80.32053
+129,Tamilnadu Power Generation Corporation Ltd.,North Chennai-II,Tamil Nadu,State,NPH,0.0,13.24626,80.32053
+130,Tamilnadu Power Generation Corporation Ltd.,Tuticorin Thermal Power Station,Tamil Nadu,State,NPH,1050.0,8.762475,78.17639
+131,THDC India Limited,Khurja Super Thermal Power Project,Uttar Pradesh,Central,NPH,660.0,28.14367,77.91071
+132,Thermal Powertech Corporation Of India Limited,Sembcorp Energy India Limited Project-I,Andhra Pradesh,Private,NPH,1320.0,14.4426,79.98646
+133,Thermal Powertech Corporation Of India Limited,Sembcorp Energy India Limited Project-II,Andhra Pradesh,Private,NPH,1320.0,14.35085,80.15141
+134,Torent Power Ltd.,Sabarmati,Gujarat,Private,NPH,362.0,23.07,72.59
+135,Trn Energy Pvt Ltd,"TRN Power Plant, Raigarh",Chhattisgarh,Private,NPH,600.0,22.13103,83.26389
+136,U.P.R.V.U.N.L.,Harduaganj 610 Mw,Uttar Pradesh,State,NPH,1265.0,28.0049,78.0617
+137,U.P.R.V.U.N.L.,Harduaganj Extn. 660 Mw,Uttar Pradesh,State,NPH,0.0,28.01,78.0552
+138,U.P.R.V.U.N.L.,Obra,Uttar Pradesh,State,NPH,1000.0,24.44472,82.97806
+139,U.P.R.V.U.N.L.,Parichha,Uttar Pradesh,State,NPH,920.0,25.51417,78.76
+140,W.B.P.D.C.L,Bakreswar,West Bengal,State,NPH,1050.0,23.82861,87.45167
+141,W.B.P.D.C.L,Sagardighi,West Bengal,State,NPH,1600.0,24.37889,88.09556
+142,""" Sai Wardha Power Generation Private Ltd""","Sai Wardha Power Ltd., Warora",Maharashtra,Private,NPH,540.0,20.74564,78.59093
+143,Korba (Lanco Amarkantak) Power Limited,Korba Power Limited (Lanco Amarkantak),Chhattisgarh,Private,NPH,600.0,22.68222,81.75322
+144,Vedanta Limited,"Vedanta Limited, Jharsuguda",Odisha,Private,NPH,600.0,21.8171,85.1557
+145,JSW Energy Limited,Vijayanagar,Karnataka,Private,NPH,860.0,15.18422,76.66267
+146,D.P.L,D.P.P.S.,West Bengal,State,NPH,550.0,23.69189,86.85513
+147,Meenakshi Energy Limited,Thamminapatnam,Andhra Pradesh,Private,NPH,300.0,14.21308,80.09098
+148,W.B.P.D.C.L,Bandel,West Bengal,State,NPH,270.0,22.99556,88.40361
+149,W.B.P.D.C.L,Kolaghat,West Bengal,State,NPH,840.0,22.41667,87.87083
+150,W.B.P.D.C.L,Santaldih,West Bengal,State,NPH,500.0,23.60222,86.46833
+151,JSW Energy Limited,JSW Energy (Utkal) Limited,Odisha,Private,NPH,700.0,21.39146,83.55051
+152,MAHAGENCO,Bhusawal TPS,Maharashtra,State,NPH,1870.0,20.97893,75.88253
+153,SKS Power Generation Ltd. Binjkot,"M/S Sarda Energy & Minerals Ltd, Binjkot",Chhattisgarh,Private,NPH,600.0,22.01585,83.21184
+154,RRVUNL,Surtagarh Spercritical Thermal power plant,Rajasthan,State,NPH,1320.0,29.3276,73.8995
+155,Mahan Energen Limited,Bandhoura,Madhya Pradesh,Private,NPH,1200.0,23.995,82.41256
+156,BLA Power Pvt.Ltd.,Niwari TPP,Madhya Pradesh,Private,NPH,90.0,22.9601,78.7301
+157,"""M.S.P.G.C.L. """,Nashik TPS,Maharashtra,State,NPH,630.0,19.977292,73.866646
+158,APGENCO,Sri Damodaram Sanjeeviah TPS,Andhra Pradesh,State,NPH,2400.0,14.341575,80.114264
+159,Ideal Energy Projects Limited,Bela TPS,Maharashtra,Private,NPH,270.0,20.80399,79.05533
+160,Shree Cement Limited,Shree Cement Limited TPS,Rajasthan,Private,NPH,300.0,26.0439,74.2338
+161,C.S.P.G.C.L.,Hasdeo (Korba West),Chhattisgarh,State,PH,1340.0,22.35945,82.75006
+162,"""Gujarat Mineral Development Corporation Limited""",Akrimota,Gujarat,State,PH,250.0,23.76978,68.64545
+163,Gujarat State Electricity Corporation Limited,"Bhavnagar Lignite Thermal Power Station, Padva",Gujarat,State,PH,500.0,21.5849,72.2221
+164,Gujarat State Electricity Corporation Limited,Kutch Lignite,Gujarat,State,PH,150.0,23.66389,68.78361
+165,Gujarat Industries Power Company Limited,Surat Lignite,Gujarat,Private,PH,500.0,21.39441,73.10693
+166,Korba Power Limited,Lanco Anpara ' C' TPS,Uttar Pradesh,Private,PH,1200.0,24.20488,82.78325
+167,Madhya Pradesh Power Generating Company Limited,Amarkantak,Madhya Pradesh,State,PH,210.0,23.16444,81.63805
+168,NLC India Limited,Barsingsar Lignite,Rajasthan,Central,PH,250.0,27.81917,73.20778
+169,N.L.C.LTD,Neyveli - II Expn,Tamil Nadu,Central,PH,500.0,11.55778,79.44195
+170,N.L.C.LTD,Neyveli - I Expn,Tamil Nadu,Central,PH,420.0,11.59278,79.47139
+171,N.L.C.LTD,Neyveli New Thermal Power Station,Tamil Nadu,Central,PH,1000.0,11.59278,79.47139
+172,N.L.C.LTD,Neyveli - II,Tamil Nadu,Central,PH,1470.0,11.55778,79.44195
+173,NTPC Limited,Darlipalli Super TPS,Odisha,Central,PH,1600.0,21.8825,83.95861
+174,NTPC Limited,Farakka Super,West Bengal,Central,PH,2100.0,24.77294,87.8963
+175,NTPC Limited,Kahalgaon Super,Bihar,Central,PH,2340.0,25.23717,87.26723
+176,NTPC Limited,Korba Super,Chhattisgarh,Central,PH,2600.0,22.38627,82.68142
+177,NTPC Limited,Lara Super,Chhattisgarh,Central,PH,1600.0,21.90718,83.3979
+178,NTPC Limited,North Karanpuara STP,Jharkhand,Central,PH,1320.0,23.8365,85.00941
+179,NTPC Limited,Ramagundam,Telangana,Central,PH,2600.0,18.75556,79.46043
+180,NTPC Limited,Rihand,Uttar Pradesh,Central,PH,3000.0,24.0293,82.79022
+181,NTPC Limited,Singrauli,Uttar Pradesh,Central,PH,2000.0,24.10464,82.705
+182,NTPC Limited,Sipat Super,Chhattisgarh,Central,PH,2980.0,22.13216,82.2907
+183,NTPC Limited,Talcher-Kaniha,Odisha,Central,PH,3000.0,21.09662,85.07393
+184,NTPC Limited,Vindhyachal,Madhya Pradesh,Central,PH,4760.0,24.09701,82.67365
+185,Reliance Power Limited,Sasan UMPP Power Limited,Madhya Pradesh,Private,PH,3960.0,23.96556,82.625
+186,RWPL,Jalipa Kapurdi,Rajasthan,Private,PH,1080.0,25.75001,71.38329
+187,Taqa Neyveli Power Company Private Limited,TAQA Neyveli Power Plant Cuddalore,Tamil Nadu,Private,PH,250.0,11.7447,79.76802
+188,Uttar Pradesh Rajya Vidyut Utpadan Nigam Limited,Anpara Tps (A B D),Uttar Pradesh,State,PH,2630.0,24.20444,82.78912
+189,O.P.G.C.L.,Ib Valley,Odisha,State,PH,1740.0,21.80256,83.86306

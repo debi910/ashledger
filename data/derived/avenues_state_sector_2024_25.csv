@@ -1,0 +1,63 @@
+state,sector,capacity_mw,ash_gen_lmt,ash_util_lmt,util_pct,avenue1,avenue1_pct,avenue2,avenue2_pct,avenue3,avenue3_pct
+Andhra Pradesh,All,13190,181.88,186.00,102.27,Cement,37.19,Road,33.96,Bricks,21.09
+Andhra Pradesh,Central,2000,33.45,35.15,105.08,Road,76.44,Bricks,12.02,Cement,8.57
+Andhra Pradesh,Private,4580,48.42,52.69,108.82,Cement,41.22,Road,30.94,Bricks,12.66
+Andhra Pradesh,State,6610,100.01,98.16,98.16,Cement,45.27,Bricks,28.86,Road,20.37
+Assam,All,750,10.60,8.63,81.48,Cement,80.55,Road,12.92,Bricks,5.02
+Assam,Central,750,10.60,8.63,81.48,Cement,80.55,Road,12.92,Bricks,5.02
+Bihar,All,9070,172.52,200.83,116.41,Road,75.63,Cement,19.65,Low Lying Area,3.15
+Bihar,Central,9070,172.52,200.83,116.41,Road,75.63,Cement,19.65,Low Lying Area,3.15
+Chhattisgarh,All,23493,497.90,505.73,101.57,Road,36.42,Mine,30.78,Low Lying Area,19.76
+Chhattisgarh,Central,7680,152.90,163.89,107.18,Road,71.34,Low Lying Area,13.02,Bricks,5.13
+Chhattisgarh,Private,12973,290.38,296.43,102.08,Mine,49.43,Low Lying Area,22.1,Road,14.74
+Chhattisgarh,State,2840,54.61,45.41,83.16,Road,51.91,Low Lying Area,28.78,Bricks,5.89
+Gujarat,All,16092,73.08,85.09,116.43,Bricks,34.21,Cement,28.53,Concrete,16.12
+Gujarat,Private,10682,28.62,31.02,108.40,Cement,32.76,Road,21.28,Concrete,20.21
+Gujarat,State,5410,44.46,54.07,121.60,Bricks,45.83,Cement,26.11,Concrete,13.78
+Haryana,All,5330,85.14,88.38,103.80,Cement,57.23,Bricks,21.3,Concrete,11.9
+Haryana,Central,1500,22.33,18.49,82.79,Concrete,37.48,Bricks,33.36,Cement,25.83
+Haryana,Private,1320,21.66,21.64,99.91,Cement,88.47,Bricks,7.06,Concrete,4.47
+Haryana,State,2510,41.15,48.25,117.25,Cement,55.24,Bricks,23.06,Road,14.6
+Jharkhand,All,5570,108.14,112.82,104.33,Road,48.02,Cement,24.36,Low Lying Area,14.64
+Jharkhand,Central,3320,68.32,68.66,100.50,Road,78.91,Cement,15.83,Low Lying Area,2.3
+Jharkhand,Private,1830,34.17,35.89,105.03,Cement,45.8,Mine,21.26,Low Lying Area,19.09
+Jharkhand,State,420,5.65,8.27,146.37,Low Lying Area,97.8,Cement,2.19,Bricks,0.01
+Karnataka,All,9480,103.20,82.57,80.02,Cement,55.9,Bricks,40.06,Concrete,2.05
+Karnataka,Central,2400,28.45,23.18,81.47,Cement,62.66,Bricks,30.21,Concrete,5.49
+Karnataka,Private,2060,3.58,3.61,100.63,Cement,58.08,Bricks,16.52,Road,13.76
+Karnataka,State,5020,71.17,55.79,78.40,Cement,52.96,Bricks,45.67,Road,1.37
+Maharashtra,All,22350,330.79,279.43,84.48,Bricks,31.83,Cement,24.14,Low Lying Area,13.02
+Maharashtra,Central,3640,55.02,52.58,95.57,Road,27.35,Cement,25.22,Bricks,24.79
+Maharashtra,Private,8510,120.68,131.28,108.79,Cement,26.75,Low Lying Area,26.62,Bricks,23.91
+Maharashtra,State,10200,155.09,95.57,61.62,Bricks,46.57,Cement,19.98,Road,13.04
+Madhya Pradesh,All,21170,293.47,284.81,97.05,Road,38.53,Mine,23.84,Cement,20.22
+Madhya Pradesh,Central,8280,120.24,107.14,89.11,Road,51.95,Mine,18.51,Cement,13.08
+Madhya Pradesh,Private,8320,119.35,97.85,81.99,Mine,45.57,Cement,27.6,Low Lying Area,14.8
+Madhya Pradesh,State,4570,53.88,79.82,148.13,Road,61.59,Cement,20.75,Low Lying Area,7.66
+Odisha,All,9890,253.93,220.65,86.90,Road,53.86,Low Lying Area,21.08,Bricks,9.9
+Odisha,Central,4600,109.16,103.66,94.97,Road,74.82,Mine,17.86,Low Lying Area,6.02
+Odisha,Private,3550,106.60,110.48,103.64,Road,35.32,Low Lying Area,35.23,Bricks,18.57
+Odisha,State,1740,38.17,6.51,17.05,Road,34.63,Other,27.11,Low Lying Area,20.73
+Punjab,All,5680,77.23,133.86,173.32,Road,39.57,Cement,33.95,Agriculture,15.42
+Punjab,Private,3380,53.82,59.47,110.50,Cement,52.55,Road,29.31,Low Lying Area,6.08
+Punjab,State,2300,23.41,74.38,317.79,Road,47.76,Agriculture,27.74,Cement,19.07
+Rajasthan,All,10530,132.73,116.22,87.55,Cement,66.88,Bricks,25.97,Road,3.62
+Rajasthan,Central,250,2.03,2.03,100.00,Bricks,52.89,Cement,29.29,Mine,17.82
+Rajasthan,Private,2700,21.16,17.65,83.41,Cement,68.57,Bricks,29.86,Low Lying Area,1.43
+Rajasthan,State,7580,109.54,96.54,88.12,Cement,67.36,Bricks,24.69,Road,4.33
+Tamil Nadu,All,13799,141.68,144.14,101.74,Cement,43.25,Road,27.44,Bricks,26.68
+Tamil Nadu,Central,5890,59.29,63.39,106.92,Road,45.26,Cement,26.62,Bricks,23.54
+Tamil Nadu,Private,3589,7.34,7.81,106.42,Cement,46.92,Bricks,39.32,Road,9.15
+Tamil Nadu,State,4320,75.04,72.93,97.18,Cement,57.31,Bricks,28.05,Road,13.91
+Telangana,All,9442.5,155.10,118.77,76.57,Road,28.63,Bricks,28.21,Cement,23.96
+Telangana,Central,4200,69.43,59.76,86.08,Road,48.71,Bricks,18.1,Geo-polymer,14.63
+Telangana,State,5242.5,85.67,59.00,68.87,Bricks,38.44,Cement,37.3,Mine,10.3
+Uttar Pradesh,All,24735,370.52,296.66,80.07,Road,40.03,Cement,37.46,Low Lying Area,12.88
+Uttar Pradesh,Central,12110,182.14,170.86,93.81,Road,57.38,Cement,24.35,Concrete,5.87
+Uttar Pradesh,Private,6810,97.25,95.92,98.63,Cement,54.49,Road,21.03,Low Lying Area,18.99
+Uttar Pradesh,State,5815,91.13,29.88,32.79,Cement,57.73,Low Lying Area,34.67,Bricks,5.77
+West Bengal,All,13487,200.07,206.79,103.36,Cement,37.16,Road,28.4,Low Lying Area,12.32
+West Bengal,Central,6640,123.43,122.08,98.91,Road,44.45,Cement,26.26,Mine,18.49
+West Bengal,Private,2037,31.15,31.15,100.00,Cement,80.92,Low Lying Area,12.09,Bricks,3.31
+West Bengal,State,4810,45.50,53.56,117.72,Cement,36.58,Low Lying Area,31.32,Export of ash,10.54
+India,All,214058.5,3187.98,3071.38,96.34,Road,33.86,Cement,27.57,Bricks,13.1
