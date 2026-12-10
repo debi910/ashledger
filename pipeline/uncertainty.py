@@ -27,6 +27,8 @@ N = 10000
 frac = rng.beta(2 * f, 2 * (1 - f), size=(N, len(d)))
 disp = dmin + frac * rem
 honest = np.where(gen > 0, util * (1 - disp) / np.where(gen > 0, gen, 1) * 100, 0)  # same util/gen basis for all draws
+# CEA's printed % and util/gen differ by up to ~0.05 pp from rounding; never show reuse above the printed official %.
+honest = np.minimum(honest, np.array([p['official_pct'] for p in d]))
 tot = (util * disp).sum(axis=1)
 # Plant-level fine exposure (Rs crore) at Rs 1,000/t on ash not put to product reuse; no netting across plants.
 unused = np.clip(gen - util * (1 - disp), 0, None)  # LMT per plant per draw

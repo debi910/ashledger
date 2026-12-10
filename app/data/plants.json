@@ -2961,9 +2961,9 @@
 "official_fine_cr": 60.0,
 "yb_table": "5.8",
 "yb_page": 67,
-"honest_p05": 75.57,
-"honest_p50": 75.57,
-"honest_p95": 75.57,
+"honest_p05": 75.56,
+"honest_p50": 75.56,
+"honest_p95": 75.56,
 "fine_cr_p50": 60.0
 },
 {
@@ -3004,9 +3004,9 @@
 "official_fine_cr": 0.0,
 "yb_table": "5.8",
 "yb_page": 67,
-"honest_p05": 121.76,
-"honest_p50": 121.76,
-"honest_p95": 121.76,
+"honest_p05": 121.75,
+"honest_p50": 121.75,
+"honest_p95": 121.75,
 "fine_cr_p50": 0.0
 },
 {
@@ -3047,9 +3047,9 @@
 "official_fine_cr": 44.2,
 "yb_table": "5.8",
 "yb_page": 67,
-"honest_p05": 62.67,
-"honest_p50": 62.67,
-"honest_p95": 62.67,
+"honest_p05": 62.62,
+"honest_p50": 62.62,
+"honest_p95": 62.62,
 "fine_cr_p50": 44.2
 },
 {
@@ -5887,7 +5887,7 @@
 "yb_page": 85,
 "honest_p05": 94.66,
 "honest_p50": 95.06,
-"honest_p95": 95.27,
+"honest_p95": 95.23,
 "fine_cr_p50": 4.4
 },
 {

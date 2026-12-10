@@ -28,6 +28,8 @@ python eval/breach_eval.py
 ```
 Install: `pip install -r requirements.txt`.
 
+Tests: `pytest -q tests` (15 checks: totals reconcile with every CEA state table, headline numbers, range order, product reuse never above official, coordinates inside India, fine and CO2 arithmetic, bunching result, breach sources). GitHub Actions rebuilds every output from the committed source text on each push, fails if any output changes by a byte, then runs the tests.
+
 ## Method and limits
 - Product-reuse % = official % x (1 - disposal share). Disposal share = mine filling + low-lying area + overburden. CEA publishes only each state x sector group's top three uses (2024-25), so the rest of each group's mix is filled by a calibrated Monte Carlo (below). The app shows the median and a 90% range. It is a group average, not the plant's own mix.
 - CEA's own Year Book calls mine filling "an important volume-based disposal option" and says the Fly Ash Mission treats mine and low-lying fill strictly as a last resort (Section 4.4).

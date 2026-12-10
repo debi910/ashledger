@@ -11,6 +11,7 @@
 - Mass balance explains low ratios by imported coal or lignite where that applies; bunching reframed as reporting to the 100% target.
 - App restructured: who uses it, the cement lever near the top, evidence folded into sections, Mt units, keyboard-accessible table rows, escaped text, phone layout with no sideways scroll.
 - README notes the possible duplicate Export/Overburden row in Table 3.9.
+- Add a pytest suite (15 checks) and GitHub Actions CI that rebuilds all outputs and checks they reproduce byte for byte. The tests caught 2 plants where the estimate sat 0.05 pp above the official % (CEA rounding); capped at the official %.
 
 ## 2026-12-10 (IST)
 - Parse CEA Fly Ash Year Book 2026 (FY 2025-26) plant tables: 196 plants. All 16 state tables reconcile with the report's Grand Totals (3129.26 vs 3129.19 LMT generated; 101.32% utilisation).
