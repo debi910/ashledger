@@ -8,7 +8,7 @@ let NAT, mode = 'honest_pct', plants = [], markers = new Map(), map;
 Promise.all(['data/national.json', 'data/plants.json', 'data/breach_eval.json', 'data/breaches.json', 'data/bunching.json', 'data/mass_balance.json']
   .map(u => fetch(u).then(r => r.json()))).then(([nat, pl, ev, br, bu, mb]) => {
   plants = pl; NAT = nat;
-  hero(nat); lever(nat); standards(nat, pl); bunching(bu); massBalance(mb); initMap(); drawMarkers(); legend(); table(); scorer(); breaches(ev, br);
+  hero(nat); satellite(); lever(nat); standards(nat, pl); bunching(bu); massBalance(mb); initMap(); drawMarkers(); legend(); table(); scorer(); breaches(ev, br);
   const cap = pl.reduce((s, p) => s + p.disposed_lmt, 0) / nat.disposal_lmt;
   $('#m-cap').textContent = Math.round(cap * 100) + '%';
 });
@@ -73,6 +73,18 @@ function massBalance(rows) {
     <td class="n" style="font-weight:600;color:${x.flag === 'in range' ? 'inherit' : 'var(--dump)'}">${fmt(x.implied_ash_pct, 1)}%</td><td class="n">${fmt(x.official_pct)}%</td>
     <td class="n">${x.util_pct_if_35pct_ash != null ? fmt(x.util_pct_if_35pct_ash) + '%' : '—'}</td>
     <td class="small">${x.flag === 'above 50%' ? 'Above CEA\'s own 50% ceiling: likely a reporting error. ' : ''}${x.lignite_plants.length ? 'Includes lignite: ' + x.lignite_plants.map(titleCase).join(', ') : (x.flag === 'below 35%' ? 'No lignite plant; check for imported coal' : '')}</td></tr>`).join('');
+}
+
+// Satellite pairs. Scenes picked as cloud-free (< 0.3% cloud pixels) dry-season dates from NASA GIBS HLS S30.
+const SAT = [
+  { name: 'Sasan, Madhya Pradesh', lat: 23.962, lon: 82.64, dates: ['2019-02-05', '2026-02-03'],
+    note: 'Official 77.04%, honest 30.53%. Site of the April 2020 dyke breach. The eastern ash compartment looks almost fully covered with dry ash by 2026.' },
+  { name: 'Tamnar (OP Jindal), Chhattisgarh', lat: 22.12, lon: 83.456, dates: ['2019-02-10', '2026-02-08'],
+    note: 'Official 108.27% (Stage II), honest 30.82%. The ash pond north of the plant is still in use in 2026 and still holds water and ash.' },
+];
+const gibs = (lat, lon, d, h = 0.035, px = 512) => `https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.3.0&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&STYLES=&CRS=EPSG:4326&BBOX=${lat - h},${lon - h},${lat + h},${lon + h}&WIDTH=${px}&HEIGHT=${px}&FORMAT=image/jpeg&TIME=${d}`;
+function satellite() {
+  $('#sat').innerHTML = SAT.map(s => `<div><h3>${s.name}</h3><div class="pair">${s.dates.map(d => `<figure><img loading="lazy" alt="${s.name} on ${d}, true-colour satellite image" src="${gibs(s.lat, s.lon, d)}"><figcaption>${d}</figcaption></figure>`).join('')}</div><p class="small">${s.note}</p></div>`).join('');
 }
 
 function lever(n) {

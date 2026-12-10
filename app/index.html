@@ -45,6 +45,13 @@
     <table class="rank" id="mbtbl"><thead><tr><th>State · sector</th><th class="n">Coal burned (LMT)</th><th class="n">Ash reported (LMT)</th><th class="n">Ash ÷ coal</th><th class="n">Official %</th><th class="n">% if ash were 35% of coal</th><th>Fuel note</th></tr></thead><tbody></tbody></table>
   </section>
 
+  <section id="satellite">
+    <h2>Satellite check: the ash ponds from space, 2019 vs 2026</h2>
+    <p class="note">NASA Harmonized Landsat-Sentinel imagery at 30 m, loaded live from NASA GIBS <span class="tag real">REAL imagery</span>. Same place, same season, seven years apart. Bright grey-white areas are exposed ash.</p>
+    <div class="sat" id="sat"></div>
+    <p class="small muted">We also tried to measure the ash area automatically by counting bright, low-colour pixels. Scenes a few days apart gave answers up to 2× different, because of haze, sun angle and wet versus dry ash. So we show the images and make no area claim. A reliable measurement would need the short-wave infrared bands, which this public image service does not serve.</p>
+  </section>
+
   <section id="lever">
     <h2>Move the ash: what changes if dumped ash goes into cement</h2>
     <p class="note">Drag the slider to send part of the ash that now fills mines and low land into blended cement instead. Each tonne replaces about one tonne of clinker <span class="tag real">NITI Aayog, p.5</span>. This is a scenario, not a forecast <span class="tag sim">SIMULATED</span>.</p>
@@ -134,6 +141,7 @@
       <li>Ministry of Environment, Forest and Climate Change, ash utilisation notification, 31 Dec 2021, as reported by <a href="https://theprint.in/environment/new-rules-on-fly-ash-disposal-a-positive-step-but-experts-say-health-ecology-risks-remain/795917">ThePrint</a>; amendment <a href="https://moef.gov.in/storage/tender/SO6169(E)-30122021-Amendment-Ash-Notification.pdf">S.O. 6169(E)</a>.</li>
       <li>EU Waste Framework Directive 2008/98/EC, <a href="https://www.legislation.gov.uk/eudr/2008/98/article/3">Article 3</a>. US EPA, <a href="https://www.law.cornell.edu/cfr/text/40/257.53">40 CFR 257.53</a>.</li>
       <li>Ghanem, D. and Zhang, J. (2014), <a href="https://ideas.repec.org/a/eee/jeeman/v68y2014i2p203-225.html">"Effortless Perfection: Do Chinese cities manipulate air pollution data?"</a>, JEEM 68(2):203-225. Chetty, Friedman, Olsen and Pistaferri (2011), QJE 126(2):749-804. Kleven (2016), Annual Review of Economics 8:435-464. Cattaneo, Jansson and Ma (2020), "Simple local polynomial density estimators", JASA 115(531):1449-1455 (rddensity package).</li>
+      <li>NASA GIBS, HLS S30 Nadir BRDF-Adjusted Reflectance layer (Harmonized Landsat Sentinel-2), via <a href="https://gibs.earthdata.nasa.gov/">gibs.earthdata.nasa.gov</a>.</li>
       <li>NITI Aayog, <a href="https://niti.gov.in/sites/default/files/2026-01/Roadmap_for_Cement_Sector_Decarbonaisation.pdf">Roadmap for Cement Sector Decarbonisation</a> (2026), pp.5, 16.</li>
       <li>Breaches: <a href="https://350.org/third-fly-ash-dyke-collapse-in-indias-singrauli-in-eight-months/">350.org (Singrauli, 2019-2020)</a>, <a href="https://sandrp.in/2024/01/04/2023-fly-ash-bund-breach-incidents-in-india/">SANDRP (2017-2023 incidents)</a>.</li>
       <li>Code and data pipeline: <a href="https://github.com/debi910/ashledger">github.com/debi910/ashledger</a></li>

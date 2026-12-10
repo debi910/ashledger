@@ -82,3 +82,10 @@ details summary{cursor:pointer;color:var(--accent);margin:6px 0}
 .bstat .v{font:600 34px Georgia,serif;color:var(--dump)}
 .badge{display:inline-block;background:#fde8e1;color:#8a2a17;border-radius:4px;padding:2px 6px;font-size:12px;font-weight:600}
 @media (max-width:860px){.forensic{grid-template-columns:1fr}}
+
+.sat{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:10px}
+.sat .pair{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.sat figure{margin:0}.sat img{width:100%;aspect-ratio:1;display:block;background:#ddd;border-radius:6px}
+.sat figcaption{font-size:12px;color:var(--muted);margin-top:3px}
+.sat h3{font-family:Georgia,serif;margin:0 0 6px;font-size:18px}
+@media (max-width:860px){.sat{grid-template-columns:1fr}}
